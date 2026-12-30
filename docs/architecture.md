@@ -33,17 +33,17 @@ Conteúdo publicado é incluído pelo Vite a partir de `content/modules/*.json`,
 
 ## Pastas principais
 
-| Caminho                                         | Responsabilidade                                                         |
-| ----------------------------------------------- | ------------------------------------------------------------------------ |
-| `src/components/`, `src/pages/`, `src/context/` | Interface, páginas e estado compartilhado                                |
-| `src/content/`                                  | Schema, carregamento e validação de módulos                              |
-| `src/data/`                                     | Contrato do repositório, adaptadores e segredos                          |
-| `src/learning/`                                 | Trilha, avaliação, erros e FSRS                                          |
-| `content/modules/`                              | JSON pedagógico publicado                                                |
-| `content/drafts/`                               | Destino planejado dos rascunhos de ingestão (issue #5; ainda não existe) |
-| `scripts/content/`                              | Ferramentas de validação e ingestão                                      |
-| `src-tauri/`                                    | Configuração desktop, Rust, capacidades e migrações SQLite               |
-| `docs/`                                         | Guias de arquitetura, currículo, conteúdo e setup                        |
+| Caminho                                         | Responsabilidade                                                |
+| ----------------------------------------------- | --------------------------------------------------------------- |
+| `src/components/`, `src/pages/`, `src/context/` | Interface, páginas e estado compartilhado                       |
+| `src/content/`                                  | Schema, carregamento e validação de módulos                     |
+| `src/data/`                                     | Contrato do repositório, adaptadores e segredos                 |
+| `src/learning/`                                 | Trilha, avaliação, erros e FSRS                                 |
+| `content/modules/`                              | JSON pedagógico publicado                                       |
+| `content/drafts/`                               | Rascunhos para revisão editorial, gerados como `draft` pelo CLI |
+| `scripts/content/`                              | Ferramentas de validação e ingestão                             |
+| `src-tauri/`                                    | Configuração desktop, Rust, capacidades e migrações SQLite      |
+| `docs/`                                         | Guias de arquitetura, currículo, conteúdo e setup               |
 
 ## Conferir
 
