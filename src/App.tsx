@@ -4,6 +4,7 @@ import { TrackPage } from './pages/TrackPage'
 import { LessonPage } from './pages/LessonPage'
 import { ReviewPage } from './pages/ReviewPage'
 import { MistakesPage } from './pages/MistakesPage'
+import { SettingsPage } from './pages/SettingsPage'
 
 function CurrentPage() {
   const { activeView, selectedLessonId } = useAppState()
@@ -12,21 +13,7 @@ function CurrentPage() {
   if (activeView === 'track' || activeView === 'lesson') return <TrackPage />
   if (activeView === 'review') return <ReviewPage />
   if (activeView === 'mistakes') return <MistakesPage />
-  const page = [
-    'Configurações',
-    'As preferências do aplicativo ficarão disponíveis aqui.',
-  ]
-
-  return (
-    <section className="page-content placeholder-page">
-      <p className="eyebrow">Analfabetus</p>
-      <h1>{page[0]}</h1>
-      <p className="page-lede">{page[1]}</p>
-      <p className="placeholder-note">
-        Esta área será habilitada em uma próxima etapa.
-      </p>
-    </section>
-  )
+  return <SettingsPage />
 }
 
 export default function App() {
