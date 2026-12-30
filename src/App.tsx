@@ -1,9 +1,12 @@
 import { Layout } from './components/Layout'
 import { AppStateProvider, useAppState } from './context/AppStateContext'
 import { TrackPage } from './pages/TrackPage'
+import { LessonPage } from './pages/LessonPage'
 
 function CurrentPage() {
-  const { activeView } = useAppState()
+  const { activeView, selectedLessonId } = useAppState()
+  if (activeView === 'lesson' && selectedLessonId)
+    return <LessonPage key={selectedLessonId} lessonId={selectedLessonId} />
   if (activeView === 'track' || activeView === 'lesson') return <TrackPage />
   const page =
     activeView === 'review'
