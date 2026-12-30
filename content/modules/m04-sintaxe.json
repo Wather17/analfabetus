@@ -1,0 +1,661 @@
+{
+  "id": "m04",
+  "title": "Sintaxe da oração e do período",
+  "description": "Estrutura de orações e períodos aplicada à concordância, pontuação, sentido e clareza.",
+  "status": "published",
+  "prerequisites": ["m02", "m03"],
+  "lessons": [
+    {
+      "id": "m04-l01-sujeito",
+      "title": "Sujeito: explícito, indeterminado e oração sem sujeito",
+      "prerequisites": [],
+      "blocks": [
+        {
+          "type": "objective",
+          "text": "Identificar o sujeito para concordar o verbo e distinguir sujeito indeterminado de verbos impessoais."
+        },
+        {
+          "type": "theory",
+          "text": "O sujeito pode estar expresso, ser recuperado pelo contexto, ficar indeterminado ou não existir em uma oração impessoal. Com “se” apassivador, o verbo concorda com o sujeito paciente: “vendem-se casas”. Com “se” indeterminador e verbo que pede preposição, o verbo fica no singular: “precisa-se de analistas”. “Haver” com sentido de existir e “fazer” indicando tempo são impessoais e ficam no singular."
+        },
+        {
+          "type": "example",
+          "wrong": "Vende-se salas comerciais neste prédio.",
+          "correct": "Vendem-se salas comerciais neste prédio.",
+          "explanation": "“Salas comerciais” é sujeito paciente da passiva sintética; o verbo vai ao plural."
+        },
+        {
+          "type": "example",
+          "wrong": "Fazem dois anos que o setor mudou de endereço.",
+          "correct": "Faz dois anos que o setor mudou de endereço.",
+          "explanation": "“Fazer” indicando tempo decorrido é impessoal e fica na terceira pessoa do singular."
+        },
+        {
+          "type": "pitfall",
+          "text": "Não trate todo “se” do mesmo modo: em “vendem-se casas”, “casas” é sujeito; em “precisa-se de profissionais”, o sujeito é indeterminado e o verbo fica no singular."
+        },
+        {
+          "type": "summary",
+          "text": "Procure o sujeito e observe o sentido do verbo. Concorde com sujeito paciente em “vende-se/vendem-se”; mantenha impessoais “haver/existir” e “fazer/tempo” no singular."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "m04-l01-sujeito-e01",
+          "lessonId": "m04-l01-sujeito",
+          "type": "multiple_choice",
+          "prompt": "Qual frase usa corretamente o “se” apassivador?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Aluga-se apartamentos mobiliados."
+            },
+            {
+              "id": "b",
+              "text": "Alugam-se apartamentos mobiliados."
+            },
+            {
+              "id": "c",
+              "text": "Alugam-se de apartamentos mobiliados."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "“Apartamentos” é sujeito paciente; o verbo concorda no plural."
+        },
+        {
+          "id": "m04-l01-sujeito-e02",
+          "lessonId": "m04-l01-sujeito",
+          "type": "multiple_choice",
+          "prompt": "Qual oração é impessoal no sentido de existir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Haviam várias solicitações no sistema."
+            },
+            {
+              "id": "b",
+              "text": "Havia várias solicitações no sistema."
+            },
+            {
+              "id": "c",
+              "text": "Existia várias solicitações no sistema."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "“Haver” com sentido de existir é impessoal e permanece no singular."
+        },
+        {
+          "id": "m04-l01-sujeito-e03",
+          "lessonId": "m04-l01-sujeito",
+          "type": "fill_blank",
+          "prompt": "Complete: “___-se de novos analistas para a equipe.”",
+          "acceptedAnswers": ["precisa"],
+          "caseSensitive": false,
+          "accentSensitive": true,
+          "explanation": "Com a preposição “de”, o “se” indetermina o sujeito; o verbo fica no singular."
+        },
+        {
+          "id": "m04-l01-sujeito-e04",
+          "lessonId": "m04-l01-sujeito",
+          "type": "rewrite",
+          "prompt": "Corrija: “Fazem cinco semanas que os dados foram enviados.”",
+          "acceptedVariants": [
+            "Faz cinco semanas que os dados foram enviados."
+          ],
+          "rubric": ["usar “faz” no singular para tempo decorrido"],
+          "modelAnswer": "Faz cinco semanas que os dados foram enviados.",
+          "explanation": "“Fazer” indicando tempo decorrido é impessoal."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "m04-l01-sujeito-f01",
+          "lessonId": "m04-l01-sujeito",
+          "front": "Como concorda “vender-se” na passiva sintética?",
+          "back": "Com o sujeito paciente: “vende-se uma sala”, “vendem-se salas”."
+        },
+        {
+          "id": "m04-l01-sujeito-f02",
+          "lessonId": "m04-l01-sujeito",
+          "front": "Como fica “haver” com sentido de existir?",
+          "back": "Na terceira pessoa do singular: “havia documentos”, “houve reuniões”."
+        },
+        {
+          "id": "m04-l01-sujeito-f03",
+          "lessonId": "m04-l01-sujeito",
+          "front": "Como identificar sujeito indeterminado com “se”?",
+          "back": "Em “precisa-se de analistas”, com verbo que rege preposição, o verbo fica no singular."
+        },
+        {
+          "id": "m04-l01-sujeito-f04",
+          "lessonId": "m04-l01-sujeito",
+          "front": "Qual é o uso impessoal de “fazer”?",
+          "back": "Indicar tempo decorrido sem sujeito: “faz três meses”."
+        }
+      ]
+    },
+    {
+      "id": "m04-l02-transitividade",
+      "title": "Verbos e nomes: complementos e relações",
+      "prerequisites": ["m04-l01-sujeito"],
+      "blocks": [
+        {
+          "type": "objective",
+          "text": "Distinguir objeto direto, objeto indireto, complemento nominal e adjunto adnominal para escolher a preposição e organizar a frase."
+        },
+        {
+          "type": "theory",
+          "text": "A transitividade mostra que complemento um verbo pede. Objeto direto liga-se ao verbo sem preposição obrigatória (“revisou o contrato”); objeto indireto vem com a preposição exigida (“precisa de dados”, “assistiu ao seminário”, no sentido de presenciar). Complemento nominal completa substantivo, adjetivo ou advérbio (“necessidade de dados”); adjunto adnominal acompanha substantivo com valor de agente, posse ou especificação (“relatório da equipe”)."
+        },
+        {
+          "type": "example",
+          "wrong": "O setor assistiu o treinamento sobre segurança.",
+          "correct": "O setor assistiu ao treinamento sobre segurança.",
+          "explanation": "No sentido de presenciar, “assistir” pede a preposição “a” na norma-padrão formal."
+        },
+        {
+          "type": "example",
+          "wrong": "A equipe demonstrou necessidade com novos dados.",
+          "correct": "A equipe demonstrou necessidade de novos dados.",
+          "explanation": "“De novos dados” completa o sentido do substantivo “necessidade”."
+        },
+        {
+          "type": "pitfall",
+          "text": "Não escolha a preposição só pelo substantivo mais próximo. Verifique se o termo completa um verbo ou um nome e qual regência o uso padrão pede."
+        },
+        {
+          "type": "summary",
+          "text": "Objeto direto e indireto completam verbo; complemento nominal completa nome; adjunto adnominal caracteriza ou especifica substantivo. Confira regência em caso de dúvida."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "m04-l02-transitividade-e01",
+          "lessonId": "m04-l02-transitividade",
+          "type": "multiple_choice",
+          "prompt": "Qual frase usa a regência formal de “assistir” no sentido de ver?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A equipe assistiu o seminário."
+            },
+            {
+              "id": "b",
+              "text": "A equipe assistiu ao seminário."
+            },
+            {
+              "id": "c",
+              "text": "A equipe assistiu no seminário."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "No sentido de presenciar, “assistir” rege a preposição “a”."
+        },
+        {
+          "id": "m04-l02-transitividade-e02",
+          "lessonId": "m04-l02-transitividade",
+          "type": "multiple_choice",
+          "prompt": "Em “a necessidade de apoio”, qual função exerce “de apoio”?",
+          "options": [
+            {
+              "id": "a",
+              "text": "objeto indireto"
+            },
+            {
+              "id": "b",
+              "text": "complemento nominal"
+            },
+            {
+              "id": "c",
+              "text": "adjunto adverbial"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "O termo preposicionado completa o substantivo abstrato “necessidade”."
+        },
+        {
+          "id": "m04-l02-transitividade-e03",
+          "lessonId": "m04-l02-transitividade",
+          "type": "fill_blank",
+          "prompt": "Complete: “O setor precisa ___ informações atualizadas.”",
+          "acceptedAnswers": ["de"],
+          "caseSensitive": false,
+          "accentSensitive": true,
+          "explanation": "“Precisar”, no sentido de necessitar, rege a preposição “de”."
+        },
+        {
+          "id": "m04-l02-transitividade-e04",
+          "lessonId": "m04-l02-transitividade",
+          "type": "rewrite",
+          "prompt": "Corrija: “A equipe obedeceu o protocolo de segurança.”",
+          "acceptedVariants": ["A equipe obedeceu ao protocolo de segurança."],
+          "rubric": ["usar “a” exigido por “obedecer”"],
+          "modelAnswer": "A equipe obedeceu ao protocolo de segurança.",
+          "explanation": "“Obedecer” rege objeto indireto introduzido por “a”."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "m04-l02-transitividade-f01",
+          "lessonId": "m04-l02-transitividade",
+          "front": "O que é objeto direto?",
+          "back": "Complemento verbal sem preposição obrigatória: “revisou o contrato”."
+        },
+        {
+          "id": "m04-l02-transitividade-f02",
+          "lessonId": "m04-l02-transitividade",
+          "front": "O que é objeto indireto?",
+          "back": "Complemento verbal introduzido pela preposição exigida: “precisa de dados”."
+        },
+        {
+          "id": "m04-l02-transitividade-f03",
+          "lessonId": "m04-l02-transitividade",
+          "front": "Como reconhecer complemento nominal?",
+          "back": "Completa substantivo, adjetivo ou advérbio, geralmente com preposição."
+        },
+        {
+          "id": "m04-l02-transitividade-f04",
+          "lessonId": "m04-l02-transitividade",
+          "front": "Como diferenciar adjunto adnominal?",
+          "back": "Acompanha substantivo com valor de agente, posse ou especificação: “relatório da equipe”."
+        }
+      ]
+    },
+    {
+      "id": "m04-l03-coordenacao",
+      "title": "Período composto: coordenação e progressão",
+      "prerequisites": ["m04-l02-transitividade"],
+      "blocks": [
+        {
+          "type": "objective",
+          "text": "Organizar orações coordenadas com ou sem conjunção para mostrar soma, contraste, escolha ou conclusão."
+        },
+        {
+          "type": "theory",
+          "text": "No período composto por coordenação, as orações têm estrutura independente. Podem aparecer sem conjunção (assindéticas) ou ligadas por conjunção (sindéticas). “E” soma, “mas” contrasta, “ou” apresenta alternativas, e “por isso/portanto” introduzem conclusão ou consequência. A pontuação organiza a relação; não substitui a conjunção quando o sentido precisa dela."
+        },
+        {
+          "type": "example",
+          "wrong": "O prazo terminou a equipe enviou a versão final.",
+          "correct": "O prazo terminou, e a equipe enviou a versão final.",
+          "explanation": "A conjunção “e” explicita a soma das ações; a pontuação separa as orações coordenadas."
+        },
+        {
+          "type": "example",
+          "wrong": "O relatório estava completo ainda assim foi enviado com atraso.",
+          "correct": "O relatório estava completo; ainda assim, foi enviado com atraso.",
+          "explanation": "Ponto e vírgula separa as orações independentes e a expressão intercalada “ainda assim” fica entre vírgulas."
+        },
+        {
+          "type": "pitfall",
+          "text": "Coordenação não significa que qualquer conectivo serve: “mas” marca contraste; “portanto” apresenta conclusão, e a relação deve fazer sentido."
+        },
+        {
+          "type": "summary",
+          "text": "Una orações independentes com pontuação e conjunção adequadas ao sentido: soma, contraste, alternativa ou conclusão."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "m04-l03-coordenacao-e01",
+          "lessonId": "m04-l03-coordenacao",
+          "type": "multiple_choice",
+          "prompt": "Qual conjunção estabelece contraste?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A equipe revisou e publicou o texto."
+            },
+            {
+              "id": "b",
+              "text": "A equipe revisou, mas não publicou o texto."
+            },
+            {
+              "id": "c",
+              "text": "A equipe revisou, portanto publicou o texto."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "“Mas” introduz contraste entre revisar e não publicar."
+        },
+        {
+          "id": "m04-l03-coordenacao-e02",
+          "lessonId": "m04-l03-coordenacao",
+          "type": "multiple_choice",
+          "prompt": "Qual frase apresenta uma conclusão?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Os dados foram conferidos; portanto, o relatório pode ser publicado."
+            },
+            {
+              "id": "b",
+              "text": "Os dados foram conferidos, mas o relatório pode ser publicado."
+            },
+            {
+              "id": "c",
+              "text": "Os dados foram conferidos ou o relatório pode ser publicado."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "“Portanto” marca conclusão decorrente da conferência."
+        },
+        {
+          "id": "m04-l03-coordenacao-e03",
+          "lessonId": "m04-l03-coordenacao",
+          "type": "fill_blank",
+          "prompt": "Complete com uma conjunção de alternativa: “Podemos revisar hoje ___ publicar amanhã.”",
+          "acceptedAnswers": ["ou"],
+          "caseSensitive": false,
+          "accentSensitive": true,
+          "explanation": "“Ou” apresenta duas alternativas de ação."
+        },
+        {
+          "id": "m04-l03-coordenacao-e04",
+          "lessonId": "m04-l03-coordenacao",
+          "type": "rewrite",
+          "prompt": "Una com contraste: “O texto está claro. Ainda precisa de revisão.”",
+          "acceptedVariants": [
+            "O texto está claro, mas ainda precisa de revisão."
+          ],
+          "rubric": [
+            "usar conjunção de contraste",
+            "preservar as duas informações"
+          ],
+          "modelAnswer": "O texto está claro, mas ainda precisa de revisão.",
+          "explanation": "“Mas” liga as orações mostrando que clareza não elimina a necessidade de revisão."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "m04-l03-coordenacao-f01",
+          "lessonId": "m04-l03-coordenacao",
+          "front": "O que caracteriza coordenação?",
+          "back": "Orações independentes ligadas por sentido e, às vezes, conjunção."
+        },
+        {
+          "id": "m04-l03-coordenacao-f02",
+          "lessonId": "m04-l03-coordenacao",
+          "front": "O que significa coordenação assindética?",
+          "back": "Orações coordenadas sem conjunção, separadas por pontuação."
+        },
+        {
+          "id": "m04-l03-coordenacao-f03",
+          "lessonId": "m04-l03-coordenacao",
+          "front": "Que sentido “mas” expressa?",
+          "back": "Contraste ou oposição."
+        },
+        {
+          "id": "m04-l03-coordenacao-f04",
+          "lessonId": "m04-l03-coordenacao",
+          "front": "O que “portanto” introduz?",
+          "back": "Conclusão ou consequência lógica."
+        }
+      ]
+    },
+    {
+      "id": "m04-l04-subordinacao",
+      "title": "Subordinação: função, restrição e circunstância",
+      "prerequisites": ["m04-l03-coordenacao"],
+      "blocks": [
+        {
+          "type": "objective",
+          "text": "Reconhecer orações subordinadas substantivas, adjetivas e adverbiais para explicitar função e sentido."
+        },
+        {
+          "type": "theory",
+          "text": "Uma oração subordinada exerce função dentro de outra. A substantiva pode completar uma expressão ou ocupar função de nome (“É importante que a equipe revise”). A adjetiva caracteriza um antecedente: sem vírgulas, pode restringi-lo; entre vírgulas, acrescenta explicação. A adverbial expressa circunstância ou relação lógica, como causa, condição ou concessão. A pontuação das adjetivas pode mudar o alcance da informação."
+        },
+        {
+          "type": "example",
+          "wrong": "Os arquivos, que estavam assinados, serão enviados hoje.",
+          "correct": "Os arquivos que estavam assinados serão enviados hoje.",
+          "explanation": "Sem vírgulas, a oração identifica quais arquivos serão enviados; entre vírgulas, explicaria algo sobre todos os arquivos já conhecidos."
+        },
+        {
+          "type": "example",
+          "wrong": "É necessário a equipe revisar o relatório.",
+          "correct": "É necessário que a equipe revise o relatório.",
+          "explanation": "A oração introduzida por “que” funciona como sujeito de “é necessário”."
+        },
+        {
+          "type": "pitfall",
+          "text": "Não use vírgulas para separar uma oração restritiva do nome que ela identifica. A vírgula nas explicativas acrescenta informação e pode mudar o alcance da frase."
+        },
+        {
+          "type": "summary",
+          "text": "A subordinada pode funcionar como nome, caracterizar um antecedente ou indicar circunstância; reconheça a relação antes de pontuar."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "m04-l04-subordinacao-e01",
+          "lessonId": "m04-l04-subordinacao",
+          "type": "multiple_choice",
+          "prompt": "Qual frase restringe quais relatórios foram publicados?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Os relatórios, que foram revisados, foram publicados."
+            },
+            {
+              "id": "b",
+              "text": "Os relatórios que foram revisados foram publicados."
+            },
+            {
+              "id": "c",
+              "text": "Os relatórios, que foram revisados foram publicados."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Sem vírgulas, a oração adjetiva delimita o grupo de relatórios."
+        },
+        {
+          "id": "m04-l04-subordinacao-e02",
+          "lessonId": "m04-l04-subordinacao",
+          "type": "multiple_choice",
+          "prompt": "Qual construção está correta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "É necessário que os dados sejam conferidos."
+            },
+            {
+              "id": "b",
+              "text": "É necessário os dados sejam conferidos."
+            },
+            {
+              "id": "c",
+              "text": "É necessário que os dados são conferidos."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "A oração substantiva introduzida por “que” completa “é necessário” e usa subjuntivo."
+        },
+        {
+          "id": "m04-l04-subordinacao-e03",
+          "lessonId": "m04-l04-subordinacao",
+          "type": "fill_blank",
+          "prompt": "Complete com a conjunção condicional: “___ o jurídico aprovar, publicaremos a versão.”",
+          "acceptedAnswers": ["se"],
+          "caseSensitive": false,
+          "accentSensitive": true,
+          "explanation": "“Se” introduz a condição para a publicação."
+        },
+        {
+          "id": "m04-l04-subordinacao-e04",
+          "lessonId": "m04-l04-subordinacao",
+          "type": "rewrite",
+          "prompt": "Pontue a explicação (há uma única gerente): “A gerente que coordena o projeto enviou a pauta.”",
+          "acceptedVariants": [
+            "A gerente, que coordena o projeto, enviou a pauta."
+          ],
+          "rubric": [
+            "isolar a oração adjetiva explicativa por vírgulas",
+            "preservar a afirmação sobre uma única gerente"
+          ],
+          "modelAnswer": "A gerente, que coordena o projeto, enviou a pauta.",
+          "explanation": "Como o trecho apenas explica quem é a gerente, a oração é explicativa e fica entre vírgulas."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "m04-l04-subordinacao-f01",
+          "lessonId": "m04-l04-subordinacao",
+          "front": "Como diferenciar subordinada adjetiva restritiva e explicativa?",
+          "back": "A restritiva identifica o referente e não vem entre vírgulas; a explicativa acrescenta informação e fica isolada."
+        },
+        {
+          "id": "m04-l04-subordinacao-f02",
+          "lessonId": "m04-l04-subordinacao",
+          "front": "Que função pode exercer subordinada substantiva?",
+          "back": "Pode ocupar função de nome, como sujeito ou complemento: “É importante que revise”."
+        },
+        {
+          "id": "m04-l04-subordinacao-f03",
+          "lessonId": "m04-l04-subordinacao",
+          "front": "Que relação uma subordinada adverbial pode indicar?",
+          "back": "Causa, condição, concessão, tempo, finalidade e outras circunstâncias."
+        },
+        {
+          "id": "m04-l04-subordinacao-f04",
+          "lessonId": "m04-l04-subordinacao",
+          "front": "Por que a vírgula importa na oração adjetiva?",
+          "back": "Pode mudar de identificação restritiva para explicação acessória."
+        }
+      ]
+    },
+    {
+      "id": "m04-l05-paralelismo",
+      "title": "Paralelismo: estruturas que combinam",
+      "prerequisites": ["m04-l04-subordinacao"],
+      "blocks": [
+        {
+          "type": "objective",
+          "text": "Revisar listas e comparações para manter estruturas gramaticais equivalentes e facilitar a leitura."
+        },
+        {
+          "type": "theory",
+          "text": "O paralelismo sintático mantém formas equivalentes em itens coordenados, comparações e construções correlativas. Se a lista começa com verbos no infinitivo, mantenha esse padrão; se compara duas ações, use estruturas correspondentes. Paralelismo melhora a clareza, mas não exige repetir palavras quando a estrutura já está nítida."
+        },
+        {
+          "type": "example",
+          "wrong": "O plano prevê revisar os dados, aprovação do orçamento e comunicar a equipe.",
+          "correct": "O plano prevê revisar os dados, aprovar o orçamento e comunicar a equipe.",
+          "explanation": "Os três itens passam a usar verbos no infinitivo, mantendo a mesma forma sintática."
+        },
+        {
+          "type": "example",
+          "wrong": "A proposta é mais clara do que o documento anterior explica.",
+          "correct": "A proposta é mais clara do que o documento anterior.",
+          "explanation": "A comparação relaciona dois documentos; o verbo “explica” não pertence à estrutura comparativa pretendida."
+        },
+        {
+          "type": "pitfall",
+          "text": "Uma lista pode parecer correta palavra por palavra e ainda ficar difícil de acompanhar quando mistura infinitivo, substantivo e oração sem motivo."
+        },
+        {
+          "type": "summary",
+          "text": "Em listas e comparações, alinhe as formas que exercem a mesma função e preserve a relação lógica entre os termos."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "m04-l05-paralelismo-e01",
+          "lessonId": "m04-l05-paralelismo",
+          "type": "multiple_choice",
+          "prompt": "Qual lista mantém paralelismo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "O plano inclui revisar os dados, aprovação do orçamento e comunicar a equipe."
+            },
+            {
+              "id": "b",
+              "text": "O plano inclui revisar os dados, aprovar o orçamento e comunicar a equipe."
+            },
+            {
+              "id": "c",
+              "text": "O plano inclui revisão dos dados, aprovar orçamento e a comunicação da equipe."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Os três itens usam verbos no infinitivo e exercem a mesma função."
+        },
+        {
+          "id": "m04-l05-paralelismo-e02",
+          "lessonId": "m04-l05-paralelismo",
+          "type": "multiple_choice",
+          "prompt": "Qual comparação está estruturada com clareza?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A versão atual é mais curta do que a versão anterior."
+            },
+            {
+              "id": "b",
+              "text": "A versão atual é mais curta do que a versão anterior explicava."
+            },
+            {
+              "id": "c",
+              "text": "A versão atual é mais curta que o relatório foi."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "A comparação relaciona duas versões por meio de estrutura equivalente."
+        },
+        {
+          "id": "m04-l05-paralelismo-e03",
+          "lessonId": "m04-l05-paralelismo",
+          "type": "fill_blank",
+          "prompt": "Complete mantendo os verbos no infinitivo: “Precisamos revisar os dados, ___ o orçamento e comunicar a equipe.”",
+          "acceptedAnswers": ["aprovar"],
+          "caseSensitive": false,
+          "accentSensitive": true,
+          "explanation": "A lista inicia com infinitivos: revisar, aprovar, comunicar."
+        },
+        {
+          "id": "m04-l05-paralelismo-e04",
+          "lessonId": "m04-l05-paralelismo",
+          "type": "rewrite",
+          "prompt": "Corrija o paralelismo: “O trabalho exige atenção aos dados, conferir as fontes e que as conclusões sejam revistas.”",
+          "acceptedVariants": [
+            "O trabalho exige atenção aos dados, conferência das fontes e revisão das conclusões."
+          ],
+          "rubric": [
+            "usar nomes de ação equivalentes na enumeração",
+            "preservar as três ações exigidas"
+          ],
+          "modelAnswer": "O trabalho exige atenção aos dados, conferência das fontes e revisão das conclusões.",
+          "explanation": "A enumeração reúne três nomes de ação em funções sintáticas equivalentes."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "m04-l05-paralelismo-f01",
+          "lessonId": "m04-l05-paralelismo",
+          "front": "O que é paralelismo sintático?",
+          "back": "Manter estruturas gramaticais equivalentes em itens que exercem a mesma função."
+        },
+        {
+          "id": "m04-l05-paralelismo-f02",
+          "lessonId": "m04-l05-paralelismo",
+          "front": "Como manter paralelismo numa lista de ações?",
+          "back": "Use formas equivalentes, por exemplo, todos os verbos no infinitivo."
+        },
+        {
+          "id": "m04-l05-paralelismo-f03",
+          "lessonId": "m04-l05-paralelismo",
+          "front": "Por que o paralelismo ajuda?",
+          "back": "Torna relações e comparações mais claras e fáceis de acompanhar."
+        },
+        {
+          "id": "m04-l05-paralelismo-f04",
+          "lessonId": "m04-l05-paralelismo",
+          "front": "Paralelismo exige repetição idêntica?",
+          "back": "Não. Exige equivalência de estrutura, sem repetição desnecessária."
+        }
+      ]
+    }
+  ]
+}
