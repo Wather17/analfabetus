@@ -1,0 +1,16 @@
+[package]
+name = "analfabetus"
+version = "0.1.0"
+description = "Aplicativo local-first de estudo de português"
+authors = ["Analfabetus"]
+edition = "2021"
+
+[lib]
+name = "analfabetus_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
