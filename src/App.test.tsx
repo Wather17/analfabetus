@@ -7,8 +7,11 @@ describe('App', () => {
     render(<App />)
     expect(
       await screen.findByRole('heading', {
-        name: 'Nenhuma trilha publicada ainda',
+        name: 'Avance com confiança',
       }),
+    ).toBeInTheDocument()
+    expect(
+      screen.getByRole('heading', { name: 'Ortografia e acentuação' }),
     ).toBeInTheDocument()
     fireEvent.click(screen.getByRole('button', { name: 'Revisão SRS' }))
     expect(
