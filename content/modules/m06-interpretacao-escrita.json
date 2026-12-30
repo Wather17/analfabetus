@@ -1,0 +1,495 @@
+{
+  "id": "m06",
+  "title": "Interpretação, coesão e escrita prática",
+  "description": "Leitura crítica, encadeamento de ideias e revisão de textos funcionais com critérios claros.",
+  "status": "published",
+  "prerequisites": ["m02", "m05"],
+  "lessons": [
+    {
+      "id": "m06-l01-inferencia-pressuposto",
+      "title": "Inferência, pressuposto e subentendido",
+      "prerequisites": [],
+      "blocks": [
+        {
+          "type": "objective",
+          "text": "Distinguir informação explícita, inferência sustentada, pressuposto linguístico e subentendido dependente do contexto."
+        },
+        {
+          "type": "theory",
+          "text": "A informação explícita aparece diretamente no texto. Uma inferência é uma conclusão apoiada por pistas textuais e conhecimento compartilhado, mas não escrita literalmente. Certos termos acionam pressupostos: “voltou a enviar” pressupõe envio anterior. O subentendido depende da situação e da intenção provável; por isso, não deve ser tratado como fato garantido sem contexto suficiente."
+        },
+        {
+          "type": "example",
+          "wrong": "O aviso diz que a sala reabriu; portanto, o prédio inteiro ficou fechado ontem.",
+          "correct": "O aviso informa que a sala reabriu; não permite concluir, sozinho, que todo o prédio ficou fechado.",
+          "explanation": "A reabertura permite inferir uma interrupção anterior daquela sala, mas não informa o estado de todo o prédio."
+        },
+        {
+          "type": "example",
+          "wrong": "“A equipe voltou a usar o formulário” não informa se já o usava antes.",
+          "correct": "“Voltou a usar” pressupõe que a equipe já usava o formulário antes de uma interrupção.",
+          "explanation": "O verbo “voltar” apresenta a ação como retomada, e não como primeiro uso."
+        },
+        {
+          "type": "pitfall",
+          "text": "Não transforme uma hipótese plausível em informação explícita. Mostre qual palavra ou trecho sustenta a conclusão e marque o que continua incerto."
+        },
+        {
+          "type": "summary",
+          "text": "Separe o que está dito, o que o texto permite inferir, o que uma expressão pressupõe e o que depende da situação."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "m06-l01-e01",
+          "lessonId": "m06-l01-inferencia-pressuposto",
+          "type": "multiple_choice",
+          "prompt": "A frase “Rafaela deixou de atender às sextas” permite pressupor que:",
+          "options": [
+            { "id": "a", "text": "Rafaela atendia às sextas antes." },
+            { "id": "b", "text": "Rafaela nunca atendeu nesse dia." },
+            { "id": "c", "text": "Todos os clientes cancelaram." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "“Deixou de” apresenta a ação como anterior e depois interrompida."
+        },
+        {
+          "id": "m06-l01-e02",
+          "lessonId": "m06-l01-inferencia-pressuposto",
+          "type": "fill_blank",
+          "prompt": "Complete: Uma conclusão apoiada por pistas, mas não declarada literalmente, é uma ___.",
+          "acceptedAnswers": ["inferência"],
+          "caseSensitive": false,
+          "accentSensitive": true,
+          "explanation": "Inferência é uma conclusão sustentada pelas informações disponíveis."
+        },
+        {
+          "id": "m06-l01-e03",
+          "lessonId": "m06-l01-inferencia-pressuposto",
+          "type": "rewrite",
+          "prompt": "Reescreva a conclusão excessiva sem acrescentar fatos: “O relatório foi publicado mais tarde; então, a equipe atrasou a entrega.”",
+          "acceptedVariants": [
+            "O relatório foi publicado mais tarde, mas o texto não informa por que a publicação ocorreu depois."
+          ],
+          "rubric": [
+            "preservar o fato explícito de que a publicação ocorreu mais tarde",
+            "retirar a causa atribuída à equipe, que não foi informada",
+            "explicitar que o motivo não pode ser concluído pelo trecho"
+          ],
+          "modelAnswer": "O relatório foi publicado mais tarde, mas o texto não informa por que a publicação ocorreu depois.",
+          "explanation": "A nova versão distingue o fato observado de uma causa que não está sustentada."
+        },
+        {
+          "id": "m06-l01-e04",
+          "lessonId": "m06-l01-inferencia-pressuposto",
+          "type": "rewrite",
+          "prompt": "Explique com precisão o que se pressupõe em “O setor voltou a aceitar solicitações pelo portal”, sem afirmar algo além disso.",
+          "acceptedVariants": [
+            "A frase pressupõe que o setor já aceitava solicitações pelo portal antes de uma interrupção."
+          ],
+          "rubric": [
+            "identificar a retomada marcada por “voltou a”",
+            "indicar que a aceitação ocorria anteriormente",
+            "não inventar a duração, o motivo ou a data da interrupção"
+          ],
+          "modelAnswer": "A frase pressupõe que o setor já aceitava solicitações pelo portal antes de uma interrupção.",
+          "explanation": "O pressuposto vem do verbo “voltar”; os demais detalhes não são fornecidos."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "m06-l01-f01",
+          "lessonId": "m06-l01-inferencia-pressuposto",
+          "front": "O que é informação explícita?",
+          "back": "É a informação declarada diretamente no texto."
+        },
+        {
+          "id": "m06-l01-f02",
+          "lessonId": "m06-l01-inferencia-pressuposto",
+          "front": "O que sustenta uma inferência?",
+          "back": "Pistas do texto combinadas com conhecimento compartilhado, sem apresentar a conclusão como frase literal."
+        },
+        {
+          "id": "m06-l01-f03",
+          "lessonId": "m06-l01-inferencia-pressuposto",
+          "front": "Que pressuposto costuma acompanhar “voltou a fazer”?",
+          "back": "Que a ação já ocorria antes e foi retomada."
+        },
+        {
+          "id": "m06-l01-f04",
+          "lessonId": "m06-l01-inferencia-pressuposto",
+          "front": "Por que um subentendido exige cautela?",
+          "back": "Porque depende do contexto e pode não ser confirmado só pelo enunciado."
+        }
+      ]
+    },
+    {
+      "id": "m06-l02-coesao",
+      "title": "Coesão referencial e sequencial",
+      "prerequisites": ["m06-l01-inferencia-pressuposto"],
+      "blocks": [
+        {
+          "type": "objective",
+          "text": "Retomar referentes sem ambiguidade e escolher conectores que expressem a relação lógica entre ideias."
+        },
+        {
+          "type": "theory",
+          "text": "A coesão referencial liga expressões ao mesmo referente por pronomes, nomes ou elipses. Quando dois referentes competem, repita ou substitua o nome para deixar claro quem fez o quê. A coesão sequencial organiza a relação entre enunciados: “portanto” indica conclusão, “porém” contraste, “além disso” adição e “porque” causa. Escolha o conector pela relação pretendida, não apenas para variar palavras."
+        },
+        {
+          "type": "example",
+          "wrong": "Aline entregou a pauta a Bruna quando ela chegou.",
+          "correct": "Quando Bruna chegou, Aline entregou a pauta a ela.",
+          "explanation": "A versão inicial deixa incerto quem chegou; nomear Bruna elimina a ambiguidade."
+        },
+        {
+          "type": "example",
+          "wrong": "O prazo terminou. Portanto, ainda faltam duas assinaturas.",
+          "correct": "O prazo terminou. Porém, ainda faltam duas assinaturas.",
+          "explanation": "A segunda informação contrasta com a expectativa de conclusão; “porém” expressa contraste, enquanto “portanto” anunciaria uma conclusão."
+        },
+        {
+          "type": "pitfall",
+          "text": "Um pronome sem referente claro cria ambiguidade; um conector com relação lógica errada pode inverter o sentido do parágrafo."
+        },
+        {
+          "type": "summary",
+          "text": "Confira a quem cada pronome retoma e pergunte se as ideias seguintes somam, contrastam, explicam ou concluem."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "m06-l02-e01",
+          "lessonId": "m06-l02-coesao",
+          "type": "multiple_choice",
+          "prompt": "Qual conector expressa contraste?",
+          "options": [
+            { "id": "a", "text": "Além disso" },
+            { "id": "b", "text": "Porém" },
+            { "id": "c", "text": "Portanto" }
+          ],
+          "correctOptionId": "b",
+          "explanation": "“Porém” introduz uma oposição ou ressalva."
+        },
+        {
+          "id": "m06-l02-e02",
+          "lessonId": "m06-l02-coesao",
+          "type": "fill_blank",
+          "prompt": "Complete com um conector de conclusão: “Os dados foram conferidos; ___, o relatório pode ser enviado.”",
+          "acceptedAnswers": ["portanto", "assim"],
+          "caseSensitive": false,
+          "accentSensitive": false,
+          "explanation": "“Portanto” e “assim” podem introduzir a conclusão decorrente da conferência."
+        },
+        {
+          "id": "m06-l02-e03",
+          "lessonId": "m06-l02-coesao",
+          "type": "rewrite",
+          "prompt": "Elimine a ambiguidade: “João avisou Pedro que seu cadastro precisava de correção.”",
+          "acceptedVariants": [
+            "João avisou Pedro que o cadastro de Pedro precisava de correção."
+          ],
+          "rubric": [
+            "identificar quem é o dono do cadastro",
+            "substituir “seu” por uma expressão nominal inequívoca",
+            "preservar a relação entre quem avisou e quem recebeu o aviso"
+          ],
+          "modelAnswer": "João avisou Pedro que o cadastro de Pedro precisava de correção.",
+          "explanation": "A repetição controlada do nome esclarece o referente do cadastro."
+        },
+        {
+          "id": "m06-l02-e04",
+          "lessonId": "m06-l02-coesao",
+          "type": "rewrite",
+          "prompt": "Troque o conector para expressar oposição: “A primeira versão estava mais curta. Portanto, a equipe escolheu a segunda, que era mais detalhada.”",
+          "acceptedVariants": [
+            "A primeira versão estava mais curta. Porém, a equipe escolheu a segunda, que era mais detalhada."
+          ],
+          "rubric": [
+            "substituir o conector conclusivo por um de contraste",
+            "manter os fatos sobre as duas versões",
+            "preservar a escolha da equipe sem mudar sua justificativa"
+          ],
+          "modelAnswer": "A primeira versão estava mais curta. Porém, a equipe escolheu a segunda, que era mais detalhada.",
+          "explanation": "A relação entre a preferência pela versão curta e a escolha da mais detalhada é de contraste."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "m06-l02-f01",
+          "lessonId": "m06-l02-coesao",
+          "front": "O que é coesão referencial?",
+          "back": "É a ligação entre uma expressão e o referente que ela retoma ou apresenta."
+        },
+        {
+          "id": "m06-l02-f02",
+          "lessonId": "m06-l02-coesao",
+          "front": "Qual é um risco de usar pronome com dois referentes próximos?",
+          "back": "O leitor pode não saber a quem ou a que o pronome se refere."
+        },
+        {
+          "id": "m06-l02-f03",
+          "lessonId": "m06-l02-coesao",
+          "front": "Que relação “porém” costuma marcar?",
+          "back": "Contraste, oposição ou ressalva."
+        },
+        {
+          "id": "m06-l02-f04",
+          "lessonId": "m06-l02-coesao",
+          "front": "Que relação “portanto” costuma marcar?",
+          "back": "Conclusão ou consequência inferida do que veio antes."
+        }
+      ]
+    },
+    {
+      "id": "m06-l03-vicios-linguagem",
+      "title": "Ambiguidade, redundância e vícios de linguagem",
+      "prerequisites": ["m06-l02-coesao"],
+      "blocks": [
+        {
+          "type": "objective",
+          "text": "Identificar pleonasmo redundante, ambiguidade, gerundismo e repetição sonora incômoda, revisando-os sem apagar informação útil."
+        },
+        {
+          "type": "theory",
+          "text": "Pleonasmo redundante repete uma informação já contida na expressão (“subir para cima”). Ambiguidade permite mais de uma leitura não pretendida. Em pedidos de serviço, a sequência “vou estar verificando” pode alongar desnecessariamente uma ação simples; o gerúndio, porém, é correto quando indica ação em andamento. Eco é a repetição próxima de terminações ou sons que torna a frase pesada; reordene apenas se isso melhorar a leitura sem sacrificar precisão."
+        },
+        {
+          "type": "example",
+          "wrong": "Vou estar encaminhando o comprovante ainda hoje.",
+          "correct": "Encaminharei o comprovante ainda hoje.",
+          "explanation": "Para uma ação futura simples, a forma direta evita uma sequência verbal desnecessariamente longa."
+        },
+        {
+          "type": "example",
+          "wrong": "A supervisora falou com a funcionária da unidade que fechou.",
+          "correct": "A supervisora falou com a funcionária da unidade que fechou o atendimento.",
+          "explanation": "Na primeira frase, “que fechou” pode retomar a funcionária ou a unidade; o complemento explicita o sentido pretendido."
+        },
+        {
+          "type": "pitfall",
+          "text": "Não trate todo gerúndio como erro: “A equipe está conferindo os dados” descreve uma ação em andamento. O problema é a construção prolixa quando uma forma direta serve melhor."
+        },
+        {
+          "type": "summary",
+          "text": "Remova repetição sem função, explicite referentes ambíguos e simplifique construções longas mantendo fatos, intenção e grau de certeza."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "m06-l03-e01",
+          "lessonId": "m06-l03-vicios-linguagem",
+          "type": "multiple_choice",
+          "prompt": "Em qual frase o gerúndio indica uma ação em andamento, sem gerundismo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Vou estar encaminhando o formulário amanhã."
+            },
+            {
+              "id": "b",
+              "text": "A equipe está revisando o formulário agora."
+            },
+            { "id": "c", "text": "Vamos estar podendo conferir depois." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "“Está revisando” descreve uma ação que ocorre no momento; as outras sequências alongam a expressão de ações futuras ou possíveis."
+        },
+        {
+          "id": "m06-l03-e02",
+          "lessonId": "m06-l03-vicios-linguagem",
+          "type": "fill_blank",
+          "prompt": "“Entrar para dentro” repete uma informação e é um exemplo de pleonasmo ___.",
+          "acceptedAnswers": ["redundante", "vicioso"],
+          "caseSensitive": false,
+          "accentSensitive": true,
+          "explanation": "“Entrar” já indica movimento para dentro; a repetição não acrescenta sentido nesse contexto."
+        },
+        {
+          "id": "m06-l03-e03",
+          "lessonId": "m06-l03-vicios-linguagem",
+          "type": "rewrite",
+          "prompt": "Retire a redundância e preserve a informação: “O novo cadastro foi atualizado novamente hoje.”",
+          "acceptedVariants": ["O cadastro foi atualizado hoje."],
+          "rubric": [
+            "remover “novo” ou “novamente”, que repetem a ideia de novidade/retomada sem necessidade nesta frase",
+            "preservar que houve atualização",
+            "manter a informação temporal de que ocorreu hoje"
+          ],
+          "modelAnswer": "O cadastro foi atualizado hoje.",
+          "explanation": "“Atualizado novamente” pode indicar repetição, mas sem necessidade contextual explícita; a versão curta mantém o fato comunicado."
+        },
+        {
+          "id": "m06-l03-e04",
+          "lessonId": "m06-l03-vicios-linguagem",
+          "type": "rewrite",
+          "prompt": "Reescreva sem ambiguidade: “A coordenadora pediu à analista que revisasse seu parecer.”",
+          "acceptedVariants": [
+            "A coordenadora pediu à analista que revisasse o parecer da analista."
+          ],
+          "rubric": [
+            "explicitar a quem pertence o parecer",
+            "manter a coordenadora como autora do pedido",
+            "manter a analista como responsável pela revisão"
+          ],
+          "modelAnswer": "A coordenadora pediu à analista que revisasse o parecer da analista.",
+          "explanation": "A expressão “da analista” resolve a referência ambígua de “seu”."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "m06-l03-f01",
+          "lessonId": "m06-l03-vicios-linguagem",
+          "front": "O que caracteriza pleonasmo redundante?",
+          "back": "Repetição de uma informação já contida em outra palavra, sem efeito expressivo necessário."
+        },
+        {
+          "id": "m06-l03-f02",
+          "lessonId": "m06-l03-vicios-linguagem",
+          "front": "Quando a ambiguidade atrapalha?",
+          "back": "Quando deixa duas ou mais interpretações possíveis e o texto não indica a pretendida."
+        },
+        {
+          "id": "m06-l03-f03",
+          "lessonId": "m06-l03-vicios-linguagem",
+          "front": "Todo uso do gerúndio é gerundismo?",
+          "back": "Não. O gerúndio é adequado para ação em andamento; construções longas e evitáveis podem ser simplificadas."
+        },
+        {
+          "id": "m06-l03-f04",
+          "lessonId": "m06-l03-vicios-linguagem",
+          "front": "Como revisar eco sonoro?",
+          "back": "Leia em voz alta e teste outra ordem ou escolha lexical, preservando precisão e sentido."
+        }
+      ]
+    },
+    {
+      "id": "m06-l04-concisao-reescrita",
+      "title": "Concisão, clareza e reescrita de parágrafos",
+      "prerequisites": ["m06-l03-vicios-linguagem"],
+      "blocks": [
+        {
+          "type": "objective",
+          "text": "Reescrever parágrafos para destacar ação, responsável, prazo e consequência, cortando redundâncias sem perder dados relevantes."
+        },
+        {
+          "type": "theory",
+          "text": "Uma revisão prática localiza a ideia principal, identifica agente e ação, ordena as informações e elimina palavras que repetem o mesmo conteúdo. Prefira verbos diretos e referentes explícitos. Concisão não significa cortar ressalvas, prazos, condições ou responsáveis: mantenha tudo que muda a decisão do leitor. Depois, confira se cada frase contribui para o objetivo e se o parágrafo pode ser entendido sem contexto escondido."
+        },
+        {
+          "type": "example",
+          "wrong": "Em relação ao pedido que foi feito ontem, informamos que, para que seja possível dar andamento, é necessário que você encaminhe novamente o documento que está faltando.",
+          "correct": "Para dar andamento ao pedido de ontem, encaminhe novamente o documento pendente.",
+          "explanation": "A versão direta preserva pedido, data e ação necessária e remove expressões que apenas alongavam a frase."
+        },
+        {
+          "type": "example",
+          "wrong": "O formulário está incompleto. Envie-o.",
+          "correct": "O formulário está sem a assinatura. Envie a versão assinada até quinta-feira para concluirmos o cadastro.",
+          "explanation": "A versão curta era insuficiente: a reescrita acrescenta qual informação falta, prazo e finalidade, que orientam a ação."
+        },
+        {
+          "type": "pitfall",
+          "text": "Cortar palavras não basta. Antes de encurtar, marque os dados necessários para o leitor agir: quem, o quê, quando, condição e próximo passo."
+        },
+        {
+          "type": "summary",
+          "text": "Escreva a ideia principal cedo, use ações explícitas, corte repetições e preserve todos os dados que orientam uma decisão ou tarefa."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "m06-l04-e01",
+          "lessonId": "m06-l04-concisao-reescrita",
+          "type": "multiple_choice",
+          "prompt": "Qual revisão fica mais concisa sem perder o responsável e o prazo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Para que o prazo possa ser cumprido, é necessário que a equipe envie o relatório até terça-feira."
+            },
+            {
+              "id": "b",
+              "text": "A equipe deve enviar o relatório até terça-feira."
+            },
+            { "id": "c", "text": "O relatório deve ser enviado." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "A alternativa b mantém responsável, ação, objeto e prazo sem a introdução prolixa de a nem a perda de dados em c."
+        },
+        {
+          "id": "m06-l04-e02",
+          "lessonId": "m06-l04-concisao-reescrita",
+          "type": "fill_blank",
+          "prompt": "Na revisão de um pedido, preserve a informação que orienta a ação do leitor, como o prazo ou a condição ___.",
+          "acceptedAnswers": ["necessária", "exigida"],
+          "caseSensitive": false,
+          "accentSensitive": true,
+          "explanation": "Concisão não deve eliminar condições ou prazos relevantes para executar a ação."
+        },
+        {
+          "id": "m06-l04-e03",
+          "lessonId": "m06-l04-concisao-reescrita",
+          "type": "rewrite",
+          "prompt": "Reescreva para ficar claro e conciso, preservando ação, responsável, prazo e consequência: “Para que não ocorra a situação de atraso no envio da planilha, gostaríamos de solicitar que a equipe faça o encaminhamento do arquivo até o dia de sexta-feira, porque a conferência depende disso.”",
+          "acceptedVariants": [
+            "Para evitar atraso na conferência, a equipe deve enviar a planilha até sexta-feira."
+          ],
+          "rubric": [
+            "explicitar a equipe como responsável pelo envio",
+            "usar verbo direto para a ação de enviar a planilha",
+            "preservar o prazo de sexta-feira",
+            "preservar que a conferência depende do envio e pode atrasar sem ele",
+            "eliminar expressões redundantes sem acrescentar fatos"
+          ],
+          "modelAnswer": "Para evitar atraso na conferência, a equipe deve enviar a planilha até sexta-feira.",
+          "explanation": "A resposta reúne responsável, ação, prazo e consequência em uma frase direta."
+        },
+        {
+          "id": "m06-l04-e04",
+          "lessonId": "m06-l04-concisao-reescrita",
+          "type": "rewrite",
+          "prompt": "Reescreva o parágrafo em até duas frases claras, sem perder condição, prazo nem próximo passo: “O pedido poderá ser analisado, mas isso somente poderá acontecer depois que a pessoa responsável pelo setor anexar a autorização necessária. A autorização precisa ser anexada até quarta-feira; depois disso, a equipe avisará se o cadastro foi aprovado.”",
+          "acceptedVariants": [
+            "A equipe analisará o pedido se a pessoa responsável pelo setor anexar a autorização até quarta-feira. Depois, avisará se o cadastro foi aprovado."
+          ],
+          "rubric": [
+            "manter a condição de anexar a autorização antes da análise",
+            "identificar a pessoa responsável pelo setor como responsável pela autorização",
+            "preservar quarta-feira como prazo",
+            "manter a análise do pedido e o aviso posterior sobre a aprovação do cadastro",
+            "usar no máximo duas frases e evitar repetição de “poderá”/“anexar”"
+          ],
+          "modelAnswer": "A equipe analisará o pedido se a pessoa responsável pelo setor anexar a autorização até quarta-feira. Depois, avisará se o cadastro foi aprovado.",
+          "explanation": "A rubrica avalia informação e ordem, por isso outras redações claras que preservem os mesmos elementos também podem ser adequadas."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "m06-l04-f01",
+          "lessonId": "m06-l04-concisao-reescrita",
+          "front": "O que deve sobreviver a um corte por concisão?",
+          "back": "Responsáveis, ações, prazos, condições e consequências que orientam a decisão ou tarefa."
+        },
+        {
+          "id": "m06-l04-f02",
+          "lessonId": "m06-l04-concisao-reescrita",
+          "front": "Por que preferir verbos diretos?",
+          "back": "Eles mostram a ação com menos rodeios e ajudam a identificar quem faz o quê."
+        },
+        {
+          "id": "m06-l04-f03",
+          "lessonId": "m06-l04-concisao-reescrita",
+          "front": "Qual pergunta ajuda a revisar um parágrafo prático?",
+          "back": "O leitor sabe quem deve fazer o quê, até quando e com qual resultado esperado?"
+        },
+        {
+          "id": "m06-l04-f04",
+          "lessonId": "m06-l04-concisao-reescrita",
+          "front": "Como avaliar uma reescrita sem LLM?",
+          "back": "Compare-a com critérios observáveis de sentido, clareza, precisão e informação preservada."
+        }
+      ]
+    }
+  ]
+}
