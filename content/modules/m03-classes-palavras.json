@@ -1,0 +1,663 @@
+{
+  "id": "m03",
+  "title": "Classes de palavras e morfologia funcional",
+  "description": "Classes de palavras em uso: concordância, forma verbal, referência, relações lógicas e ligações entre termos.",
+  "status": "published",
+  "prerequisites": ["m01"],
+  "lessons": [
+    {
+      "id": "m03-l01-substantivos-adjetivos",
+      "title": "Substantivos e adjetivos: concordância no uso",
+      "prerequisites": [],
+      "blocks": [
+        {
+          "type": "objective",
+          "text": "Ajustar gênero e número do adjetivo ao substantivo e reconhecer palavras que mudam ou não conforme a função."
+        },
+        {
+          "type": "theory",
+          "text": "O adjetivo normalmente concorda em gênero e número com o substantivo a que se refere: documento anexo, planilhas anexas. Alguns quantificadores variam quando determinam um substantivo (bastantes dúvidas), mas ficam invariáveis quando funcionam como advérbio (trabalhou bastante). “Meio” também varia como adjetivo (“meia hora”) e não varia como advérbio (“meio cansada”)."
+        },
+        {
+          "type": "example",
+          "wrong": "Segue anexo as planilhas solicitadas.",
+          "correct": "Seguem anexas as planilhas solicitadas.",
+          "explanation": "O adjetivo “anexas” concorda com “planilhas”; o verbo também vai ao plural."
+        },
+        {
+          "type": "example",
+          "wrong": "As equipes estavam meias cansadas.",
+          "correct": "As equipes estavam meio cansadas.",
+          "explanation": "Aqui “meio” modifica o adjetivo “cansadas” e significa “um pouco”, por isso é advérbio invariável."
+        },
+        {
+          "type": "pitfall",
+          "text": "Não aplique uma regra pela aparência da palavra: “meia” varia em “meia hora”, mas “meio” fica invariável em “meio cansada”."
+        },
+        {
+          "type": "summary",
+          "text": "Identifique o substantivo determinado e faça a concordância; confira se “meio” ou “bastante” é adjetivo/quantificador ou advérbio."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "m03-l01-substantivos-adjetivos-e01",
+          "lessonId": "m03-l01-substantivos-adjetivos",
+          "type": "multiple_choice",
+          "prompt": "Qual frase concorda corretamente?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Seguem anexas as propostas revisadas."
+            },
+            {
+              "id": "b",
+              "text": "Segue anexas as propostas revisadas."
+            },
+            {
+              "id": "c",
+              "text": "Seguem anexo as propostas revisadas."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "“Anexas” e “seguem” concordam com “propostas”."
+        },
+        {
+          "id": "m03-l01-substantivos-adjetivos-e02",
+          "lessonId": "m03-l01-substantivos-adjetivos",
+          "type": "multiple_choice",
+          "prompt": "Qual frase usa “bastante” como advérbio invariável?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Recebemos bastantes solicitações."
+            },
+            {
+              "id": "b",
+              "text": "As equipes trabalharam bastante."
+            },
+            {
+              "id": "c",
+              "text": "Havia bastante dúvidas no relatório."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Em “trabalharam bastante”, a palavra modifica o verbo e não varia."
+        },
+        {
+          "id": "m03-l01-substantivos-adjetivos-e03",
+          "lessonId": "m03-l01-substantivos-adjetivos",
+          "type": "fill_blank",
+          "prompt": "Complete: “A consultora ficou ___ preocupada com o prazo.”",
+          "acceptedAnswers": ["meio"],
+          "caseSensitive": false,
+          "accentSensitive": true,
+          "explanation": "“Meio” significa “um pouco” e modifica “preocupada”; como advérbio, é invariável."
+        },
+        {
+          "id": "m03-l01-substantivos-adjetivos-e04",
+          "lessonId": "m03-l01-substantivos-adjetivos",
+          "type": "rewrite",
+          "prompt": "Corrija a concordância: “Foram encaminhado os documentos anexo.”",
+          "acceptedVariants": ["Foram encaminhados os documentos anexos."],
+          "rubric": [
+            "“encaminhados” concorda com “documentos”",
+            "“anexos” concorda com “documentos”"
+          ],
+          "modelAnswer": "Foram encaminhados os documentos anexos.",
+          "explanation": "Verbo no plural e adjetivo no masculino plural acompanham “documentos”."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "m03-l01-substantivos-adjetivos-f01",
+          "lessonId": "m03-l01-substantivos-adjetivos",
+          "front": "Como concorda um adjetivo com o substantivo?",
+          "back": "Em gênero e número: “proposta aprovada”, “documentos anexos”."
+        },
+        {
+          "id": "m03-l01-substantivos-adjetivos-f02",
+          "lessonId": "m03-l01-substantivos-adjetivos",
+          "front": "Quando “meio” fica invariável?",
+          "back": "Quando significa “um pouco” e modifica adjetivo ou advérbio: “meio tarde”, “meio cansada”."
+        },
+        {
+          "id": "m03-l01-substantivos-adjetivos-f03",
+          "lessonId": "m03-l01-substantivos-adjetivos",
+          "front": "Quando “bastante” varia?",
+          "back": "Quando determina um substantivo: “bastantes dúvidas”. Como advérbio, fica invariável: “trabalhou bastante”."
+        },
+        {
+          "id": "m03-l01-substantivos-adjetivos-f04",
+          "lessonId": "m03-l01-substantivos-adjetivos",
+          "front": "O que conferir em “anexo”?",
+          "back": "Se usado como adjetivo, concorda com o substantivo: “anexa a planilha”, “anexos os arquivos”."
+        }
+      ]
+    },
+    {
+      "id": "m03-l02-verbos-tempos-modos",
+      "title": "Verbos: tempo, modo e formas irregulares",
+      "prerequisites": ["m03-l01-substantivos-adjetivos"],
+      "blocks": [
+        {
+          "type": "objective",
+          "text": "Escolher formas verbais de uso frequente de acordo com o tempo, o modo e o modelo de conjugação."
+        },
+        {
+          "type": "theory",
+          "text": "O indicativo apresenta fatos, o subjuntivo costuma expressar hipótese, condição ou desejo, e o imperativo formula pedido ou orientação. Verbos derivados geralmente acompanham o modelo do verbo de origem: intervir segue vir (interveio); manter segue ter (mantiveram). “Reaver” é defectivo: na tradição normativa, só se conjuga nas formas em que “haver” contém v; evite inventar formas e reformule quando houver dúvida."
+        },
+        {
+          "type": "example",
+          "wrong": "A diretora interviu na reunião ontem.",
+          "correct": "A diretora interveio na reunião ontem.",
+          "explanation": "“Intervir” segue a conjugação de “vir”: ele veio, ele interveio."
+        },
+        {
+          "type": "example",
+          "wrong": "Se a empresa reaver os documentos, fará uma cópia.",
+          "correct": "Se a empresa reouver os documentos, fará uma cópia.",
+          "explanation": "No futuro do subjuntivo, a forma é “reouver”; “reaver” acompanha as formas de “haver” que contêm v."
+        },
+        {
+          "type": "pitfall",
+          "text": "Não conjugue automaticamente um derivado como se fosse regular: “intervir” não forma “interviu”; compare com “veio”."
+        },
+        {
+          "type": "summary",
+          "text": "Observe tempo e modo; use o verbo de origem para conferir derivados irregulares e reformule formas defectivas incertas."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "m03-l02-verbos-tempos-modos-e01",
+          "lessonId": "m03-l02-verbos-tempos-modos",
+          "type": "multiple_choice",
+          "prompt": "Qual forma está correta no passado?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A equipe interviu para corrigir o problema."
+            },
+            {
+              "id": "b",
+              "text": "A equipe interveio para corrigir o problema."
+            },
+            {
+              "id": "c",
+              "text": "A equipe interveio para corrigir o problema ontem e interviu hoje."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "“Interveio” é a forma de terceira pessoa do singular no pretérito perfeito, seguindo “veio”."
+        },
+        {
+          "id": "m03-l02-verbos-tempos-modos-e02",
+          "lessonId": "m03-l02-verbos-tempos-modos",
+          "type": "multiple_choice",
+          "prompt": "Complete: “Quando os técnicos ___ os equipamentos, farão o inventário.”",
+          "options": [
+            {
+              "id": "a",
+              "text": "mantiverem"
+            },
+            {
+              "id": "b",
+              "text": "manterem"
+            },
+            {
+              "id": "c",
+              "text": "manteram"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Depois de “quando” com valor futuro, usa-se o futuro do subjuntivo: “mantiverem”, como “tiverem”."
+        },
+        {
+          "id": "m03-l02-verbos-tempos-modos-e03",
+          "lessonId": "m03-l02-verbos-tempos-modos",
+          "type": "fill_blank",
+          "prompt": "Complete com o passado de “intervir”: “A gerente ___ para mediar a conversa.”",
+          "acceptedAnswers": ["interveio"],
+          "caseSensitive": false,
+          "accentSensitive": true,
+          "explanation": "O verbo “intervir” segue “vir”: “veio”, “interveio”."
+        },
+        {
+          "id": "m03-l02-verbos-tempos-modos-e04",
+          "lessonId": "m03-l02-verbos-tempos-modos",
+          "type": "rewrite",
+          "prompt": "Reescreva com forma clara, sem inventar uma forma de “reaver”: “Eu reavejo o valor amanhã.”",
+          "acceptedVariants": ["Eu recupero o valor amanhã."],
+          "rubric": [
+            "substituir a forma não padrão por “recupero”",
+            "preservar o sentido de obter o valor de volta"
+          ],
+          "modelAnswer": "Eu recupero o valor amanhã.",
+          "explanation": "“Recuperar” preserva o sentido e evita uma forma inexistente do defectivo “reaver”."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "m03-l02-verbos-tempos-modos-f01",
+          "lessonId": "m03-l02-verbos-tempos-modos",
+          "front": "Que forma de “intervir” corresponde a “veio”?",
+          "back": "Interveio: “A gerente interveio na conversa”."
+        },
+        {
+          "id": "m03-l02-verbos-tempos-modos-f02",
+          "lessonId": "m03-l02-verbos-tempos-modos",
+          "front": "Como se conjuga “manter” em “se eles ___ o acordo”?",
+          "back": "Mantiverem, seguindo o modelo de “ter”: tiverem."
+        },
+        {
+          "id": "m03-l02-verbos-tempos-modos-f03",
+          "lessonId": "m03-l02-verbos-tempos-modos",
+          "front": "O que é verbo defectivo?",
+          "back": "Verbo que não dispõe de todas as formas do paradigma; “reaver” é um caso tradicional."
+        },
+        {
+          "id": "m03-l02-verbos-tempos-modos-f04",
+          "lessonId": "m03-l02-verbos-tempos-modos",
+          "front": "Como evitar uma forma incerta de “reaver”?",
+          "back": "Use um sinônimo adequado, como “recuperar”, ou consulte uma fonte de conjugação confiável."
+        }
+      ]
+    },
+    {
+      "id": "m03-l03-pronomes-demonstrativos-relativos",
+      "title": "Pronomes: referência clara no espaço e no texto",
+      "prerequisites": ["m03-l02-verbos-tempos-modos"],
+      "blocks": [
+        {
+          "type": "objective",
+          "text": "Usar demonstrativos para situar referências e pronomes relativos para ligar informações sem perder clareza."
+        },
+        {
+          "type": "theory",
+          "text": "Em usos de proximidade, “este” se relaciona ao falante, “esse” ao interlocutor e “aquele” ao que está distante; no texto, demonstrativos retomam ou anunciam informações, e o contexto orienta a escolha. “Que” retoma pessoas ou coisas; “cujo” expressa posse e não vem seguido de artigo; “onde” retoma lugar, enquanto “em que” serve também para situações abstratas."
+        },
+        {
+          "type": "example",
+          "wrong": "A política mudou; aquilo é o ponto que explicarei a seguir.",
+          "correct": "A política mudou; este é o ponto que explicarei a seguir.",
+          "explanation": "“Este” pode anunciar o ponto que virá; “aquele/aquilo” aponta para algo distante no espaço, no tempo ou na organização do texto."
+        },
+        {
+          "type": "example",
+          "wrong": "A empresa cujo o contrato venceu pediu prazo.",
+          "correct": "A empresa cujo contrato venceu pediu prazo.",
+          "explanation": "“Cujo” já relaciona o possuidor e o nome seguinte; não se usa artigo depois dele."
+        },
+        {
+          "type": "pitfall",
+          "text": "“Cujo” concorda com o elemento possuído e não com o possuidor: “a autora cujo livro”, “o autor cujos livros”."
+        },
+        {
+          "type": "summary",
+          "text": "Aponte a referência com demonstrativos; use “cujo” sem artigo, “onde” para lugar e “em que” para lugar ou situação abstrata."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "m03-l03-pronomes-demonstrativos-relativos-e01",
+          "lessonId": "m03-l03-pronomes-demonstrativos-relativos",
+          "type": "multiple_choice",
+          "prompt": "Qual frase usa “onde” com referente de lugar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A reunião onde decidimos o prazo foi produtiva."
+            },
+            {
+              "id": "b",
+              "text": "O escritório onde trabalho fica no centro."
+            },
+            {
+              "id": "c",
+              "text": "A proposta onde concordamos foi aprovada."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "“Onde” retoma “escritório”, um lugar; para a reunião ou proposta, use “em que”."
+        },
+        {
+          "id": "m03-l03-pronomes-demonstrativos-relativos-e02",
+          "lessonId": "m03-l03-pronomes-demonstrativos-relativos",
+          "type": "multiple_choice",
+          "prompt": "Qual forma respeita o uso de “cujo”?",
+          "options": [
+            {
+              "id": "a",
+              "text": "O fornecedor cujo o prazo venceu foi avisado."
+            },
+            {
+              "id": "b",
+              "text": "O fornecedor cujo prazo venceu foi avisado."
+            },
+            {
+              "id": "c",
+              "text": "O fornecedor que prazo venceu foi avisado."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "“Cujo” liga o fornecedor ao prazo que lhe pertence e dispensa artigo."
+        },
+        {
+          "id": "m03-l03-pronomes-demonstrativos-relativos-e03",
+          "lessonId": "m03-l03-pronomes-demonstrativos-relativos",
+          "type": "fill_blank",
+          "prompt": "Complete com o relativo adequado: “A sala ___ faremos a entrevista fica no segundo andar.”",
+          "acceptedAnswers": ["em que", "na qual"],
+          "caseSensitive": false,
+          "accentSensitive": true,
+          "explanation": "A sala é lugar; “em que” e “na qual” estabelecem a relação espacial."
+        },
+        {
+          "id": "m03-l03-pronomes-demonstrativos-relativos-e04",
+          "lessonId": "m03-l03-pronomes-demonstrativos-relativos",
+          "type": "rewrite",
+          "prompt": "Evite “onde” para uma ideia abstrata: “O relatório onde constam os custos foi atualizado.”",
+          "acceptedVariants": [
+            "O relatório em que constam os custos foi atualizado."
+          ],
+          "rubric": [
+            "substituir “onde” por “em que”",
+            "preservar a referência ao relatório e o sentido"
+          ],
+          "modelAnswer": "O relatório em que constam os custos foi atualizado.",
+          "explanation": "“Relatório” não é lugar físico; “em que” faz a ligação adequada."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "m03-l03-pronomes-demonstrativos-relativos-f01",
+          "lessonId": "m03-l03-pronomes-demonstrativos-relativos",
+          "front": "Como diferenciar “este”, “esse” e “aquele” no espaço?",
+          "back": "Este: perto de quem fala; esse: perto de quem ouve; aquele: distante de ambos."
+        },
+        {
+          "id": "m03-l03-pronomes-demonstrativos-relativos-f02",
+          "lessonId": "m03-l03-pronomes-demonstrativos-relativos",
+          "front": "Como usar “cujo”?",
+          "back": "Indica posse entre dois nomes, concorda com o nome possuído e não aceita artigo depois."
+        },
+        {
+          "id": "m03-l03-pronomes-demonstrativos-relativos-f03",
+          "lessonId": "m03-l03-pronomes-demonstrativos-relativos",
+          "front": "Quando “onde” é adequado?",
+          "back": "Quando retoma lugar: “a sala onde trabalho”."
+        },
+        {
+          "id": "m03-l03-pronomes-demonstrativos-relativos-f04",
+          "lessonId": "m03-l03-pronomes-demonstrativos-relativos",
+          "front": "Que opção serve para situação abstrata?",
+          "back": "“Em que”: “o contexto em que ocorreu”, “a proposta em que concordamos”."
+        }
+      ]
+    },
+    {
+      "id": "m03-l04-conjuncoes-sentido-logico",
+      "title": "Conjunções: relações de sentido",
+      "prerequisites": ["m03-l03-pronomes-demonstrativos-relativos"],
+      "blocks": [
+        {
+          "type": "objective",
+          "text": "Escolher conjunções coordenativas e subordinativas de acordo com contraste, causa, conclusão, condição e concessão."
+        },
+        {
+          "type": "theory",
+          "text": "Conjunções coordenam palavras ou orações e deixam clara a relação lógica: “e” soma, “mas” contrasta, “portanto” conclui. Subordinativas ligam uma oração a outra relação: “porque” pode indicar causa; “se” condição; “embora” concessão e pede subjuntivo. A conjunção escolhida deve corresponder ao raciocínio, não apenas à pausa da frase."
+        },
+        {
+          "type": "example",
+          "wrong": "Embora o relatório estava completo, a equipe pediu ajustes.",
+          "correct": "Embora o relatório estivesse completo, a equipe pediu ajustes.",
+          "explanation": "“Embora” introduz concessão e pede o subjuntivo “estivesse”."
+        },
+        {
+          "type": "example",
+          "wrong": "Embora a equipe revisou o texto, restou um erro.",
+          "correct": "Embora a equipe tenha revisado o texto, restou um erro.",
+          "explanation": "“Embora” apresenta concessão e pede subjuntivo: “tenha revisado”."
+        },
+        {
+          "type": "pitfall",
+          "text": "“Embora” não significa “porque”: a concessão reconhece um fato que não impede o resultado apresentado."
+        },
+        {
+          "type": "summary",
+          "text": "Nomeie a relação lógica pretendida — soma, contraste, causa, conclusão, condição ou concessão — e escolha a conjunção compatível."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "m03-l04-conjuncoes-sentido-logico-e01",
+          "lessonId": "m03-l04-conjuncoes-sentido-logico",
+          "type": "multiple_choice",
+          "prompt": "Qual conjunção marca contraste?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A proposta é clara, mas precisa de revisão."
+            },
+            {
+              "id": "b",
+              "text": "A proposta é clara, portanto precisa de revisão."
+            },
+            {
+              "id": "c",
+              "text": "A proposta é clara, porque precisa de revisão."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "“Mas” contrapõe clareza e necessidade de revisão."
+        },
+        {
+          "id": "m03-l04-conjuncoes-sentido-logico-e02",
+          "lessonId": "m03-l04-conjuncoes-sentido-logico",
+          "type": "multiple_choice",
+          "prompt": "Qual forma completa a concessão?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Embora a equipe revisou, houve ajustes."
+            },
+            {
+              "id": "b",
+              "text": "Embora a equipe tenha revisado, houve ajustes."
+            },
+            {
+              "id": "c",
+              "text": "Embora a equipe revisará, houve ajustes."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "“Embora” pede subjuntivo; “tenha revisado” apresenta o fato como concessão."
+        },
+        {
+          "id": "m03-l04-conjuncoes-sentido-logico-e03",
+          "lessonId": "m03-l04-conjuncoes-sentido-logico",
+          "type": "fill_blank",
+          "prompt": "Complete com a conjunção de condição: “___ o fornecedor confirmar, enviaremos o pedido.”",
+          "acceptedAnswers": ["se"],
+          "caseSensitive": false,
+          "accentSensitive": true,
+          "explanation": "“Se” introduz a condição para enviar o pedido."
+        },
+        {
+          "id": "m03-l04-conjuncoes-sentido-logico-e04",
+          "lessonId": "m03-l04-conjuncoes-sentido-logico",
+          "type": "rewrite",
+          "prompt": "Una as frases com uma conjunção de conclusão: “Os dados foram conferidos. O relatório pode ser publicado.”",
+          "acceptedVariants": [
+            "Os dados foram conferidos; portanto, o relatório pode ser publicado."
+          ],
+          "rubric": [
+            "usar uma conjunção conclusiva, como “portanto”",
+            "manter a relação de conclusão entre as orações"
+          ],
+          "modelAnswer": "Os dados foram conferidos; portanto, o relatório pode ser publicado.",
+          "explanation": "“Portanto” apresenta a publicação como conclusão da conferência dos dados."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "m03-l04-conjuncoes-sentido-logico-f01",
+          "lessonId": "m03-l04-conjuncoes-sentido-logico",
+          "front": "Que sentido “mas” costuma marcar?",
+          "back": "Contraste ou oposição entre ideias."
+        },
+        {
+          "id": "m03-l04-conjuncoes-sentido-logico-f02",
+          "lessonId": "m03-l04-conjuncoes-sentido-logico",
+          "front": "Que modo verbal acompanha “embora” em uma concessão?",
+          "back": "Subjuntivo: “embora tenha revisado”."
+        },
+        {
+          "id": "m03-l04-conjuncoes-sentido-logico-f03",
+          "lessonId": "m03-l04-conjuncoes-sentido-logico",
+          "front": "O que “portanto” anuncia?",
+          "back": "Uma conclusão ou consequência lógica do que veio antes."
+        },
+        {
+          "id": "m03-l04-conjuncoes-sentido-logico-f04",
+          "lessonId": "m03-l04-conjuncoes-sentido-logico",
+          "front": "Que relação “se” pode introduzir?",
+          "back": "Condição: “Se aprovarmos hoje, publicaremos amanhã”."
+        }
+      ]
+    },
+    {
+      "id": "m03-l05-adverbios-preposicoes",
+      "title": "Advérbios e preposições em contexto",
+      "prerequisites": ["m03-l04-conjuncoes-sentido-logico"],
+      "blocks": [
+        {
+          "type": "objective",
+          "text": "Reconhecer advérbios como modificadores e preposições como conectores de relações entre palavras e ideias."
+        },
+        {
+          "type": "theory",
+          "text": "Advérbios modificam verbo, adjetivo ou outro advérbio, acrescentando circunstância ou intensidade: chegou cedo, muito claro, bastante longe. Em geral não variam para concordar com o substantivo. Preposições como “de”, “em”, “com”, “por” e “para” ligam termos e indicam relações de origem, lugar, instrumento, causa ou finalidade. O contexto define qual relação se quer expressar."
+        },
+        {
+          "type": "example",
+          "wrong": "As equipes chegaram cedas para a reunião.",
+          "correct": "As equipes chegaram cedo para a reunião.",
+          "explanation": "“Cedo” modifica o verbo “chegaram” e é advérbio invariável."
+        },
+        {
+          "type": "example",
+          "wrong": "A proposta foi enviada por revisão final.",
+          "correct": "A proposta foi enviada para revisão final.",
+          "explanation": "“Para” expressa finalidade; “por” indicaria outra relação e mudaria o sentido."
+        },
+        {
+          "type": "pitfall",
+          "text": "Não confunda palavra que acompanha um nome com advérbio: em “muitas propostas”, “muitas” determina o substantivo; em “trabalharam muito”, “muito” modifica o verbo."
+        },
+        {
+          "type": "summary",
+          "text": "Veja o que cada palavra modifica ou conecta. Advérbios acrescentam circunstância/intensidade; preposições relacionam termos."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "m03-l05-adverbios-preposicoes-e01",
+          "lessonId": "m03-l05-adverbios-preposicoes",
+          "type": "multiple_choice",
+          "prompt": "Qual frase usa um advérbio sem flexioná-lo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "As equipes chegaram cedo."
+            },
+            {
+              "id": "b",
+              "text": "As equipes chegaram cedas."
+            },
+            {
+              "id": "c",
+              "text": "As equipes chegaram cedos."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "“Cedo” modifica “chegaram” e não concorda com “equipes”."
+        },
+        {
+          "id": "m03-l05-adverbios-preposicoes-e02",
+          "lessonId": "m03-l05-adverbios-preposicoes",
+          "type": "multiple_choice",
+          "prompt": "Qual preposição indica finalidade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "O documento foi enviado para revisão."
+            },
+            {
+              "id": "b",
+              "text": "A equipe veio de Recife."
+            },
+            {
+              "id": "c",
+              "text": "A carta foi assinada por Ana."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "“Para revisão” indica a finalidade do envio."
+        },
+        {
+          "id": "m03-l05-adverbios-preposicoes-e03",
+          "lessonId": "m03-l05-adverbios-preposicoes",
+          "type": "fill_blank",
+          "prompt": "Complete com o advérbio invariável: “Os analistas trabalharam ___ para fechar o balanço.”",
+          "acceptedAnswers": ["muito", "bastante"],
+          "caseSensitive": false,
+          "accentSensitive": true,
+          "explanation": "“Muito” ou “bastante” modifica o verbo e não varia para concordar com “analistas”."
+        },
+        {
+          "id": "m03-l05-adverbios-preposicoes-e04",
+          "lessonId": "m03-l05-adverbios-preposicoes",
+          "type": "rewrite",
+          "prompt": "Corrija o advérbio: “As respostas estavam bastantes claras.”",
+          "acceptedVariants": ["As respostas estavam bastante claras."],
+          "rubric": [
+            "usar “bastante” como advérbio invariável",
+            "preservar o sentido de intensidade"
+          ],
+          "modelAnswer": "As respostas estavam bastante claras.",
+          "explanation": "“Bastante” modifica o adjetivo “claras” e, nesse uso, fica invariável."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "m03-l05-adverbios-preposicoes-f01",
+          "lessonId": "m03-l05-adverbios-preposicoes",
+          "front": "O que um advérbio pode modificar?",
+          "back": "Verbo, adjetivo ou outro advérbio: “chegou cedo”, “muito claro”, “bem longe”."
+        },
+        {
+          "id": "m03-l05-adverbios-preposicoes-f02",
+          "lessonId": "m03-l05-adverbios-preposicoes",
+          "front": "Advérbio concorda com o substantivo?",
+          "back": "Em geral, não: “as equipes chegaram cedo”, “estavam bastante claras”."
+        },
+        {
+          "id": "m03-l05-adverbios-preposicoes-f03",
+          "lessonId": "m03-l05-adverbios-preposicoes",
+          "front": "Que função uma preposição exerce?",
+          "back": "Liga termos e expressa relações como origem, lugar, meio, causa ou finalidade."
+        },
+        {
+          "id": "m03-l05-adverbios-preposicoes-f04",
+          "lessonId": "m03-l05-adverbios-preposicoes",
+          "front": "O que muda entre “por revisão” e “para revisão”?",
+          "back": "“Para revisão” indica finalidade; “por” introduz outras relações, como agente ou causa, conforme o contexto."
+        }
+      ]
+    }
+  ]
+}
