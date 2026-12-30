@@ -3,5 +3,5 @@
   "identifier": "default",
   "description": "Permissões básicas da janela principal do Analfabetus.",
   "windows": ["main"],
-  "permissions": ["core:default"]
+  "permissions": ["core:default", "sql:default"]
 }
