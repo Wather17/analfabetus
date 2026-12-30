@@ -2,3 +2,8 @@
 /.agent-init-backups/
 # Synced GitHub issues
 /issues/
+node_modules/
+dist/
+src-tauri/target/
+content/drafts/*.tmp
+.env
