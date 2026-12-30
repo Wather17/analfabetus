@@ -1,0 +1,612 @@
+{
+  "id": "m01",
+  "title": "Ortografia e acentuação",
+  "description": "Decisões ortográficas frequentes para escrever com segurança em situações adultas e profissionais.",
+  "status": "published",
+  "prerequisites": [],
+  "lessons": [
+    {
+      "id": "m01-l01-acentuacao-geral",
+      "title": "Acentuação gráfica sem decoreba",
+      "prerequisites": [],
+      "blocks": [
+        {
+          "type": "objective",
+          "text": "Usar a posição da sílaba tônica e a terminação para conferir acentos em oxítonas, paroxítonas, proparoxítonas e hiatos."
+        },
+        {
+          "type": "theory",
+          "text": "Toda proparoxítona é acentuada: público, lâmpada. Oxítonas são acentuadas quando terminam em a(s), e(s), o(s), em ou ens: café, cipó, também, parabéns. Paroxítonas também recebem acento em terminações como -l, -r, -n, -x, -i(s), -us, -um/-uns, -ão/-ãos, -ã/-ãs e ditongo: fácil, caráter, álbum, órfã. Há outras terminações e regras próprias. Em hiatos, i e u tônicos ficam acentuados quando formam sílaba sozinhos ou com s: sa-í-da, ba-ú, pa-ís. Antes de decidir, separe as sílabas e localize a tonicidade."
+        },
+        {
+          "type": "example",
+          "wrong": "A saida do pais foi adiada.",
+          "correct": "A saída do país foi adiada.",
+          "explanation": "Saída e país têm i tônico em hiato, sozinho na sílaba ou acompanhado de s; por isso, recebem acento."
+        },
+        {
+          "type": "example",
+          "wrong": "O relatorio está publico.",
+          "correct": "O relatório está público.",
+          "explanation": "Relatório e público são proparoxítonas. Todas as proparoxítonas recebem acento gráfico."
+        },
+        {
+          "type": "pitfall",
+          "text": "Não use a regra da terminação antes de localizar a sílaba tônica. A terminação -a, por exemplo, não basta para acentuar uma palavra paroxítona como casa."
+        },
+        {
+          "type": "summary",
+          "text": "Separe sílabas, localize a tônica e só então aplique a regra de oxítona, paroxítona, proparoxítona ou hiato."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "m01-l01-e01",
+          "lessonId": "m01-l01-acentuacao-geral",
+          "type": "multiple_choice",
+          "prompt": "Qual frase está acentuada corretamente?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A análise identificou um problema recorrente."
+            },
+            {
+              "id": "b",
+              "text": "A analise identificou um problema recorrente."
+            },
+            {
+              "id": "c",
+              "text": "A análize identificou um problema recorrente."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Análise é proparoxítona e recebe acento; análise também se escreve com s."
+        },
+        {
+          "id": "m01-l01-e02",
+          "lessonId": "m01-l01-acentuacao-geral",
+          "type": "multiple_choice",
+          "prompt": "Qual palavra completa a frase? “A equipe fará a _____ dos dados antes da reunião.”",
+          "options": [
+            { "id": "a", "text": "conferencia" },
+            { "id": "b", "text": "conferência" },
+            { "id": "c", "text": "conferênçia" }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Conferência é paroxítona terminada em ditongo e recebe acento. A grafia é com c, não ç."
+        },
+        {
+          "id": "m01-l01-e03",
+          "lessonId": "m01-l01-acentuacao-geral",
+          "type": "fill_blank",
+          "prompt": "Complete com a forma correta: “A _____ da proposta ocorre na sexta-feira.”",
+          "acceptedAnswers": ["análise"],
+          "caseSensitive": false,
+          "accentSensitive": true,
+          "explanation": "Análise é proparoxítona; o acento agudo marca a sílaba tônica."
+        },
+        {
+          "id": "m01-l01-e04",
+          "lessonId": "m01-l01-acentuacao-geral",
+          "type": "rewrite",
+          "prompt": "Reescreva com os acentos necessários: “A saida do pais foi adiada; o publico recebera novo aviso.”",
+          "acceptedVariants": [
+            "A saída do país foi adiada; o público receberá novo aviso."
+          ],
+          "rubric": [
+            "acentuar saída e país por serem hiatos com i tônico",
+            "acentuar público por ser proparoxítona",
+            "acentuar receberá por ser oxítona terminada em a"
+          ],
+          "modelAnswer": "A saída do país foi adiada; o público receberá novo aviso.",
+          "explanation": "A revisão reúne duas regras de hiato, a regra das proparoxítonas e a das oxítonas terminadas em a."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "m01-l01-f01",
+          "lessonId": "m01-l01-acentuacao-geral",
+          "front": "Qual é a regra geral de acentuação das proparoxítonas?",
+          "back": "Todas recebem acento gráfico: público, lâmpada, relatório."
+        },
+        {
+          "id": "m01-l01-f02",
+          "lessonId": "m01-l01-acentuacao-geral",
+          "front": "Dê duas terminações que acentuam oxítonas.",
+          "back": "A(s), E(s), O(s), EM ou ENS: café, cipó, também, parabéns."
+        },
+        {
+          "id": "m01-l01-f03",
+          "lessonId": "m01-l01-acentuacao-geral",
+          "front": "Quando i ou u tônico de hiato costuma receber acento?",
+          "back": "Quando fica sozinho na sílaba ou acompanhado de s: saída, baú, país."
+        },
+        {
+          "id": "m01-l01-f04",
+          "lessonId": "m01-l01-acentuacao-geral",
+          "front": "Qual passo ajuda a escolher a regra de acentuação?",
+          "back": "Separar as sílabas e localizar a sílaba tônica antes de olhar a terminação."
+        }
+      ]
+    },
+    {
+      "id": "m01-l02-diferenciais-ditongos",
+      "title": "Acentos diferenciais e ditongos",
+      "prerequisites": ["m01-l01-acentuacao-geral"],
+      "blocks": [
+        {
+          "type": "objective",
+          "text": "Distinguir os poucos acentos diferenciais mantidos e aplicar a regra atual aos ditongos abertos em palavras paroxítonas."
+        },
+        {
+          "type": "theory",
+          "text": "Mantêm-se pôde (passado) para diferenciar de pode (presente) e pôr (verbo) para diferenciar de por (preposição). Têm e vêm levam circunflexo na terceira pessoa do plural, em contraste com tem e vem no singular. Ditongos abertos éi e ói não recebem acento nas paroxítonas: ideia, assembleia, heroico. Em oxítonas e monossílabos tônicos, o acento continua: papéis, herói, dói."
+        },
+        {
+          "type": "example",
+          "wrong": "Ontem ele pode revisar o texto; hoje vai por a assinatura.",
+          "correct": "Ontem ele pôde revisar o texto; hoje vai pôr a assinatura.",
+          "explanation": "Pôde distingue o passado de pode, presente. Pôr (verbo) mantém acento para se distinguir da preposição por."
+        },
+        {
+          "type": "example",
+          "wrong": "A idéia agradou aos herois da comissão.",
+          "correct": "A ideia agradou aos heróis da comissão.",
+          "explanation": "Ideia é paroxítona com ditongo aberto e não recebe acento; heróis é oxítona e mantém o acento."
+        },
+        {
+          "type": "pitfall",
+          "text": "Não estenda pôde e pôr a todos os pares de palavras. Para pode no presente, tem/vem no singular e por como preposição, não se usa acento diferencial."
+        },
+        {
+          "type": "summary",
+          "text": "Pôde e pôr preservam acento diferencial; têm/vêm distinguem plural; ideia, assembleia e heroico não levam acento no ditongo aberto por serem paroxítonas."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "m01-l02-e01",
+          "lessonId": "m01-l02-diferenciais-ditongos",
+          "type": "multiple_choice",
+          "prompt": "Qual alternativa está correta?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A ideia foi aprovada, mas ontem a diretora não pôde comparecer."
+            },
+            {
+              "id": "b",
+              "text": "A idéia foi aprovada, mas ontem a diretora não pode comparecer."
+            },
+            {
+              "id": "c",
+              "text": "A idéia foi aprovada, mas ontem a diretora não pôde comparecer."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Ideia não recebe acento por ser paroxítona com ditongo aberto; pôde marca o passado."
+        },
+        {
+          "id": "m01-l02-e02",
+          "lessonId": "m01-l02-diferenciais-ditongos",
+          "type": "multiple_choice",
+          "prompt": "Escolha a frase que diferencia corretamente singular e plural.",
+          "options": [
+            { "id": "a", "text": "A equipe têm prazo; as equipes tem prazos." },
+            { "id": "b", "text": "A equipe tem prazo; as equipes têm prazos." },
+            { "id": "c", "text": "A equipe têm prazo; as equipes têm prazos." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Tem é a forma singular; têm é a forma plural do verbo ter."
+        },
+        {
+          "id": "m01-l02-e03",
+          "lessonId": "m01-l02-diferenciais-ditongos",
+          "type": "fill_blank",
+          "prompt": "Complete: “A proposta _____ (pôde/pode) ser aprovada ontem, mas não foi.”",
+          "acceptedAnswers": ["pôde"],
+          "caseSensitive": false,
+          "accentSensitive": true,
+          "explanation": "O marcador “ontem” pede o pretérito pôde, com acento diferencial."
+        },
+        {
+          "id": "m01-l02-e04",
+          "lessonId": "m01-l02-diferenciais-ditongos",
+          "type": "rewrite",
+          "prompt": "Corrija os acentos: “A assembléia decidiu que o diretor pode por o aviso no mural.”",
+          "acceptedVariants": [
+            "A assembleia decidiu que o diretor pode pôr o aviso no mural."
+          ],
+          "rubric": [
+            "escrever assembleia sem acento por ser paroxítona com ditongo aberto",
+            "manter pode sem acento no presente",
+            "acentuar pôr por ser verbo"
+          ],
+          "modelAnswer": "A assembleia decidiu que o diretor pode pôr o aviso no mural.",
+          "explanation": "A frase combina uma paroxítona com ditongo aberto sem acento, uma forma presente e o acento diferencial do verbo pôr."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "m01-l02-f01",
+          "lessonId": "m01-l02-diferenciais-ditongos",
+          "front": "Quais acentos diferenciais verbais são mantidos em pôde/pode e pôr/por?",
+          "back": "Pôde indica passado; pôr é verbo. Pode é presente e por é preposição."
+        },
+        {
+          "id": "m01-l02-f02",
+          "lessonId": "m01-l02-diferenciais-ditongos",
+          "front": "Como se escrevem tem e têm?",
+          "back": "Tem para singular; têm para plural."
+        },
+        {
+          "id": "m01-l02-f03",
+          "lessonId": "m01-l02-diferenciais-ditongos",
+          "front": "Por que ideia e heroico têm grafias de acentuação diferentes?",
+          "back": "Ideia é paroxítona e não acentua o ditongo aberto; herói é oxítona e mantém o acento."
+        },
+        {
+          "id": "m01-l02-f04",
+          "lessonId": "m01-l02-diferenciais-ditongos",
+          "front": "Como se escreve a forma plural de vir?",
+          "back": "Vêm, com circunflexo: eles vêm. No singular, ele vem."
+        }
+      ]
+    },
+    {
+      "id": "m01-l03-hifen",
+      "title": "Hífen em prefixos comuns",
+      "prerequisites": ["m01-l02-diferenciais-ditongos"],
+      "blocks": [
+        {
+          "type": "objective",
+          "text": "Aplicar regras frequentes de hífen em formações com prefixo, sem generalizar uma regra única para todos os compostos."
+        },
+        {
+          "type": "theory",
+          "text": "Em prefixos terminados em vogal, usa-se hífen antes de palavra iniciada pela mesma vogal: micro-ondas, anti-inflamatório. Se as vogais são diferentes, em geral se juntam: autoescola, infraestrutura. Com prefixo terminado em vogal antes de r ou s, em geral não há hífen e a consoante se duplica: antirracista, minissaia. Usa-se hífen antes de h: anti-higiênico. Há exceções próprias de alguns prefixos e palavras, então confirme casos fora desses padrões."
+        },
+        {
+          "type": "example",
+          "wrong": "A empresa instalou um microondas e refez a infra-estrutura.",
+          "correct": "A empresa instalou um micro-ondas e refez a infraestrutura.",
+          "explanation": "Micro-ondas mantém o hífen porque as vogais de encontro são iguais. Infraestrutura junta vogais diferentes."
+        },
+        {
+          "type": "example",
+          "wrong": "O relatório descreve uma ação anti-racista.",
+          "correct": "O relatório descreve uma ação antirracista.",
+          "explanation": "Com o prefixo terminado em vogal antes de r, em regra não se usa hífen e dobra-se o r."
+        },
+        {
+          "type": "pitfall",
+          "text": "Não aplique “vogais diferentes juntam” a qualquer prefixo sem conferir exceções. Por exemplo, o prefixo co- costuma se aglutinar, inclusive diante de o: coobrigação."
+        },
+        {
+          "type": "summary",
+          "text": "Mesma vogal costuma pedir hífen; vogais diferentes costumam se juntar; r e s depois de prefixo em vogal costumam dobrar; antes de h, mantém-se o hífen."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "m01-l03-e01",
+          "lessonId": "m01-l03-hifen",
+          "type": "multiple_choice",
+          "prompt": "Qual grafia está correta?",
+          "options": [
+            { "id": "a", "text": "micro-ondas" },
+            { "id": "b", "text": "microondas" },
+            { "id": "c", "text": "micro ondas" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "O prefixo micro- termina em o e o segundo elemento começa com o; usa-se hífen."
+        },
+        {
+          "id": "m01-l03-e02",
+          "lessonId": "m01-l03-hifen",
+          "type": "multiple_choice",
+          "prompt": "Qual forma segue a regra para prefixo em vogal diante de s?",
+          "options": [
+            { "id": "a", "text": "mini-saia" },
+            { "id": "b", "text": "minissaia" },
+            { "id": "c", "text": "mini saia" }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Sem hífen, o s é duplicado: minissaia."
+        },
+        {
+          "id": "m01-l03-e03",
+          "lessonId": "m01-l03-hifen",
+          "type": "fill_blank",
+          "prompt": "Complete com a grafia correta: “A organização promove uma campanha _____ (anti-higiênica/antihigiênica).”",
+          "acceptedAnswers": ["anti-higiênica"],
+          "caseSensitive": false,
+          "accentSensitive": true,
+          "explanation": "Antes de h, mantém-se o hífen. Higiênica também leva acento por ser proparoxítona."
+        },
+        {
+          "id": "m01-l03-e04",
+          "lessonId": "m01-l03-hifen",
+          "type": "rewrite",
+          "prompt": "Corrija as formações: “A auto-escola adotou uma política anti-racista e comprou um microondas.”",
+          "acceptedVariants": [
+            "A autoescola adotou uma política antirracista e comprou um micro-ondas."
+          ],
+          "rubric": [
+            "juntar auto + escola porque as vogais de encontro são diferentes",
+            "retirar o hífen e dobrar r em antirracista",
+            "manter o hífen em micro-ondas porque há vogais iguais"
+          ],
+          "modelAnswer": "A autoescola adotou uma política antirracista e comprou um micro-ondas.",
+          "explanation": "As três formações mostram padrões diferentes; não se deve inserir hífen automaticamente após todo prefixo."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "m01-l03-f01",
+          "lessonId": "m01-l03-hifen",
+          "front": "Como fica o hífen quando o prefixo termina na mesma vogal com que começa a palavra seguinte?",
+          "back": "Em geral, usa-se hífen: micro-ondas, anti-inflamatório."
+        },
+        {
+          "id": "m01-l03-f02",
+          "lessonId": "m01-l03-hifen",
+          "front": "O que ocorre com r ou s após prefixo terminado em vogal?",
+          "back": "Em geral, não se usa hífen e a consoante dobra: antirracista, minissaia."
+        },
+        {
+          "id": "m01-l03-f03",
+          "lessonId": "m01-l03-hifen",
+          "front": "Como se escreve auto + escola?",
+          "back": "Autoescola, sem hífen, porque as vogais de encontro são diferentes."
+        },
+        {
+          "id": "m01-l03-f04",
+          "lessonId": "m01-l03-hifen",
+          "front": "Como se escreve prefixo antes de palavra iniciada por h?",
+          "back": "Com hífen: anti-higiênico."
+        }
+      ]
+    },
+    {
+      "id": "m01-l04-porques",
+      "title": "Os quatro porquês na escrita real",
+      "prerequisites": ["m01-l03-hifen"],
+      "blocks": [
+        {
+          "type": "objective",
+          "text": "Escolher entre por que, por quê, porque e porquê conforme a função e a posição na frase."
+        },
+        {
+          "type": "theory",
+          "text": "Por que separado aparece em perguntas diretas e indiretas e pode equivaler a “por qual razão”: Por que mudou? Não sei por que mudou. Por quê, separado e com acento, fica no fim da pergunta ou antes de pausa forte: Mudou por quê? Porque junto e sem acento introduz causa ou explicação: Mudou porque havia erro. Porquê junto e com acento é substantivo, normalmente acompanhado de determinante: explicou o porquê; há vários porquês."
+        },
+        {
+          "type": "example",
+          "wrong": "O setor perguntou porque o prazo mudou.",
+          "correct": "O setor perguntou por que o prazo mudou.",
+          "explanation": "A frase contém uma pergunta indireta: perguntou por qual razão o prazo mudou."
+        },
+        {
+          "type": "example",
+          "wrong": "O prazo mudou por que havia uma falha.",
+          "correct": "O prazo mudou porque havia uma falha.",
+          "explanation": "Porque junto introduz a causa da mudança."
+        },
+        {
+          "type": "pitfall",
+          "text": "A pontuação não decide tudo sozinha. Em pergunta indireta, por que permanece separado: “Quero entender por que o sistema parou.”"
+        },
+        {
+          "type": "summary",
+          "text": "Pergunta/razão: por que; pergunta no fim: por quê; causa: porque; substantivo com determinante: o porquê."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "m01-l04-e01",
+          "lessonId": "m01-l04-porques",
+          "type": "multiple_choice",
+          "prompt": "Complete: “O fornecedor não explicou _____ atrasou a entrega.”",
+          "options": [
+            { "id": "a", "text": "porque" },
+            { "id": "b", "text": "por que" },
+            { "id": "c", "text": "porquê" }
+          ],
+          "correctOptionId": "b",
+          "explanation": "É uma pergunta indireta: não explicou por qual razão atrasou."
+        },
+        {
+          "id": "m01-l04-e02",
+          "lessonId": "m01-l04-porques",
+          "type": "multiple_choice",
+          "prompt": "Qual frase usa porquê como substantivo?",
+          "options": [
+            { "id": "a", "text": "Ainda não conhecemos o porquê da mudança." },
+            { "id": "b", "text": "Por que a mudança ocorreu?" },
+            { "id": "c", "text": "A mudança ocorreu porque havia risco." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "O artigo “o” acompanha o substantivo porquê, que significa motivo."
+        },
+        {
+          "id": "m01-l04-e03",
+          "lessonId": "m01-l04-porques",
+          "type": "fill_blank",
+          "prompt": "Complete: “A reunião foi adiada _____ (porque/por que) o sistema estava indisponível.”",
+          "acceptedAnswers": ["porque"],
+          "caseSensitive": false,
+          "accentSensitive": true,
+          "explanation": "Porque junto introduz a causa do adiamento."
+        },
+        {
+          "id": "m01-l04-e04",
+          "lessonId": "m01-l04-porques",
+          "type": "rewrite",
+          "prompt": "Corrija os porquês: “Ninguém sabe porque o arquivo sumiu. Esse é o motivo por quê pedimos outra cópia.”",
+          "acceptedVariants": [
+            "Ninguém sabe por que o arquivo sumiu. Esse é o motivo por que pedimos outra cópia."
+          ],
+          "rubric": [
+            "usar por que em pergunta indireta após “sabe”",
+            "usar por que com sentido de pelo qual após “motivo”",
+            "preservar a acentuação vigente sem criar porquê como substantivo"
+          ],
+          "modelAnswer": "Ninguém sabe por que o arquivo sumiu. Esse é o motivo por que pedimos outra cópia.",
+          "explanation": "O primeiro caso expressa uma pergunta indireta; o segundo equivale a “pelo qual motivo” e também fica separado."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "m01-l04-f01",
+          "lessonId": "m01-l04-porques",
+          "front": "Como escrever por que numa pergunta indireta?",
+          "back": "Separado e sem acento: “Não sei por que mudou.”"
+        },
+        {
+          "id": "m01-l04-f02",
+          "lessonId": "m01-l04-porques",
+          "front": "Quando se escreve por quê?",
+          "back": "Separado e com acento quando fica no fim da pergunta ou antes de pausa forte: “Mudou por quê?”"
+        },
+        {
+          "id": "m01-l04-f03",
+          "lessonId": "m01-l04-porques",
+          "front": "Qual porquê introduz uma causa?",
+          "back": "Porque, junto e sem acento: “Mudou porque havia erro.”"
+        },
+        {
+          "id": "m01-l04-f04",
+          "lessonId": "m01-l04-porques",
+          "front": "Como reconhecer porquê substantivo?",
+          "back": "É junto e acentuado, costuma vir com determinante e significa motivo: “o porquê”, “vários porquês”."
+        }
+      ]
+    },
+    {
+      "id": "m01-l05-palavras-confundidas",
+      "title": "Palavras que mudam o sentido",
+      "prerequisites": ["m01-l04-porques"],
+      "blocks": [
+        {
+          "type": "objective",
+          "text": "Distinguir pares e trios de palavras com grafia ou som próximos em mensagens, relatórios e registros formais."
+        },
+        {
+          "type": "theory",
+          "text": "Mal é o contrário de bem; mau é o contrário de bom. Mas indica oposição; mais indica quantidade ou intensidade. Há (verbo haver) pode marcar tempo passado ou existência; a pode indicar distância ou tempo futuro. Onde aponta localização sem ideia de movimento; aonde indica destino com verbo que pede a preposição a. Seção é divisão, sessão é reunião/período e cessão é ato de ceder. Ratificar é confirmar; retificar é corrigir."
+        },
+        {
+          "type": "example",
+          "wrong": "O técnico retificou a assinatura do acordo e depois ratificou os dados da planilha.",
+          "correct": "O técnico ratificou o acordo e depois retificou os dados da planilha.",
+          "explanation": "Ratificar é confirmar o acordo; retificar é corrigir os dados."
+        },
+        {
+          "type": "example",
+          "wrong": "Aonde fica o arquivo que você procura?",
+          "correct": "Onde fica o arquivo que você procura?",
+          "explanation": "O verbo ficar indica localização, sem deslocamento a um destino; por isso, usa-se onde."
+        },
+        {
+          "type": "pitfall",
+          "text": "Pergunte qual palavra cabe pelo sentido: “bem/bom”, “oposição/quantidade”, “local/destino”, “confirmar/corrigir”. A semelhança sonora não basta para decidir."
+        },
+        {
+          "type": "summary",
+          "text": "Mal/bem, mau/bom; mas/oposição, mais/quantidade; há/passado ou existência, a/distância ou futuro; onde/local, aonde/destino; seção/divisão, sessão/encontro, cessão/ato de ceder; ratificar/confirmar, retificar/corrigir."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "m01-l05-e01",
+          "lessonId": "m01-l05-palavras-confundidas",
+          "type": "multiple_choice",
+          "prompt": "Complete: “O cliente pediu a _____ (retificação/ratificação) do endereço no cadastro.”",
+          "options": [
+            { "id": "a", "text": "retificação" },
+            { "id": "b", "text": "ratificação" },
+            { "id": "c", "text": "sessão" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Retificar é corrigir; o cliente quer corrigir o endereço."
+        },
+        {
+          "id": "m01-l05-e02",
+          "lessonId": "m01-l05-palavras-confundidas",
+          "type": "multiple_choice",
+          "prompt": "Qual frase está correta para indicar um compromisso que ocorrerá daqui a duas semanas?",
+          "options": [
+            { "id": "a", "text": "A reunião será há duas semanas." },
+            { "id": "b", "text": "A reunião será daqui a duas semanas." },
+            { "id": "c", "text": "A reunião será a duas semanas atrás." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "A preposição a marca tempo futuro. Há indica tempo decorrido ou existência."
+        },
+        {
+          "id": "m01-l05-e03",
+          "lessonId": "m01-l05-palavras-confundidas",
+          "type": "fill_blank",
+          "prompt": "Complete: “O servidor funcionou _____ (mal/mau) durante a atualização.”",
+          "acceptedAnswers": ["mal"],
+          "caseSensitive": false,
+          "accentSensitive": false,
+          "explanation": "Mal é advérbio e se opõe a bem: funcionou bem ou mal."
+        },
+        {
+          "id": "m01-l05-e04",
+          "lessonId": "m01-l05-palavras-confundidas",
+          "type": "rewrite",
+          "prompt": "Corrija as palavras pelo sentido: “O parecer foi mau escrito, mas o conteúdo foi retificado após a sessão.” O parecer ficou escrito de forma ruim; o conteúdo foi confirmado, não corrigido.",
+          "acceptedVariants": [
+            "O parecer foi mal escrito, mas o conteúdo foi ratificado após a sessão."
+          ],
+          "rubric": [
+            "manter mal como contrário de bem, qualificando “escrito”",
+            "usar ratificado com o sentido de confirmado",
+            "usar sessão para indicar uma reunião ou período de atividade"
+          ],
+          "modelAnswer": "O parecer foi mal escrito, mas o conteúdo foi ratificado após a sessão.",
+          "explanation": "A frase já está correta. Mal qualifica a forma de escrever; ratificar significa confirmar; sessão designa o encontro. A tarefa é revisar o sentido antes de trocar palavras parecidas."
+        },
+        {
+          "id": "m01-l05-e05",
+          "lessonId": "m01-l05-palavras-confundidas",
+          "type": "fill_blank",
+          "prompt": "Complete: “A _____ (seção/sessão/cessão) de atendimento começa às 14h.”",
+          "acceptedAnswers": ["sessão"],
+          "caseSensitive": false,
+          "accentSensitive": true,
+          "explanation": "Sessão é um período de atividade ou uma reunião. Seção é uma divisão; cessão é o ato de ceder."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "m01-l05-f01",
+          "lessonId": "m01-l05-palavras-confundidas",
+          "front": "Qual é a diferença entre mal e mau?",
+          "back": "Mal é o contrário de bem; mau é o contrário de bom."
+        },
+        {
+          "id": "m01-l05-f02",
+          "lessonId": "m01-l05-palavras-confundidas",
+          "front": "Quando usar há e quando usar a para tempo?",
+          "back": "Há marca tempo passado ou existência; a pode marcar tempo futuro: há duas semanas / daqui a duas semanas."
+        },
+        {
+          "id": "m01-l05-f03",
+          "lessonId": "m01-l05-palavras-confundidas",
+          "front": "Qual diferença entre onde e aonde?",
+          "back": "Onde indica localização; aonde indica destino com ideia de movimento e preposição a."
+        },
+        {
+          "id": "m01-l05-f04",
+          "lessonId": "m01-l05-palavras-confundidas",
+          "front": "Qual diferença entre ratificar e retificar?",
+          "back": "Ratificar é confirmar; retificar é corrigir."
+        }
+      ]
+    }
+  ]
+}
