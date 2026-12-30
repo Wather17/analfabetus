@@ -1,3 +1,10 @@
 # Documentação do projeto
 
-Use este índice para ligar guias de uso, decisões e casos de borda do projeto. Em cada guia, indique como começar e como conferir o resultado.
+Guias de referência para desenvolver e manter o Analfabetus:
+
+- [Arquitetura](architecture.md): stack, camadas, persistência e estrutura do repositório.
+- [Currículo](curriculum.md): módulos, DAG, pré-requisitos e regra de domínio.
+- [Pipeline de conteúdo](content-pipeline.md): formato pedagógico, ingestão, revisão e publicação.
+- [Setup Linux Mint](setup-linux.md): dependências nativas e comandos para conferir a instalação.
+
+Comece pelo [README do projeto](../README.md) para uma visão geral.
