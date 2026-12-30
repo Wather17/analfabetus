@@ -42,6 +42,12 @@ Na trilha, abra uma lição disponível. A aba **Estudar** apresenta objetivo, t
 
 Questões de completar respeitam a configuração de acentos do conteúdo e mostram a dica cadastrada. Reescritas que não correspondem exatamente a uma variante aceita exibem o modelo e a rubrica para autoavaliação offline. Ao responder cada exercício pela primeira vez, os flashcards da lição entram na fila FSRS com vencimento imediato. A conclusão ainda exige ao menos 80% de acerto nas respostas mais recentes e nenhum erro pendente.
 
+## Revisar cartões e erros
+
+Em **Revisão SRS**, use **Mostrar resposta** ou `Espaço`, depois avalie a lembrança em **Errei**, **Difícil**, **Bom** ou **Fácil** (teclas `1` a `4`). A previsão de intervalo aparece em cada opção; a avaliação salva o cartão e o histórico FSRS antes de avançar. Atalhos são ignorados enquanto o foco estiver num campo de entrada.
+
+No **Caderno de Erros**, filtre por pendentes ou resolvidos e, se quiser, por módulo. Exercícios pendentes podem ser respondidos ali; uma resposta correta registra a tentativa, marca o erro como resolvido e atualiza o desbloqueio da trilha. As respostas e o caderno continuam locais neste dispositivo.
+
 ## Conferir
 
 Execute `npm run content:validate` na raiz. O validador confere o schema, IDs e referências de pré-requisito; uma falha lista os caminhos e mensagens que precisam de revisão.
