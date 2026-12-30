@@ -15,7 +15,11 @@ describe('App', () => {
     ).toBeInTheDocument()
     fireEvent.click(screen.getByRole('button', { name: 'Revisão SRS' }))
     expect(
-      screen.getByRole('heading', { name: 'Revisão SRS' }),
+      await screen.findByRole('heading', { name: 'Tudo em dia!' }),
+    ).toBeInTheDocument()
+    fireEvent.click(screen.getByRole('button', { name: 'Caderno de Erros' }))
+    expect(
+      await screen.findByRole('heading', { name: 'Caderno de Erros' }),
     ).toBeInTheDocument()
     fireEvent.click(screen.getByRole('button', { name: 'Configurações' }))
     expect(

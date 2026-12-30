@@ -2,27 +2,20 @@ import { Layout } from './components/Layout'
 import { AppStateProvider, useAppState } from './context/AppStateContext'
 import { TrackPage } from './pages/TrackPage'
 import { LessonPage } from './pages/LessonPage'
+import { ReviewPage } from './pages/ReviewPage'
+import { MistakesPage } from './pages/MistakesPage'
 
 function CurrentPage() {
   const { activeView, selectedLessonId } = useAppState()
   if (activeView === 'lesson' && selectedLessonId)
     return <LessonPage key={selectedLessonId} lessonId={selectedLessonId} />
   if (activeView === 'track' || activeView === 'lesson') return <TrackPage />
-  const page =
-    activeView === 'review'
-      ? [
-          'Revisão SRS',
-          'Os cartões vencidos aparecerão aqui para você revisar no seu ritmo.',
-        ]
-      : activeView === 'mistakes'
-        ? [
-            'Caderno de Erros',
-            'Seus erros pendentes e as explicações para retomá-los aparecerão aqui.',
-          ]
-        : [
-            'Configurações',
-            'As preferências do aplicativo ficarão disponíveis aqui.',
-          ]
+  if (activeView === 'review') return <ReviewPage />
+  if (activeView === 'mistakes') return <MistakesPage />
+  const page = [
+    'Configurações',
+    'As preferências do aplicativo ficarão disponíveis aqui.',
+  ]
 
   return (
     <section className="page-content placeholder-page">
