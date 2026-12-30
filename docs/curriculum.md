@@ -36,6 +36,12 @@ Os IDs usados no JSON são `m01` a `m06`. O título completo de cada módulo e s
 
 Por padrão, uma lição fica concluída quando todos os seus exercícios têm tentativa registrada, a última resposta de pelo menos 80% deles está correta e não há erro pendente daquela lição. Uma lição só fica disponível depois da conclusão de todos os seus pré-requisitos. O progresso do módulo deriva das lições; os cartões FSRS têm sua agenda própria e não alteram o limiar de domínio.
 
+## Usar uma micro-lição
+
+Na trilha, abra uma lição disponível. A aba **Estudar** apresenta objetivo, teoria, exemplos comentados, ponto de atenção e resumo; **Começar prática** abre os exercícios. A aba **Praticar** também pode ser acessada diretamente. As respostas são avaliadas assim que confirmadas e cada tentativa atualiza o progresso e o Caderno de Erros. Uma resposta incorreta pode ser refeita; acertar numa nova tentativa resolve o erro pendente daquele exercício.
+
+Questões de completar respeitam a configuração de acentos do conteúdo e mostram a dica cadastrada. Reescritas que não correspondem exatamente a uma variante aceita exibem o modelo e a rubrica para autoavaliação offline. Ao responder cada exercício pela primeira vez, os flashcards da lição entram na fila FSRS com vencimento imediato. A conclusão ainda exige ao menos 80% de acerto nas respostas mais recentes e nenhum erro pendente.
+
 ## Conferir
 
 Execute `npm run content:validate` na raiz. O validador confere o schema, IDs e referências de pré-requisito; uma falha lista os caminhos e mensagens que precisam de revisão.
