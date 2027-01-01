@@ -1,5 +1,7 @@
 # Setup Linux Mint 22.3
 
+Este guia é para **desenvolvimento**. Para instalar o aplicativo pronto, sem Node ou Rust, use o [instalador Linux via curl](release.md#instalação-linux).
+
 O Linux Mint 22.3 usa a base Ubuntu Noble (24.04), compatível com os pacotes WebKitGTK 4.1 usados pelo Tauri v2. Consulte as [notas oficiais do Mint 22.3](https://www.linuxmint.com/rel_zena.php) e os [pré-requisitos do Tauri](https://v2.tauri.app/start/prerequisites/) se a distribuição ou a versão do Tauri mudar.
 
 ## Dependências do desktop
