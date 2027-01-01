@@ -31,6 +31,9 @@
   "bundle": {
     "active": true,
     "targets": "all",
+    "category": "Education",
+    "shortDescription": "Estude português com lições práticas.",
+    "longDescription": "Aplicativo local-first para estudar português com micro-lições, exercícios e revisão espaçada.",
     "icon": [
       "icons/32x32.png",
       "icons/128x128.png",
