@@ -4,6 +4,7 @@ Aplicativo desktop local-first para estudo prático da língua portuguesa. A tri
 
 ## Começar
 
+- [Instalar no Linux](docs/release.md#instalação-linux): comando rápido via `curl` para usuários finais.
 - [Arquitetura e fluxo de dados](docs/architecture.md)
 - [Currículo e pré-requisitos](docs/curriculum.md)
 - [Pipeline de conteúdo](docs/content-pipeline.md)
