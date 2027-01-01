@@ -1,0 +1,171 @@
+name: Linux Release
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Build and upload assets without publishing a GitHub Release
+        required: true
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: build-linux-assets
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Set up Rust stable
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Cargo artifacts
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri -> target
+
+      - name: Install Tauri and packaging dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes \
+            libwebkit2gtk-4.1-dev \
+            libgtk-3-dev \
+            libayatana-appindicator3-dev \
+            librsvg2-dev \
+            libssl-dev \
+            libxdo-dev \
+            libfuse2 \
+            patchelf \
+            file \
+            wget \
+            curl \
+            xdg-utils
+
+      - name: Validate publish ref
+        if: github.event_name == 'workflow_dispatch' && !inputs.dry_run
+        shell: bash
+        run: |
+          if [[ "$GITHUB_REF" != refs/tags/v* ]]; then
+            echo "::error::Publishing requires dispatching from a v* tag."
+            exit 1
+          fi
+
+      - name: Install Node dependencies
+        run: npm ci
+
+      - name: Check release version
+        shell: bash
+        run: |
+          if [[ "$GITHUB_REF_TYPE" == "tag" ]]; then
+            npm run release:check-version -- --tag "$GITHUB_REF_NAME"
+          else
+            npm run release:check-version
+          fi
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Check formatting
+        run: npm run format:check
+
+      - name: Test
+        run: npm run test:run
+
+      - name: Validate content
+        run: npm run content:validate
+
+      - name: Build Debian and AppImage bundles
+        run: npm run tauri -- build --bundles deb,appimage
+
+      - name: Collect and inspect release assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          deb_files=(src-tauri/target/release/bundle/deb/*.deb)
+          appimage_files=(src-tauri/target/release/bundle/appimage/*.AppImage)
+          if [[ ${#deb_files[@]} -ne 1 ]]; then
+            echo "::error::Expected exactly one .deb, found ${#deb_files[@]}."
+            exit 1
+          fi
+          if [[ ${#appimage_files[@]} -ne 1 ]]; then
+            echo "::error::Expected exactly one .AppImage, found ${#appimage_files[@]}."
+            exit 1
+          fi
+
+          mkdir -p dist-release
+          cp "${deb_files[0]}" "${appimage_files[0]}" dist-release/
+          for field in Package Version Architecture Depends; do
+            printf '%s: ' "$field"
+            dpkg-deb -f "dist-release/$(basename "${deb_files[0]}")" "$field"
+          done
+          if [[ -f scripts/install.sh ]]; then
+            cp scripts/install.sh dist-release/
+          fi
+
+          cd dist-release
+          sha256sum ./*.deb ./*.AppImage > SHA256SUMS.txt
+          sha256sum --check SHA256SUMS.txt
+
+      - name: Upload release assets
+        uses: actions/upload-artifact@v4
+        with:
+          name: linux-release-assets
+          path: dist-release/
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    name: publish-github-release
+    if: >-
+      github.event_name == 'push' ||
+      (github.event_name == 'workflow_dispatch' && !inputs.dry_run)
+    needs: build
+    runs-on: ubuntu-22.04
+    permissions:
+      contents: write
+    steps:
+      - name: Download release assets
+        uses: actions/download-artifact@v4
+        with:
+          name: linux-release-assets
+          path: dist-release
+
+      - name: Create or update GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.ref_name }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "$GITHUB_REF" != refs/tags/v* ]]; then
+            echo "::error::Publishing requires a v* tag."
+            exit 1
+          fi
+          assets=(dist-release/*)
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "${assets[@]}" --clobber
+          elif [[ "$TAG" == *-* ]]; then
+            gh release create "$TAG" "${assets[@]}" --generate-notes --prerelease
+          else
+            gh release create "$TAG" "${assets[@]}" --generate-notes
+          fi
