@@ -31,6 +31,18 @@
           "explanation": "O verbo “voltar” apresenta a ação como retomada, e não como primeiro uso."
         },
         {
+          "type": "example",
+          "wrong": "“A fila ainda está aberta” não traz informação sobre o estado anterior da fila.",
+          "correct": "“Ainda está aberta” pressupõe que a fila já estava aberta antes do momento mencionado.",
+          "explanation": "“Ainda” apresenta a situação como continuidade; não informa por que ela permanece nem quando começou."
+        },
+        {
+          "type": "example",
+          "wrong": "O aviso informa que até a unidade central recebeu o formulário; logo, todas as outras unidades o receberam.",
+          "correct": "O aviso informa que a unidade central também recebeu o formulário; não confirma o que ocorreu nas demais.",
+          "explanation": "“Até” pode destacar um caso inesperado no contexto, mas não autoriza generalizar para unidades não mencionadas."
+        },
+        {
           "type": "pitfall",
           "text": "Não transforme uma hipótese plausível em informação explícita. Mostre qual palavra ou trecho sustenta a conclusão e marque o que continua incerto."
         },
@@ -46,9 +58,18 @@
           "type": "multiple_choice",
           "prompt": "A frase “Rafaela deixou de atender às sextas” permite pressupor que:",
           "options": [
-            { "id": "a", "text": "Rafaela atendia às sextas antes." },
-            { "id": "b", "text": "Rafaela nunca atendeu nesse dia." },
-            { "id": "c", "text": "Todos os clientes cancelaram." }
+            {
+              "id": "a",
+              "text": "Rafaela atendia às sextas antes."
+            },
+            {
+              "id": "b",
+              "text": "Rafaela nunca atendeu nesse dia."
+            },
+            {
+              "id": "c",
+              "text": "Todos os clientes cancelaram."
+            }
           ],
           "correctOptionId": "a",
           "explanation": "“Deixou de” apresenta a ação como anterior e depois interrompida."
@@ -94,6 +115,61 @@
           ],
           "modelAnswer": "A frase pressupõe que o setor já aceitava solicitações pelo portal antes de uma interrupção.",
           "explanation": "O pressuposto vem do verbo “voltar”; os demais detalhes não são fornecidos."
+        },
+        {
+          "id": "m06-l01-e05",
+          "lessonId": "m06-l01-inferencia-pressuposto",
+          "type": "multiple_choice",
+          "prompt": "O aviso “O sistema voltou a operar às 9h” permite pressupor que:",
+          "options": [
+            {
+              "id": "a",
+              "text": "O sistema operava antes e houve uma interrupção."
+            },
+            {
+              "id": "b",
+              "text": "A interrupção durou exatamente uma hora."
+            },
+            {
+              "id": "c",
+              "text": "A equipe causou a interrupção."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "“Voltou a operar” apresenta a operação como retomada; duração e causa não são informadas."
+        },
+        {
+          "id": "m06-l01-e06",
+          "lessonId": "m06-l01-inferencia-pressuposto",
+          "type": "rewrite",
+          "prompt": "Reescreva sem extrapolar: “O atendimento ainda não começou.”",
+          "acceptedVariants": [
+            "O atendimento não começou até o momento mencionado; a frase não informa o motivo.",
+            "Até o momento mencionado, o atendimento não começou, mas o texto não informa por quê."
+          ],
+          "rubric": [
+            "preservar que o atendimento não começou até aquele momento",
+            "explicar o pressuposto de continuidade sugerido por “ainda”",
+            "não inventar motivo nem horário futuro"
+          ],
+          "modelAnswer": "O atendimento não começou até o momento mencionado; a frase não informa o motivo.",
+          "explanation": "“Ainda” situa a situação no tempo, mas não explica a causa nem garante quando ela mudará."
+        },
+        {
+          "id": "m06-l01-e07",
+          "lessonId": "m06-l01-inferencia-pressuposto",
+          "type": "rewrite",
+          "prompt": "Classifique com cautela: “A porta estava aberta quando a equipe chegou; alguém deixou de trancá-la.”",
+          "acceptedVariants": [
+            "A porta estava aberta quando a equipe chegou. Não é possível concluir pelo trecho quem a deixou aberta ou se alguém deixou de trancá-la."
+          ],
+          "rubric": [
+            "manter como fato explícito que a porta estava aberta na chegada",
+            "identificar a atribuição de responsabilidade como não comprovada",
+            "não transformar hipótese em pressuposto do enunciado"
+          ],
+          "modelAnswer": "A porta estava aberta quando a equipe chegou. Não é possível concluir pelo trecho quem a deixou aberta ou se alguém deixou de trancá-la.",
+          "explanation": "O estado observado não revela por si só a ação anterior nem quem seria responsável."
         }
       ],
       "flashcards": [
@@ -120,6 +196,18 @@
           "lessonId": "m06-l01-inferencia-pressuposto",
           "front": "Por que um subentendido exige cautela?",
           "back": "Porque depende do contexto e pode não ser confirmado só pelo enunciado."
+        },
+        {
+          "id": "m06-l01-f05",
+          "lessonId": "m06-l01-inferencia-pressuposto",
+          "front": "O que “ainda” pode pressupor?",
+          "back": "Que a situação já ocorria antes e continua no momento indicado; não explica causa ou duração."
+        },
+        {
+          "id": "m06-l01-f06",
+          "lessonId": "m06-l01-inferencia-pressuposto",
+          "front": "Como separar fato de extrapolação?",
+          "back": "Aponte a informação literal e a pista que sustenta a inferência; marque como incerto o que o texto não permite concluir."
         }
       ]
     },
@@ -149,6 +237,18 @@
           "explanation": "A segunda informação contrasta com a expectativa de conclusão; “porém” expressa contraste, enquanto “portanto” anunciaria uma conclusão."
         },
         {
+          "type": "example",
+          "wrong": "O manual foi atualizado. O guia também foi atualizado. O manual explica o acesso.",
+          "correct": "O manual e o guia foram atualizados. O documento explica como acessar o serviço.",
+          "explanation": "O hiperônimo “documento” retoma o referente sem repetir “manual”; a revisão também aproxima as informações relacionadas."
+        },
+        {
+          "type": "example",
+          "wrong": "O prazo foi ampliado porque a equipe ainda não recebeu os dados. Portanto, a entrega será feita depois.",
+          "correct": "Como a equipe ainda não recebeu os dados, o prazo foi ampliado; por isso, a entrega ocorrerá depois.",
+          "explanation": "“Como” apresenta a causa e “por isso” introduz a consequência, mantendo explícito o encadeamento."
+        },
+        {
           "type": "pitfall",
           "text": "Um pronome sem referente claro cria ambiguidade; um conector com relação lógica errada pode inverter o sentido do parágrafo."
         },
@@ -164,9 +264,18 @@
           "type": "multiple_choice",
           "prompt": "Qual conector expressa contraste?",
           "options": [
-            { "id": "a", "text": "Além disso" },
-            { "id": "b", "text": "Porém" },
-            { "id": "c", "text": "Portanto" }
+            {
+              "id": "a",
+              "text": "Além disso"
+            },
+            {
+              "id": "b",
+              "text": "Porém"
+            },
+            {
+              "id": "c",
+              "text": "Portanto"
+            }
           ],
           "correctOptionId": "b",
           "explanation": "“Porém” introduz uma oposição ou ressalva."
@@ -212,6 +321,62 @@
           ],
           "modelAnswer": "A primeira versão estava mais curta. Porém, a equipe escolheu a segunda, que era mais detalhada.",
           "explanation": "A relação entre a preferência pela versão curta e a escolha da mais detalhada é de contraste."
+        },
+        {
+          "id": "m06-l02-e05",
+          "lessonId": "m06-l02-coesao",
+          "type": "multiple_choice",
+          "prompt": "Qual opção retoma “o contrato” sem ambiguidade? “O contrato e o aditivo foram arquivados. ___ ficará disponível no portal.”",
+          "options": [
+            {
+              "id": "a",
+              "text": "O documento principal ficará disponível no portal."
+            },
+            {
+              "id": "b",
+              "text": "Ele ficará disponível no portal."
+            },
+            {
+              "id": "c",
+              "text": "Isso ficará disponível no portal."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "“O documento principal” identifica o contrato; os pronomes podem retomar mais de um referente ou a situação inteira."
+        },
+        {
+          "id": "m06-l02-e06",
+          "lessonId": "m06-l02-coesao",
+          "type": "rewrite",
+          "prompt": "Organize a progressão temática sem repetir “relatório”: “O relatório reúne as respostas. O relatório aponta três dúvidas. As dúvidas serão discutidas amanhã.”",
+          "acceptedVariants": [
+            "O relatório reúne as respostas e aponta três dúvidas, que serão discutidas amanhã.",
+            "O relatório reúne as respostas e aponta três dúvidas. Esses pontos serão discutidos amanhã."
+          ],
+          "rubric": [
+            "preservar que o relatório reúne respostas e aponta três dúvidas",
+            "retomar as dúvidas com referente claro",
+            "preservar que a discussão ocorrerá amanhã"
+          ],
+          "modelAnswer": "O relatório reúne as respostas e aponta três dúvidas, que serão discutidas amanhã.",
+          "explanation": "A retomada por “que” liga as dúvidas à ação seguinte sem deixar incerto o referente."
+        },
+        {
+          "id": "m06-l02-e07",
+          "lessonId": "m06-l02-coesao",
+          "type": "rewrite",
+          "prompt": "Una as ideias com conectores adequados: “A equipe recebeu os dados. A conferência encontrou divergências. O envio foi adiado.”",
+          "acceptedVariants": [
+            "A equipe recebeu os dados, mas a conferência encontrou divergências; por isso, o envio foi adiado.",
+            "Embora a equipe tenha recebido os dados, a conferência encontrou divergências e, por isso, o envio foi adiado."
+          ],
+          "rubric": [
+            "manter o recebimento dos dados e a descoberta de divergências",
+            "marcar o contraste ou ressalva entre recebimento e problema encontrado",
+            "marcar o adiamento como consequência, sem alterar a sequência dos fatos"
+          ],
+          "modelAnswer": "A equipe recebeu os dados, mas a conferência encontrou divergências; por isso, o envio foi adiado.",
+          "explanation": "“Mas” marca a ressalva e “por isso” liga as divergências ao adiamento."
         }
       ],
       "flashcards": [
@@ -238,6 +403,18 @@
           "lessonId": "m06-l02-coesao",
           "front": "Que relação “portanto” costuma marcar?",
           "back": "Conclusão ou consequência inferida do que veio antes."
+        },
+        {
+          "id": "m06-l02-f05",
+          "lessonId": "m06-l02-coesao",
+          "front": "Quando um hiperônimo ajuda na coesão?",
+          "back": "Quando retoma um referente específico por uma categoria mais ampla sem criar dúvida sobre o que está sendo retomado."
+        },
+        {
+          "id": "m06-l02-f06",
+          "lessonId": "m06-l02-coesao",
+          "front": "Como escolher entre “mas” e “por isso”?",
+          "back": "“Mas” marca contraste ou ressalva; “por isso” apresenta consequência."
         }
       ]
     },
@@ -267,6 +444,18 @@
           "explanation": "Na primeira frase, “que fechou” pode retomar a funcionária ou a unidade; o complemento explicita o sentido pretendido."
         },
         {
+          "type": "example",
+          "wrong": "A gerente avisou a técnica que seu relatório estava incompleto.",
+          "correct": "A gerente avisou a técnica que o relatório da técnica estava incompleto.",
+          "explanation": "A substituição de “seu” por “da técnica” esclarece a quem pertence o relatório."
+        },
+        {
+          "type": "example",
+          "wrong": "O setor subiu para cima o arquivo e criou um elo de ligação com o cadastro.",
+          "correct": "O setor enviou o arquivo e criou uma ligação com o cadastro.",
+          "explanation": "“Subir” já indica movimento para cima nesse uso, e “elo de ligação” repete a ideia de ligação."
+        },
+        {
           "type": "pitfall",
           "text": "Não trate todo gerúndio como erro: “A equipe está conferindo os dados” descreve uma ação em andamento. O problema é a construção prolixa quando uma forma direta serve melhor."
         },
@@ -290,7 +479,10 @@
               "id": "b",
               "text": "A equipe está revisando o formulário agora."
             },
-            { "id": "c", "text": "Vamos estar podendo conferir depois." }
+            {
+              "id": "c",
+              "text": "Vamos estar podendo conferir depois."
+            }
           ],
           "correctOptionId": "b",
           "explanation": "“Está revisando” descreve uma ação que ocorre no momento; as outras sequências alongam a expressão de ações futuras ou possíveis."
@@ -334,6 +526,61 @@
           ],
           "modelAnswer": "A coordenadora pediu à analista que revisasse o parecer da analista.",
           "explanation": "A expressão “da analista” resolve a referência ambígua de “seu”."
+        },
+        {
+          "id": "m06-l03-e05",
+          "lessonId": "m06-l03-vicios-linguagem",
+          "type": "multiple_choice",
+          "prompt": "Qual revisão elimina a ambiguidade de “A coordenadora disse à assistente que sua escala mudou”, considerando que a escala é da assistente?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A coordenadora disse à assistente que a escala da assistente mudou."
+            },
+            {
+              "id": "b",
+              "text": "A coordenadora disse que sua escala mudou."
+            },
+            {
+              "id": "c",
+              "text": "A coordenadora informou à assistente que a escala mudou."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "A repetição controlada do referente deixa claro de quem é a escala; a opção c ainda não identifica seu titular."
+        },
+        {
+          "id": "m06-l03-e06",
+          "lessonId": "m06-l03-vicios-linguagem",
+          "type": "rewrite",
+          "prompt": "Elimine o pleonasmo sem mudar o sentido: “Antes de iniciar, a equipe planejou previamente as etapas.”",
+          "acceptedVariants": [
+            "Antes de iniciar, a equipe planejou as etapas."
+          ],
+          "rubric": [
+            "retirar a repetição entre “antes de iniciar” e “previamente” ou reformular para evitar redundância",
+            "preservar que a equipe planejou as etapas antes de começar",
+            "não apagar a informação de planejamento"
+          ],
+          "modelAnswer": "Antes de iniciar, a equipe planejou as etapas.",
+          "explanation": "“Antes de iniciar” já situa o planejamento previamente; uma das marcas pode ser retirada."
+        },
+        {
+          "id": "m06-l03-e07",
+          "lessonId": "m06-l03-vicios-linguagem",
+          "type": "rewrite",
+          "prompt": "Simplifique a repetição sonora sem alterar o fato: “A reunião de revisão da previsão será na segunda-feira.”",
+          "acceptedVariants": [
+            "A reunião para revisar a previsão será na segunda-feira.",
+            "A revisão da previsão será discutida na reunião de segunda-feira."
+          ],
+          "rubric": [
+            "reduzir a repetição próxima de sons/terminações em “reunião de revisão da previsão”",
+            "preservar a relação entre reunião e revisão da previsão",
+            "manter segunda-feira como data"
+          ],
+          "modelAnswer": "A reunião para revisar a previsão será na segunda-feira.",
+          "explanation": "A reorganização reduz o eco de palavras próximas e mantém a informação principal."
         }
       ],
       "flashcards": [
@@ -360,6 +607,18 @@
           "lessonId": "m06-l03-vicios-linguagem",
           "front": "Como revisar eco sonoro?",
           "back": "Leia em voz alta e teste outra ordem ou escolha lexical, preservando precisão e sentido."
+        },
+        {
+          "id": "m06-l03-f05",
+          "lessonId": "m06-l03-vicios-linguagem",
+          "front": "Como evitar ambiguidade com “seu/sua”?",
+          "back": "Nomeie o titular: “o parecer da analista”, por exemplo."
+        },
+        {
+          "id": "m06-l03-f06",
+          "lessonId": "m06-l03-vicios-linguagem",
+          "front": "O que fazer ao revisar eco?",
+          "back": "Teste outra ordem ou escolha lexical e mantenha a precisão e o sentido."
         }
       ]
     },
@@ -389,6 +648,18 @@
           "explanation": "A versão curta era insuficiente: a reescrita acrescenta qual informação falta, prazo e finalidade, que orientam a ação."
         },
         {
+          "type": "example",
+          "wrong": "Foi realizada pela equipe a conferência dos pedidos, para que a aprovação pudesse ser feita.",
+          "correct": "A equipe conferiu os pedidos para aprová-los.",
+          "explanation": "A voz ativa e os verbos diretos deixam a ação e o responsável claros, preservando a finalidade."
+        },
+        {
+          "type": "example",
+          "wrong": "Venho por meio deste solicitar que seja efetuado o encaminhamento da declaração até sexta-feira.",
+          "correct": "Por favor, envie a declaração até sexta-feira.",
+          "explanation": "A versão direta mantém o pedido e o prazo em tom educado, retirando nominalizações e rodeios."
+        },
+        {
           "type": "pitfall",
           "text": "Cortar palavras não basta. Antes de encurtar, marque os dados necessários para o leitor agir: quem, o quê, quando, condição e próximo passo."
         },
@@ -412,7 +683,10 @@
               "id": "b",
               "text": "A equipe deve enviar o relatório até terça-feira."
             },
-            { "id": "c", "text": "O relatório deve ser enviado." }
+            {
+              "id": "c",
+              "text": "O relatório deve ser enviado."
+            }
           ],
           "correctOptionId": "b",
           "explanation": "A alternativa b mantém responsável, ação, objeto e prazo sem a introdução prolixa de a nem a perda de dados em c."
@@ -462,6 +736,62 @@
           ],
           "modelAnswer": "A equipe analisará o pedido se a pessoa responsável pelo setor anexar a autorização até quarta-feira. Depois, avisará se o cadastro foi aprovado.",
           "explanation": "A rubrica avalia informação e ordem, por isso outras redações claras que preservem os mesmos elementos também podem ser adequadas."
+        },
+        {
+          "id": "m06-l04-e05",
+          "lessonId": "m06-l04-concisao-reescrita",
+          "type": "multiple_choice",
+          "prompt": "Qual frase explicita o responsável e mantém o prazo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A equipe enviará a resposta até segunda-feira."
+            },
+            {
+              "id": "b",
+              "text": "Será realizado o envio da resposta."
+            },
+            {
+              "id": "c",
+              "text": "A resposta será enviada em breve."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "A alternativa a nomeia quem age, o que fará e até quando; b e c omitem dados relevantes."
+        },
+        {
+          "id": "m06-l04-e06",
+          "lessonId": "m06-l04-concisao-reescrita",
+          "type": "rewrite",
+          "prompt": "Reescreva com verbo direto e tom educado, sem perder objeto nem prazo: “Solicitamos que seja efetuado o preenchimento do formulário até amanhã.”",
+          "acceptedVariants": [
+            "Por favor, preencha o formulário até amanhã.",
+            "Pedimos que você preencha o formulário até amanhã."
+          ],
+          "rubric": [
+            "substituir a nominalização “preenchimento” por verbo direto",
+            "preservar o formulário como objeto da ação",
+            "manter o prazo de amanhã e um tom educado"
+          ],
+          "modelAnswer": "Por favor, preencha o formulário até amanhã.",
+          "explanation": "A forma direta mantém a solicitação e o prazo sem a construção burocrática."
+        },
+        {
+          "id": "m06-l04-e07",
+          "lessonId": "m06-l04-concisao-reescrita",
+          "type": "rewrite",
+          "prompt": "Prefira voz ativa se isso deixar a instrução mais clara: “A cópia deverá ser anexada pelo solicitante ao pedido até terça-feira.”",
+          "acceptedVariants": [
+            "O solicitante deve anexar a cópia ao pedido até terça-feira.",
+            "Até terça-feira, o solicitante deve anexar a cópia ao pedido."
+          ],
+          "rubric": [
+            "identificar o solicitante como responsável",
+            "preservar a cópia e o pedido",
+            "manter terça-feira como prazo"
+          ],
+          "modelAnswer": "O solicitante deve anexar a cópia ao pedido até terça-feira.",
+          "explanation": "A voz ativa põe o responsável em destaque sem alterar a ação nem o prazo."
         }
       ],
       "flashcards": [
@@ -488,6 +818,18 @@
           "lessonId": "m06-l04-concisao-reescrita",
           "front": "Como avaliar uma reescrita sem LLM?",
           "back": "Compare-a com critérios observáveis de sentido, clareza, precisão e informação preservada."
+        },
+        {
+          "id": "m06-l04-f05",
+          "lessonId": "m06-l04-concisao-reescrita",
+          "front": "Quando a voz ativa ajuda?",
+          "back": "Quando deixa mais claro quem realiza a ação, mantendo objeto, prazo e condição."
+        },
+        {
+          "id": "m06-l04-f06",
+          "lessonId": "m06-l04-concisao-reescrita",
+          "front": "Como reduzir nominalizações?",
+          "back": "Troque nomes de ação por verbos diretos quando isso tornar a frase mais clara e preservar as informações."
         }
       ]
     }
