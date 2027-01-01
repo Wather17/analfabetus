@@ -72,9 +72,9 @@ resolve_version() {
 
 install_package() {
   if [ "$(id -u)" -eq 0 ]; then
-    apt-get install -y -- "./$1"
+    apt-get install -y -- "$1"
   else
-    sudo apt-get install -y -- "./$1"
+    sudo apt-get install -y -- "$1"
   fi
 }
 

@@ -93,7 +93,8 @@ beforeEach(async () => {
     id: '#!/bin/sh\nprintf "%s\\n" "${TEST_UID:-0}"\n',
     'dpkg-query':
       '#!/bin/sh\nif [ -n "${DPKG_VERSION:-}" ]; then printf "install ok installed\\t%s\\n" "$DPKG_VERSION"; else exit 1; fi\n',
-    'apt-get': '#!/bin/sh\nprintf "%s\\n" "$*" >> "$APT_LOG"\n',
+    'apt-get':
+      '#!/bin/sh\nfor last do :; done\n[ -f "$last" ] || { printf "missing deb: %s\\n" "$last" >&2; exit 1; }\nprintf "%s\\n" "$*" >> "$APT_LOG"\n',
     sudo: '#!/bin/sh\nprintf "%s\\n" "$*" >> "$SUDO_LOG"\n"$@"\n',
   }
   for (const [name, contents] of Object.entries(stubs)) {
