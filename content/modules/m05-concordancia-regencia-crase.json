@@ -16,7 +16,7 @@
         },
         {
           "type": "theory",
-          "text": "O verbo concorda com o sujeito. Com “se” apassivador, o sujeito paciente determina singular ou plural (“vende-se uma vaga”; “vendem-se vagas”); com “se” indeterminador e verbo preposicionado, fica no singular (“precisa-se de revisores”). “Haver” com sentido de existir e “fazer” indicando tempo são impessoais. Sujeito composto anteposto leva o verbo ao plural. Com “a maioria de” e nome plural, singular e plural podem ocorrer conforme se destaca o conjunto ou seus membros; mantenha a escolha clara."
+          "text": "O verbo concorda com o sujeito. Com “se” apassivador, o sujeito paciente determina singular ou plural (“vende-se uma vaga”; “vendem-se vagas”); com “se” indeterminador e verbo preposicionado, fica no singular (“precisa-se de revisores”). “Haver” com sentido de existir e “fazer” indicando tempo são impessoais. Sujeito composto anteposto leva o verbo ao plural. Com “a maioria de” e nome plural, singular e plural podem ocorrer conforme se destaca o conjunto ou seus membros; mantenha a escolha clara. Em locuções com “haver” existencial, o auxiliar também fica no singular: “deve haver vagas”. Com expressões partitivas (“a maioria de”) pode haver concordância com o núcleo singular ou com o nome plural; escolha conforme o foco e mantenha a frase coerente."
         },
         {
           "type": "example",
@@ -29,6 +29,18 @@
           "wrong": "Mais de um documento foram enviados ontem.",
           "correct": "Mais de um documento foi enviado ontem.",
           "explanation": "Com “mais de um” seguido de substantivo singular, o verbo fica no singular, salvo contexto de reciprocidade."
+        },
+        {
+          "type": "example",
+          "wrong": "Devem haver novas vagas para a equipe.",
+          "correct": "Deve haver novas vagas para a equipe.",
+          "explanation": "Haver no sentido de existir é impessoal; a locução inteira fica na terceira pessoa do singular: deve haver."
+        },
+        {
+          "type": "example",
+          "wrong": "Precisam-se de profissionais para o projeto.",
+          "correct": "Precisa-se de profissionais para o projeto.",
+          "explanation": "Precisar de é verbo preposicionado; “se” indetermina o sujeito e o verbo fica no singular."
         },
         {
           "type": "pitfall",
@@ -106,6 +118,53 @@
           ],
           "modelAnswer": "A maioria dos relatórios foi enviada ontem.",
           "explanation": "A concordância pelo núcleo “maioria” mantém verbo e particípio no singular; também se admite concordância com o complemento plural em contexto adequado."
+        },
+        {
+          "id": "m05-l01-concordancia-verbal-e05",
+          "lessonId": "m05-l01-concordancia-verbal",
+          "type": "multiple_choice",
+          "prompt": "Qual frase usa corretamente a locução com “haver” existencial?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Devem haver duas vagas."
+            },
+            {
+              "id": "b",
+              "text": "Deve haver duas vagas."
+            },
+            {
+              "id": "c",
+              "text": "Devem existir duas vagas."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Haver é impessoal, inclusive com auxiliar: deve haver. Existir é pessoal e concorda: existem duas vagas."
+        },
+        {
+          "id": "m05-l01-concordancia-verbal-e06",
+          "lessonId": "m05-l01-concordancia-verbal",
+          "type": "fill_blank",
+          "prompt": "Complete: “A maioria dos analistas _____ (prefere/preferem) a versão mais clara.”",
+          "acceptedAnswers": ["prefere", "preferem"],
+          "caseSensitive": false,
+          "accentSensitive": false,
+          "explanation": "Com sujeito partitivo, a concordância pode ser feita com “maioria” ou com “analistas”; as duas formas são aceitas neste contexto."
+        },
+        {
+          "id": "m05-l01-concordancia-verbal-e07",
+          "lessonId": "m05-l01-concordancia-verbal",
+          "type": "rewrite",
+          "prompt": "Corrija a concordância: “Alugam-se uma sala e precisa-se técnicos para o turno.”",
+          "acceptedVariants": [
+            "Aluga-se uma sala e precisa-se de técnicos para o turno."
+          ],
+          "rubric": [
+            "fazer “aluga-se” concordar com sujeito paciente singular",
+            "usar precisa-se de no singular porque o verbo rege preposição"
+          ],
+          "modelAnswer": "Aluga-se uma sala e precisa-se de técnicos para o turno.",
+          "explanation": "Com “se” apassivador, “aluga-se” concorda com o sujeito paciente singular. Como “precisar de” rege preposição, “se” indetermina o sujeito e o verbo fica no singular."
         }
       ],
       "flashcards": [
@@ -132,6 +191,18 @@
           "lessonId": "m05-l01-concordancia-verbal",
           "front": "Como pode concordar “a maioria de” + nome plural?",
           "back": "No singular com o núcleo coletivo ou no plural com os indivíduos: “a maioria aprovou/aprovaram”; mantenha a frase clara."
+        },
+        {
+          "id": "m05-l01-concordancia-verbal-f05",
+          "lessonId": "m05-l01-concordancia-verbal",
+          "front": "Como fica o auxiliar em “deve haver vagas”?",
+          "back": "No singular: “haver” com sentido de existir é impessoal, mesmo quando vem com auxiliar."
+        },
+        {
+          "id": "m05-l01-concordancia-verbal-f06",
+          "lessonId": "m05-l01-concordancia-verbal",
+          "front": "A concordância com “a maioria de + plural” admite variação?",
+          "back": "Sim. O verbo pode concordar com o núcleo singular (“a maioria prefere”) ou com o nome plural (“a maioria preferem”), conforme o foco."
         }
       ]
     },
@@ -159,6 +230,18 @@
           "wrong": "É proibida entrada sem identificação.",
           "correct": "É proibido entrada sem identificação.",
           "explanation": "Sem artigo determinando “entrada”, a construção fica no masculino singular; com artigo: “é proibida a entrada”."
+        },
+        {
+          "type": "example",
+          "wrong": "A empresa encaminhou inclusa as certidões solicitadas.",
+          "correct": "A empresa encaminhou inclusas as certidões solicitadas.",
+          "explanation": "“Inclusas” é adjetivo e concorda com “certidões”; a locução “em anexo” ficaria invariável."
+        },
+        {
+          "type": "example",
+          "wrong": "A proposta oferece menas garantias aos clientes.",
+          "correct": "A proposta oferece menos garantias aos clientes.",
+          "explanation": "“Menos” é invariável, inclusive diante de substantivo feminino plural."
         },
         {
           "type": "pitfall",
@@ -230,14 +313,61 @@
           "type": "rewrite",
           "prompt": "Corrija: “Seguem anexo as mesma versão e os mesmo anexos.”",
           "acceptedVariants": [
-            "Seguem anexas a mesma versão e os mesmos anexos."
+            "Seguem anexos a mesma versão e os mesmos anexos."
           ],
           "rubric": [
             "fazer “anexas” concordar com “versão”",
             "flexionar “mesma” e “mesmos” conforme os nomes"
           ],
-          "modelAnswer": "Seguem anexas a mesma versão e os mesmos anexos.",
-          "explanation": "Adjetivos e “mesmo” variam para concordar com os substantivos."
+          "modelAnswer": "Seguem anexos a mesma versão e os mesmos anexos.",
+          "explanation": "“Anexos” concorda no masculino plural com os dois nomes coordenados, um feminino e outro masculino. “Mesma” concorda com “versão”; “mesmos”, com “anexos”."
+        },
+        {
+          "id": "m05-l02-concordancia-nominal-e05",
+          "lessonId": "m05-l02-concordancia-nominal",
+          "type": "multiple_choice",
+          "prompt": "Qual frase aplica corretamente a concordância de “é proibido”?",
+          "options": [
+            {
+              "id": "a",
+              "text": "É proibida entrada sem identificação."
+            },
+            {
+              "id": "b",
+              "text": "É proibido a entrada sem identificação."
+            },
+            {
+              "id": "c",
+              "text": "É proibida a entrada sem identificação."
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Com artigo determinando o substantivo feminino, o adjetivo concorda: “a entrada”. Sem artigo, usa-se “é proibido entrada”."
+        },
+        {
+          "id": "m05-l02-concordancia-nominal-e06",
+          "lessonId": "m05-l02-concordancia-nominal",
+          "type": "fill_blank",
+          "prompt": "Complete com a forma invariável: “A equipe recebeu _____ (menos/menas) solicitações.”",
+          "acceptedAnswers": ["menos"],
+          "caseSensitive": false,
+          "accentSensitive": false,
+          "explanation": "Menos não varia em gênero ou número."
+        },
+        {
+          "id": "m05-l02-concordancia-nominal-e07",
+          "lessonId": "m05-l02-concordancia-nominal",
+          "type": "rewrite",
+          "prompt": "Corrija: “Seguem incluso as procurações, e a gerente respondeu obrigado.”",
+          "acceptedVariants": [
+            "Seguem inclusas as procurações, e a gerente respondeu obrigada."
+          ],
+          "rubric": [
+            "concordar inclusas com procurações",
+            "usar obrigada quando a palavra funciona como adjetivo que concorda com a gerente"
+          ],
+          "modelAnswer": "Seguem inclusas as procurações, e a gerente respondeu obrigada.",
+          "explanation": "Como adjetivo de agradecimento, obrigada concorda com quem fala; em uso interjetivo, obrigado também pode permanecer invariável."
         }
       ],
       "flashcards": [
@@ -264,6 +394,24 @@
           "lessonId": "m05-l02-concordancia-nominal",
           "front": "Quando usar “é proibida”?",
           "back": "Quando há substantivo feminino determinado: “é proibida a entrada”; sem artigo, “é proibido entrada”."
+        },
+        {
+          "id": "m05-l02-concordancia-nominal-f05",
+          "lessonId": "m05-l02-concordancia-nominal",
+          "front": "“Obrigado” sempre varia?",
+          "back": "Como adjetivo, concorda com quem agradece (“obrigada”, “obrigados”); como interjeição, “obrigado” invariável também é consagrado."
+        },
+        {
+          "id": "m05-l02-concordancia-nominal-f06",
+          "lessonId": "m05-l02-concordancia-nominal",
+          "front": "Qual forma de “menos” usar diante de nome feminino plural?",
+          "back": "Menos, invariável: menos solicitações."
+        },
+        {
+          "id": "m05-l02-concordancia-nominal-f07",
+          "lessonId": "m05-l02-concordancia-nominal",
+          "front": "Como evitar rigidez ao usar “alerta/alertas”?",
+          "back": "A forma invariável “ficar alerta” é tradicional; “ficar alertas” também ocorre como adjetivo. Leia o contexto antes de marcar uma forma como erro."
         }
       ]
     },
@@ -297,6 +445,12 @@
           "wrong": "O relatório demonstrou necessidade para ajustes.",
           "correct": "O relatório demonstrou necessidade de ajustes.",
           "explanation": "O substantivo “necessidade” rege a preposição “de” para introduzir aquilo que é necessário."
+        },
+        {
+          "type": "example",
+          "wrong": "A candidata assistiu a palestra sobre segurança e depois assistiu a equipe na preparação.",
+          "correct": "A candidata assistiu à palestra sobre segurança e depois assistiu a equipe na preparação.",
+          "explanation": "Assistir, no sentido de ver, rege “a” e se combina com o artigo: à palestra. No sentido de ajudar, pode ser transitivo direto: assistiu a equipe."
         },
         {
           "type": "pitfall",
@@ -376,6 +530,64 @@
           ],
           "modelAnswer": "O treinamento visa a reduzir falhas e implica custos.",
           "explanation": "Antes de infinitivo, “visar” pode vir sem a preposição; “implicar custos” é direto no sentido de acarretar."
+        },
+        {
+          "id": "m05-l03-regencia-e05",
+          "lessonId": "m05-l03-regencia",
+          "type": "multiple_choice",
+          "prompt": "Qual par distingue os sentidos de “assistir”?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Assistiu à palestra (viu); assistiu a equipe (ajudou)."
+            },
+            {
+              "id": "b",
+              "text": "Assistiu a palestra (viu); assistiu à equipe (ajudou)."
+            },
+            {
+              "id": "c",
+              "text": "Assistiu pela palestra (viu); assistiu de equipe (ajudou)."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "No sentido de presenciar, assistir rege a; no sentido de ajudar, pode ser direto, sem preposição."
+        },
+        {
+          "id": "m05-l03-regencia-e06",
+          "lessonId": "m05-l03-regencia",
+          "type": "fill_blank",
+          "prompt": "Complete: “O candidato aspira ___ cargo de coordenação.”",
+          "acceptedAnswers": ["ao"],
+          "caseSensitive": false,
+          "accentSensitive": false,
+          "explanation": "Aspirar no sentido de desejar rege a preposição a; a + o = ao."
+        },
+        {
+          "id": "m05-l03-regencia-e07",
+          "lessonId": "m05-l03-regencia",
+          "type": "rewrite",
+          "prompt": "Corrija a regência: “A equipe prefere mais revisar a minuta do que enviar o rascunho e o projeto visa reduzir retrabalho.”",
+          "acceptedVariants": [
+            "A equipe prefere revisar a minuta a enviar o rascunho, e o projeto visa a reduzir retrabalho.",
+            "A equipe prefere revisar a minuta a enviar o rascunho, e o projeto visa reduzir retrabalho."
+          ],
+          "rubric": [
+            "usar preferir X a Y, sem “mais” e sem “do que”",
+            "aceitar “visa reduzir” ou “visa a reduzir” antes de infinitivo"
+          ],
+          "modelAnswer": "A equipe prefere revisar a minuta a enviar o rascunho, e o projeto visa a reduzir retrabalho.",
+          "explanation": "Preferir rege a comparação “X a Y”. Antes de infinitivo, são aceitas as formas “visar reduzir” e “visar a reduzir”."
+        },
+        {
+          "id": "m05-l03-regencia-e08",
+          "lessonId": "m05-l03-regencia",
+          "type": "fill_blank",
+          "prompt": "Complete: “Os fornecedores devem obedecer ___ normas de segurança.”",
+          "acceptedAnswers": ["às"],
+          "caseSensitive": false,
+          "accentSensitive": true,
+          "explanation": "Obedecer e desobedecer regem a preposição a; diante de “as normas”, ocorre a fusão a + as = às."
         }
       ],
       "flashcards": [
@@ -402,6 +614,24 @@
           "lessonId": "m05-l03-regencia",
           "front": "Como usar “visar” com sentido de objetivo?",
           "back": "“Visar a” antes de substantivo (“visa ao cargo”); antes de infinitivo, a preposição pode ser dispensada."
+        },
+        {
+          "id": "m05-l03-regencia-f05",
+          "lessonId": "m05-l03-regencia",
+          "front": "Como “assistir” muda de regência entre ver e ajudar?",
+          "back": "No sentido de ver, rege a (“assistiu à sessão”); no sentido de ajudar, pode ser direto (“assistiu a equipe”)."
+        },
+        {
+          "id": "m05-l03-regencia-f06",
+          "lessonId": "m05-l03-regencia",
+          "front": "Qual regência de “aspirar” no sentido de desejar?",
+          "back": "Aspirar a algo: “aspira ao cargo”. No sentido de inalar, é direto: aspirar o ar."
+        },
+        {
+          "id": "m05-l03-regencia-f07",
+          "lessonId": "m05-l03-regencia",
+          "front": "Qual preposição acompanha obedecer e desobedecer?",
+          "back": "A: obedecer às normas; desobedecer ao regulamento."
         }
       ]
     },
@@ -429,6 +659,18 @@
           "wrong": "A equipe começou à revisar os contratos.",
           "correct": "A equipe começou a revisar os contratos.",
           "explanation": "Não há crase antes de verbo no infinitivo."
+        },
+        {
+          "type": "example",
+          "wrong": "O relatório foi escrito a moda de Machado de Assis.",
+          "correct": "O relatório foi escrito à moda de Machado de Assis.",
+          "explanation": "A expressão “à moda de” leva acento grave; pode aparecer antes de nome masculino."
+        },
+        {
+          "type": "example",
+          "wrong": "O pedido foi encaminhado aquele setor.",
+          "correct": "O pedido foi encaminhado àquele setor.",
+          "explanation": "A preposição exigida por encaminhar funde-se ao a inicial de aquele: a + aquele = àquele."
         },
         {
           "type": "pitfall",
@@ -508,6 +750,54 @@
           ],
           "modelAnswer": "A reunião será às 14h e começará a discutir o orçamento.",
           "explanation": "A expressão de horas usa crase; antes de verbo, não há artigo feminino a fundir."
+        },
+        {
+          "id": "m05-l04-crase-e05",
+          "lessonId": "m05-l04-crase",
+          "type": "multiple_choice",
+          "prompt": "Em qual contexto as duas grafias são aceitas?",
+          "options": [
+            {
+              "id": "a",
+              "text": "O aviso foi entregue a/à sua gerente."
+            },
+            {
+              "id": "b",
+              "text": "A reunião começou a/à revisar os dados."
+            },
+            {
+              "id": "c",
+              "text": "O pedido foi enviado a/à aquele setor."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Antes de pronome possessivo feminino, a crase pode ser facultativa. Antes de verbo é proibida; diante de aquele, usa-se àquele."
+        },
+        {
+          "id": "m05-l04-crase-e06",
+          "lessonId": "m05-l04-crase",
+          "type": "fill_blank",
+          "prompt": "Complete: “O setor encaminhou o pedido ___quele departamento.”",
+          "acceptedAnswers": ["àquele"],
+          "caseSensitive": false,
+          "accentSensitive": true,
+          "explanation": "A preposição a funde-se ao demonstrativo aquele: a + aquele = àquele."
+        },
+        {
+          "id": "m05-l04-crase-e07",
+          "lessonId": "m05-l04-crase",
+          "type": "rewrite",
+          "prompt": "Informe as duas formas admitidas no Brasil: “O atendimento funciona até as 17h.”",
+          "acceptedVariants": [
+            "O atendimento funciona até as 17h.",
+            "O atendimento funciona até às 17h."
+          ],
+          "rubric": [
+            "manter a forma sem crase “até as 17h” como correta",
+            "reconhecer também o uso facultativo de “até às 17h”"
+          ],
+          "modelAnswer": "O atendimento funciona até às 17h.",
+          "explanation": "Depois de até, o acento grave pode ser facultativo no português brasileiro."
         }
       ],
       "flashcards": [
@@ -534,6 +824,24 @@
           "lessonId": "m05-l04-crase",
           "front": "Por que “à tarde” tem crase?",
           "back": "É locução adverbial feminina consagrada, iniciada pela preposição “a”."
+        },
+        {
+          "id": "m05-l04-crase-f05",
+          "lessonId": "m05-l04-crase",
+          "front": "Quando o acento grave pode ser facultativo?",
+          "back": "Antes de possessivo feminino, de nome próprio feminino quando o uso admite artigo e depois de “até”; avalie o contexto."
+        },
+        {
+          "id": "m05-l04-crase-f06",
+          "lessonId": "m05-l04-crase",
+          "front": "Como se forma “àquele” e “àquela”?",
+          "back": "Com a preposição a + aquele/aquela: encaminhou o pedido àquele setor; referiu-se àquela regra."
+        },
+        {
+          "id": "m05-l04-crase-f07",
+          "lessonId": "m05-l04-crase",
+          "front": "Por que “dia a dia” não leva crase?",
+          "back": "A expressão repete a palavra sem artigo feminino antes do segundo elemento; não há fusão para marcar."
         }
       ]
     },
@@ -548,7 +856,7 @@
         },
         {
           "type": "theory",
-          "text": "Próclise põe o pronome antes do verbo (“me enviaram”); ênclise, depois (“envie-me”). Na escrita formal, palavra negativa e certos subordinadores atraem o pronome: “não me enviaram”, “o arquivo que me enviaram”. Em pedidos afirmativos, a ênclise é opção formal (“envie-me o arquivo”); também é possível reformular com sujeito explícito (“você pode me enviar”). Com infinitivo, próclise e ênclise aparecem em construções adequadas (“para se candidatar”, “para candidatar-se”). Mesóclise é restrita ao futuro sintético e raramente necessária na comunicação cotidiana."
+          "text": "Próclise põe o pronome antes do verbo (“me enviaram”); ênclise, depois (“envie-me”). Na escrita formal, palavra negativa e certos subordinadores atraem o pronome: “não me enviaram”, “o arquivo que me enviaram”. Em pedidos afirmativos, a ênclise é opção formal (“envie-me o arquivo”); também é possível reformular com sujeito explícito (“você pode me enviar”). Com infinitivo, próclise e ênclise aparecem em construções adequadas (“para se candidatar”, “para candidatar-se”). Mesóclise é restrita ao futuro sintético e raramente necessária na comunicação cotidiana. Em locuções verbais, a posição pode variar conforme o elemento atrativo e o registro; em português brasileiro corrente, construções como “você pode me enviar” são naturais, e não é preciso forçar mesóclise."
         },
         {
           "type": "example",
@@ -560,6 +868,18 @@
           "type": "example",
           "wrong": "O arquivo que encaminharam-me está atualizado.",
           "correct": "O arquivo que me encaminharam está atualizado.",
+          "explanation": "O pronome relativo “que” favorece a próclise na oração subordinada."
+        },
+        {
+          "type": "example",
+          "wrong": "Se o cliente manifestar-se, a equipe responderá no mesmo dia.",
+          "correct": "Se o cliente se manifestar, a equipe responderá no mesmo dia.",
+          "explanation": "A conjunção subordinativa “se” favorece a próclise; reorganizamos a frase para evitar a sequência sonora “se se”."
+        },
+        {
+          "type": "example",
+          "wrong": "O cliente que manifestou-se sobre a proposta receberá resposta hoje.",
+          "correct": "O cliente que se manifestou sobre a proposta receberá resposta hoje.",
           "explanation": "O pronome relativo “que” favorece a próclise na oração subordinada."
         },
         {
@@ -638,6 +958,51 @@
           ],
           "modelAnswer": "Informe-me o número do protocolo.",
           "explanation": "A ênclise após o imperativo afirmativo é uma opção formal; também se pode escrever “Você pode me informar...”."
+        },
+        {
+          "id": "m05-l05-colocacao-pronominal-e05",
+          "lessonId": "m05-l05-colocacao-pronominal",
+          "type": "multiple_choice",
+          "prompt": "Qual frase usa próclise após advérbio sem pausa?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Talvez enviem-me o comprovante."
+            },
+            {
+              "id": "b",
+              "text": "Talvez me enviem o comprovante."
+            },
+            {
+              "id": "c",
+              "text": "Talvez, me enviem o comprovante."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "“Talvez” vem imediatamente antes do verbo, sem vírgula, e favorece próclise: “talvez me enviem”."
+        },
+        {
+          "id": "m05-l05-colocacao-pronominal-e06",
+          "lessonId": "m05-l05-colocacao-pronominal",
+          "type": "fill_blank",
+          "prompt": "Complete: “Embora ___ avisassem do prazo, não consegui responder.”",
+          "acceptedAnswers": ["me"],
+          "caseSensitive": false,
+          "accentSensitive": false,
+          "explanation": "Embora introduz oração subordinada e favorece a próclise: embora me avisassem."
+        },
+        {
+          "id": "m05-l05-colocacao-pronominal-e07",
+          "lessonId": "m05-l05-colocacao-pronominal",
+          "type": "rewrite",
+          "prompt": "Reescreva de forma natural no português brasileiro formal: “Não devem encaminhar-me os dados sem revisão.”",
+          "acceptedVariants": ["Não devem me encaminhar os dados sem revisão."],
+          "rubric": [
+            "manter a próclise favorecida por “não”",
+            "preservar a locução verbal e o sentido do pedido"
+          ],
+          "modelAnswer": "Não devem me encaminhar os dados sem revisão.",
+          "explanation": "A palavra negativa favorece a próclise; “não devem me encaminhar” é natural no português brasileiro formal."
         }
       ],
       "flashcards": [
@@ -664,6 +1029,24 @@
           "lessonId": "m05-l05-colocacao-pronominal",
           "front": "A mesóclise é necessária em e-mails comuns?",
           "back": "Quase nunca; reescreva com formas naturais em vez de forçá-la."
+        },
+        {
+          "id": "m05-l05-colocacao-pronominal-f05",
+          "lessonId": "m05-l05-colocacao-pronominal",
+          "front": "Que fator favorece a próclise em “não me enviaram”?",
+          "back": "A palavra negativa “não” atrai o pronome átono para antes do verbo."
+        },
+        {
+          "id": "m05-l05-colocacao-pronominal-f06",
+          "lessonId": "m05-l05-colocacao-pronominal",
+          "front": "Um advérbio sempre exige próclise?",
+          "back": "A próclise é favorecida quando o advérbio vem imediatamente antes do verbo sem pausa; uma vírgula pode alterar a colocação."
+        },
+        {
+          "id": "m05-l05-colocacao-pronominal-f07",
+          "lessonId": "m05-l05-colocacao-pronominal",
+          "front": "Que outros termos podem favorecer próclise?",
+          "back": "Pronomes relativos, indefinidos e interrogativos, além de conjunções subordinativas: “que me enviaram”, “alguém me chamou”, “quando me avisarem”."
         }
       ]
     }
