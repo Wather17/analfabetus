@@ -31,6 +31,18 @@
           "explanation": "“Fazer” indicando tempo decorrido é impessoal e fica na terceira pessoa do singular."
         },
         {
+          "type": "example",
+          "wrong": "Haviam três solicitações pendentes no sistema.",
+          "correct": "Havia três solicitações pendentes no sistema.",
+          "explanation": "Haver com sentido de existir é impessoal e fica no singular. “Existir” é pessoal: “Existiam três solicitações”."
+        },
+        {
+          "type": "example",
+          "wrong": "Decidiu-se novas regras para o cadastro.",
+          "correct": "Decidiram-se novas regras para o cadastro.",
+          "explanation": "“Novas regras” é sujeito paciente da passiva sintética; com “se” apassivador, o verbo concorda no plural."
+        },
+        {
           "type": "pitfall",
           "text": "Não trate todo “se” do mesmo modo: em “vendem-se casas”, “casas” é sujeito; em “precisa-se de profissionais”, o sujeito é indeterminado e o verbo fica no singular."
         },
@@ -105,6 +117,53 @@
           "rubric": ["usar “faz” no singular para tempo decorrido"],
           "modelAnswer": "Faz cinco semanas que os dados foram enviados.",
           "explanation": "“Fazer” indicando tempo decorrido é impessoal."
+        },
+        {
+          "id": "m04-l01-sujeito-e05",
+          "lessonId": "m04-l01-sujeito",
+          "type": "multiple_choice",
+          "prompt": "Qual par distingue corretamente “haver” e “existir”?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Haviam falhas; existia duas falhas."
+            },
+            {
+              "id": "b",
+              "text": "Havia falhas; existiam duas falhas."
+            },
+            {
+              "id": "c",
+              "text": "Havia falhas; existia duas falhas."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Haver existencial é impessoal e fica no singular; existir concorda com o sujeito plural “duas falhas”."
+        },
+        {
+          "id": "m04-l01-sujeito-e06",
+          "lessonId": "m04-l01-sujeito",
+          "type": "fill_blank",
+          "prompt": "Complete: “_____ três meses que a equipe aguarda a resposta.”",
+          "acceptedAnswers": ["Faz"],
+          "caseSensitive": false,
+          "accentSensitive": false,
+          "explanation": "Fazer indicando tempo decorrido é impessoal: faz três meses."
+        },
+        {
+          "id": "m04-l01-sujeito-e07",
+          "lessonId": "m04-l01-sujeito",
+          "type": "rewrite",
+          "prompt": "Corrija: “Precisa-se de novos analistas e existe várias vagas abertas.”",
+          "acceptedVariants": [
+            "Precisa-se de novos analistas e existem várias vagas abertas."
+          ],
+          "rubric": [
+            "manter no singular “precisa-se de” com se indeterminador",
+            "fazer “existir” concordar com “várias vagas”"
+          ],
+          "modelAnswer": "Precisa-se de novos analistas e existem várias vagas abertas.",
+          "explanation": "Precisar de rege preposição e o se indetermina o sujeito; existir é pessoal e concorda com “vagas”."
         }
       ],
       "flashcards": [
@@ -131,6 +190,18 @@
           "lessonId": "m04-l01-sujeito",
           "front": "Qual é o uso impessoal de “fazer”?",
           "back": "Indicar tempo decorrido sem sujeito: “faz três meses”."
+        },
+        {
+          "id": "m04-l01-sujeito-f05",
+          "lessonId": "m04-l01-sujeito",
+          "front": "Como distinguir “vende-se casas” de “precisa-se de analistas”?",
+          "back": "Em “vendem-se casas”, casas é sujeito paciente e o verbo concorda. Em “precisa-se de”, há se indeterminador e o verbo fica no singular."
+        },
+        {
+          "id": "m04-l01-sujeito-f06",
+          "lessonId": "m04-l01-sujeito",
+          "front": "Qual a diferença entre haver e existir no sentido de existência?",
+          "back": "Haver é impessoal e fica no singular; existir tem sujeito e concorda: havia pessoas / existiam pessoas."
         }
       ]
     },
@@ -145,7 +216,7 @@
         },
         {
           "type": "theory",
-          "text": "A transitividade mostra que complemento um verbo pede. Objeto direto liga-se ao verbo sem preposição obrigatória (“revisou o contrato”); objeto indireto vem com a preposição exigida (“precisa de dados”, “assistiu ao seminário”, no sentido de presenciar). Complemento nominal completa substantivo, adjetivo ou advérbio (“necessidade de dados”); adjunto adnominal acompanha substantivo com valor de agente, posse ou especificação (“relatório da equipe”)."
+          "text": "A transitividade mostra que complemento um verbo pede. Objeto direto liga-se ao verbo sem preposição obrigatória (“revisou o contrato”); objeto indireto vem com a preposição exigida (“precisa de dados”, “assistiu ao seminário”, no sentido de presenciar). Complemento nominal completa substantivo, adjetivo ou advérbio (“necessidade de dados”); adjunto adnominal acompanha substantivo com valor de agente, posse ou especificação (“relatório da equipe”). Em “necessidade de apoio”, o termo completa um nome abstrato e indica o alvo da necessidade (complemento nominal); em “relatório da equipe”, indica quem produziu o relatório (adjunto adnominal). A função depende da relação de sentido e da regência, não só da presença de preposição. A preposição também pode aparecer antes de objeto direto em usos específicos, como “amo a Deus”; classifique pela regência do verbo e pelo sentido, não apenas pela presença de preposição."
         },
         {
           "type": "example",
@@ -158,6 +229,18 @@
           "wrong": "A equipe demonstrou necessidade com novos dados.",
           "correct": "A equipe demonstrou necessidade de novos dados.",
           "explanation": "“De novos dados” completa o sentido do substantivo “necessidade”."
+        },
+        {
+          "type": "example",
+          "wrong": "O relatório da auditoria foi divulgado; a necessidade da equipe de novos dados continua.",
+          "correct": "O relatório da auditoria foi divulgado; a necessidade de novos dados da equipe continua.",
+          "explanation": "“Da auditoria” pode indicar autoria do relatório (adjunto adnominal); “de novos dados” completa o nome necessidade (complemento nominal). A posição ajuda a deixar cada vínculo claro."
+        },
+        {
+          "type": "example",
+          "wrong": "O relatório pareceu completamente, e a equipe chegou cedo.",
+          "correct": "O relatório pareceu completo, e a equipe chegou cedo.",
+          "explanation": "Parecer liga o sujeito ao adjetivo “completo”; chegar é intransitivo neste contexto, e “cedo” indica quando a equipe chegou."
         },
         {
           "type": "pitfall",
@@ -232,6 +315,75 @@
           "rubric": ["usar “a” exigido por “obedecer”"],
           "modelAnswer": "A equipe obedeceu ao protocolo de segurança.",
           "explanation": "“Obedecer” rege objeto indireto introduzido por “a”."
+        },
+        {
+          "id": "m04-l02-transitividade-e05",
+          "lessonId": "m04-l02-transitividade",
+          "type": "multiple_choice",
+          "prompt": "Qual termo completa o substantivo abstrato “necessidade” e indica aquilo de que se precisa?",
+          "options": [
+            {
+              "id": "a",
+              "text": "da equipe, em “o relatório da equipe”"
+            },
+            {
+              "id": "b",
+              "text": "de apoio, em “a necessidade de apoio”"
+            },
+            {
+              "id": "c",
+              "text": "com atenção, em “leu com atenção”"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "“De apoio” completa o sentido do nome necessidade; trata-se de complemento nominal nesse contexto."
+        },
+        {
+          "id": "m04-l02-transitividade-e06",
+          "lessonId": "m04-l02-transitividade",
+          "type": "fill_blank",
+          "prompt": "Complete a regência: “O setor assistiu ___ treinamento de segurança.”",
+          "acceptedAnswers": ["ao"],
+          "caseSensitive": false,
+          "accentSensitive": false,
+          "explanation": "Assistir, no sentido formal de presenciar, rege a preposição a: assistir ao treinamento."
+        },
+        {
+          "id": "m04-l02-transitividade-e07",
+          "lessonId": "m04-l02-transitividade",
+          "type": "rewrite",
+          "prompt": "Deixe explícito quem produziu o documento e o que era necessário: “A revisão do setor foi concluída, mas a necessidade da equipe permaneceu.”",
+          "acceptedVariants": [
+            "A revisão feita pelo setor foi concluída, mas permaneceu a necessidade de novos dados para a equipe."
+          ],
+          "rubric": [
+            "explicitar o setor como agente da revisão",
+            "explicitar o conteúdo da necessidade sem confundi-lo com autoria ou posse"
+          ],
+          "modelAnswer": "A revisão feita pelo setor foi concluída, mas permaneceu a necessidade de novos dados para a equipe.",
+          "explanation": "A expansão explicita as relações de sentido e evita depender de uma classificação controvertida apenas pela forma da preposição."
+        },
+        {
+          "id": "m04-l02-transitividade-e08",
+          "lessonId": "m04-l02-transitividade",
+          "type": "multiple_choice",
+          "prompt": "Em qual frase a preposição aparece diante de um objeto direto, sem ser exigida pela regência do verbo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Amo a Deus."
+            },
+            {
+              "id": "b",
+              "text": "Preciso de dados."
+            },
+            {
+              "id": "c",
+              "text": "Confio no parecer."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Amar é transitivo direto; em “amo a Deus”, a preposição pode aparecer por valor reverencial. “Precisar de” e “confiar em” regem preposição."
         }
       ],
       "flashcards": [
@@ -258,6 +410,18 @@
           "lessonId": "m04-l02-transitividade",
           "front": "Como diferenciar adjunto adnominal?",
           "back": "Acompanha substantivo com valor de agente, posse ou especificação: “relatório da equipe”."
+        },
+        {
+          "id": "m04-l02-transitividade-f05",
+          "lessonId": "m04-l02-transitividade",
+          "front": "Como diferenciar complemento nominal e adjunto adnominal neste módulo?",
+          "back": "No contexto, complemento nominal completa nome abstrato e costuma indicar alvo; adjunto adnominal especifica o substantivo, como autoria ou posse. Confira o sentido e a regência."
+        },
+        {
+          "id": "m04-l02-transitividade-f06",
+          "lessonId": "m04-l02-transitividade",
+          "front": "Quando “parecer” é verbo de ligação?",
+          "back": "Quando liga o sujeito a um predicativo: “A proposta parece adequada”."
         }
       ]
     },
@@ -285,6 +449,18 @@
           "wrong": "O relatório estava completo ainda assim foi enviado com atraso.",
           "correct": "O relatório estava completo; ainda assim, foi enviado com atraso.",
           "explanation": "Ponto e vírgula separa as orações independentes e a expressão intercalada “ainda assim” fica entre vírgulas."
+        },
+        {
+          "type": "example",
+          "wrong": "A equipe concluiu a revisão, pois, enviou o comunicado.",
+          "correct": "A equipe concluiu a revisão; enviou, pois, o comunicado.",
+          "explanation": "“Pois” após o verbo, entre vírgulas, pode introduzir conclusão; o ponto e vírgula separa as orações independentes."
+        },
+        {
+          "type": "example",
+          "wrong": "Não desligue o sistema; o arquivo ainda está sendo salvo.",
+          "correct": "Não desligue o sistema, pois o arquivo ainda está sendo salvo.",
+          "explanation": "“Pois” antes do verbo na oração explicativa apresenta a razão da orientação."
         },
         {
           "type": "pitfall",
@@ -364,6 +540,53 @@
           ],
           "modelAnswer": "O texto está claro, mas ainda precisa de revisão.",
           "explanation": "“Mas” liga as orações mostrando que clareza não elimina a necessidade de revisão."
+        },
+        {
+          "id": "m04-l03-coordenacao-e05",
+          "lessonId": "m04-l03-coordenacao",
+          "type": "multiple_choice",
+          "prompt": "Qual frase usa “pois” como conjunção conclusiva, depois do verbo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A equipe, pois, revisou o arquivo antes do envio."
+            },
+            {
+              "id": "b",
+              "text": "A equipe revisou, pois, o arquivo antes do envio."
+            },
+            {
+              "id": "c",
+              "text": "A equipe revisou o arquivo; enviou, pois, a versão final."
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Em “enviou, pois, a versão final”, pois vem depois do verbo e introduz uma conclusão; a pontuação separa as orações."
+        },
+        {
+          "id": "m04-l03-coordenacao-e06",
+          "lessonId": "m04-l03-coordenacao",
+          "type": "fill_blank",
+          "prompt": "Complete com uma conjunção adversativa: “O texto foi revisado, _____ ainda há uma dúvida.”",
+          "acceptedAnswers": ["mas", "porém", "contudo", "todavia"],
+          "caseSensitive": false,
+          "accentSensitive": false,
+          "explanation": "A conjunção adversativa contrapõe a revisão à permanência da dúvida."
+        },
+        {
+          "id": "m04-l03-coordenacao-e07",
+          "lessonId": "m04-l03-coordenacao",
+          "type": "rewrite",
+          "prompt": "Una com conclusão e pontue: “Os dados foram conferidos. A equipe publicou o relatório.”",
+          "acceptedVariants": [
+            "Os dados foram conferidos; portanto, a equipe publicou o relatório."
+          ],
+          "rubric": [
+            "usar portanto para marcar conclusão",
+            "separar as orações coordenadas e isolar a conjunção"
+          ],
+          "modelAnswer": "Os dados foram conferidos; portanto, a equipe publicou o relatório.",
+          "explanation": "Portanto introduz uma conclusão decorrente da conferência; o ponto e vírgula separa as orações independentes."
         }
       ],
       "flashcards": [
@@ -390,6 +613,18 @@
           "lessonId": "m04-l03-coordenacao",
           "front": "O que “portanto” introduz?",
           "back": "Conclusão ou consequência lógica."
+        },
+        {
+          "id": "m04-l03-coordenacao-f05",
+          "lessonId": "m04-l03-coordenacao",
+          "front": "Qual relação expressa “mas”?",
+          "back": "Contraste ou oposição entre ideias."
+        },
+        {
+          "id": "m04-l03-coordenacao-f06",
+          "lessonId": "m04-l03-coordenacao",
+          "front": "Como “pois” pode indicar conclusão?",
+          "back": "Quando vem depois do verbo, frequentemente entre vírgulas: “A equipe publicou, pois, o relatório.”"
         }
       ]
     },
@@ -417,6 +652,18 @@
           "wrong": "É necessário a equipe revisar o relatório.",
           "correct": "É necessário que a equipe revise o relatório.",
           "explanation": "A oração introduzida por “que” funciona como sujeito de “é necessário”."
+        },
+        {
+          "type": "example",
+          "wrong": "Ao a equipe revisar os dados, o relatório será liberado.",
+          "correct": "Ao revisar os dados, a equipe liberará o relatório.",
+          "explanation": "“Ao revisar” é oração reduzida de infinitivo com valor temporal; a forma simples evita um sujeito introduzido indevidamente por “a”."
+        },
+        {
+          "type": "example",
+          "wrong": "A equipe publicou o relatório, os dados que foram conferidos.",
+          "correct": "A equipe publicou o relatório depois de conferir os dados.",
+          "explanation": "A segunda versão explicita a relação temporal com uma oração reduzida de infinitivo e elimina a ligação truncada entre as orações."
         },
         {
           "type": "pitfall",
@@ -496,6 +743,53 @@
           ],
           "modelAnswer": "A gerente, que coordena o projeto, enviou a pauta.",
           "explanation": "Como o trecho apenas explica quem é a gerente, a oração é explicativa e fica entre vírgulas."
+        },
+        {
+          "id": "m04-l04-subordinacao-e05",
+          "lessonId": "m04-l04-subordinacao",
+          "type": "multiple_choice",
+          "prompt": "Qual frase usa uma oração reduzida de particípio com sentido temporal?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Concluída a análise, a equipe enviou o parecer."
+            },
+            {
+              "id": "b",
+              "text": "A equipe concluiu a análise e enviou o parecer."
+            },
+            {
+              "id": "c",
+              "text": "A equipe quer que a análise seja concluída."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "“Concluída a análise” é uma oração reduzida de particípio que indica a circunstância temporal anterior ao envio."
+        },
+        {
+          "id": "m04-l04-subordinacao-e06",
+          "lessonId": "m04-l04-subordinacao",
+          "type": "fill_blank",
+          "prompt": "Complete a condição com conectivo: “_____ o jurídico aprove a cláusula, a equipe publicará a minuta.”",
+          "acceptedAnswers": ["Se", "Caso"],
+          "caseSensitive": false,
+          "accentSensitive": false,
+          "explanation": "Se e caso introduzem condição; com caso, mantém-se o subjuntivo aprove."
+        },
+        {
+          "id": "m04-l04-subordinacao-e07",
+          "lessonId": "m04-l04-subordinacao",
+          "type": "rewrite",
+          "prompt": "Reescreva com uma oração reduzida de infinitivo: “Depois que a equipe conferiu os valores, enviou a planilha.”",
+          "acceptedVariants": [
+            "Depois de conferir os valores, a equipe enviou a planilha."
+          ],
+          "rubric": [
+            "substituir a oração desenvolvida por depois de + infinitivo",
+            "manter a equipe como agente da conferência e do envio"
+          ],
+          "modelAnswer": "Depois de conferir os valores, a equipe enviou a planilha.",
+          "explanation": "Depois de conferir é uma oração subordinada adverbial reduzida de infinitivo; a ordem deixa claro quem realizou as duas ações."
         }
       ],
       "flashcards": [
@@ -522,6 +816,18 @@
           "lessonId": "m04-l04-subordinacao",
           "front": "Por que a vírgula importa na oração adjetiva?",
           "back": "Pode mudar de identificação restritiva para explicação acessória."
+        },
+        {
+          "id": "m04-l04-subordinacao-f05",
+          "lessonId": "m04-l04-subordinacao",
+          "front": "O que diferencia oração adjetiva restritiva e explicativa?",
+          "back": "A restritiva delimita o referente e não leva vírgulas; a explicativa acrescenta informação e fica entre vírgulas."
+        },
+        {
+          "id": "m04-l04-subordinacao-f06",
+          "lessonId": "m04-l04-subordinacao",
+          "front": "Como reconhecer uma oração reduzida de infinitivo?",
+          "back": "Ela não vem introduzida por conjunção e tem verbo no infinitivo: “Ao revisar os dados...”"
         }
       ]
     },
@@ -549,6 +855,18 @@
           "wrong": "A proposta é mais clara do que o documento anterior explica.",
           "correct": "A proposta é mais clara do que o documento anterior.",
           "explanation": "A comparação relaciona dois documentos; o verbo “explica” não pertence à estrutura comparativa pretendida."
+        },
+        {
+          "type": "example",
+          "wrong": "O relatório recomenda não só atualizar o cadastro, mas também a revisão dos prazos.",
+          "correct": "O relatório recomenda não só atualizar o cadastro, mas também revisar os prazos.",
+          "explanation": "A correlação “não só... mas também” coordena aqui dois infinitivos: atualizar e revisar."
+        },
+        {
+          "type": "example",
+          "wrong": "A equipe discutiu custos e sobre o cronograma.",
+          "correct": "A equipe discutiu os custos e o cronograma.",
+          "explanation": "Os dois objetos diretos de discutir ficam coordenados na mesma forma. Quando a preposição é exigida, verifique se ela rege ambos os termos."
         },
         {
           "type": "pitfall",
@@ -628,6 +946,53 @@
           ],
           "modelAnswer": "O trabalho exige atenção aos dados, conferência das fontes e revisão das conclusões.",
           "explanation": "A enumeração reúne três nomes de ação em funções sintáticas equivalentes."
+        },
+        {
+          "id": "m04-l05-paralelismo-e05",
+          "lessonId": "m04-l05-paralelismo",
+          "type": "multiple_choice",
+          "prompt": "Qual frase mantém a estrutura correlativa e o paralelismo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A equipe não só revisou os dados, mas também aprovou o envio."
+            },
+            {
+              "id": "b",
+              "text": "A equipe não só revisou os dados, mas também a aprovação do envio."
+            },
+            {
+              "id": "c",
+              "text": "A equipe não só os dados revisou, mas também aprovou o envio."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "A correlação coordena duas ações com verbos no mesmo tempo e pessoa: revisou e aprovou."
+        },
+        {
+          "id": "m04-l05-paralelismo-e06",
+          "lessonId": "m04-l05-paralelismo",
+          "type": "fill_blank",
+          "prompt": "Complete mantendo o infinitivo: “O plano prevê tanto revisar os dados quanto _____ as fontes.”",
+          "acceptedAnswers": ["conferir"],
+          "caseSensitive": false,
+          "accentSensitive": false,
+          "explanation": "A correlação tanto... quanto coordena dois infinitivos: revisar e conferir."
+        },
+        {
+          "id": "m04-l05-paralelismo-e07",
+          "lessonId": "m04-l05-paralelismo",
+          "type": "rewrite",
+          "prompt": "Corrija o paralelismo: “O plano inclui revisar os dados, a conferência das fontes e publicar o relatório.”",
+          "acceptedVariants": [
+            "O plano inclui revisar os dados, conferir as fontes e publicar o relatório."
+          ],
+          "rubric": [
+            "manter os três itens no infinitivo",
+            "preservar as três ações coordenadas"
+          ],
+          "modelAnswer": "O plano inclui revisar os dados, conferir as fontes e publicar o relatório.",
+          "explanation": "Revisar, conferir e publicar formam uma série paralela de infinitivos."
         }
       ],
       "flashcards": [
@@ -654,6 +1019,18 @@
           "lessonId": "m04-l05-paralelismo",
           "front": "Paralelismo exige repetição idêntica?",
           "back": "Não. Exige equivalência de estrutura, sem repetição desnecessária."
+        },
+        {
+          "id": "m04-l05-paralelismo-f05",
+          "lessonId": "m04-l05-paralelismo",
+          "front": "Como manter paralelismo em uma lista de ações?",
+          "back": "Use formas equivalentes: revisar, conferir e publicar; ou revisão, conferência e publicação."
+        },
+        {
+          "id": "m04-l05-paralelismo-f06",
+          "lessonId": "m04-l05-paralelismo",
+          "front": "“Tanto... quanto” coordena o quê?",
+          "back": "Elementos equivalentes, como dois infinitivos: tanto revisar os dados quanto conferir as fontes."
         }
       ]
     }
