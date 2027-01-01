@@ -31,6 +31,18 @@
           "explanation": "O aposto explicativo precisa ser fechado por uma segunda vírgula antes de o verbo continuar."
         },
         {
+          "type": "example",
+          "wrong": "A equipe de revisão identificou três problemas, corrigiu dois.",
+          "correct": "A equipe de revisão identificou três problemas e corrigiu dois.",
+          "explanation": "A vírgula não deve separar o verbo de seu complemento; aqui, “dois” completa corrigiu."
+        },
+        {
+          "type": "example",
+          "wrong": "Marina envie o contrato hoje por favor.",
+          "correct": "Marina, envie o contrato hoje, por favor.",
+          "explanation": "Marina é vocativo e por favor funciona como expressão intercalada; as vírgulas isolam esses termos."
+        },
+        {
           "type": "pitfall",
           "text": "Não coloque vírgula só para marcar uma pausa ao ler. Em “A equipe, aprovou a proposta”, a vírgula separa indevidamente o sujeito do verbo."
         },
@@ -109,6 +121,54 @@
           ],
           "modelAnswer": "Carlos, o analista responsável, envie a planilha, por favor.",
           "explanation": "Aposto explicativo e vocativo ficam separados por vírgulas; “por favor” também aparece isolado nesta posição."
+        },
+        {
+          "id": "m02-l01-virgula-e05",
+          "lessonId": "m02-l01-virgula",
+          "type": "multiple_choice",
+          "prompt": "Qual frase evita separar sujeito e verbo?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Os documentos da equipe, chegaram hoje."
+            },
+            {
+              "id": "b",
+              "text": "Os documentos da equipe chegaram hoje."
+            },
+            {
+              "id": "c",
+              "text": "Os documentos, da equipe chegaram hoje."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "O sujeito “os documentos da equipe” fica ligado ao verbo chegaram, sem vírgula entre eles."
+        },
+        {
+          "id": "m02-l01-virgula-e06",
+          "lessonId": "m02-l01-virgula",
+          "type": "fill_blank",
+          "prompt": "Complete a pontuação do vocativo: “A equipe, _____, confira a planilha.”",
+          "acceptedAnswers": ["por favor"],
+          "caseSensitive": false,
+          "accentSensitive": false,
+          "explanation": "A expressão intercalada “por favor” fica isolada por vírgulas; a primeira já aparece no enunciado."
+        },
+        {
+          "id": "m02-l01-virgula-e07",
+          "lessonId": "m02-l01-virgula",
+          "type": "rewrite",
+          "prompt": "Pontue a enumeração e o vocativo: “Rafa envie o contrato a nota fiscal e o comprovante por favor”",
+          "acceptedVariants": [
+            "Rafa, envie o contrato, a nota fiscal e o comprovante, por favor."
+          ],
+          "rubric": [
+            "isolar Rafa como vocativo",
+            "separar os itens da enumeração",
+            "isolar por favor no fim"
+          ],
+          "modelAnswer": "Rafa, envie o contrato, a nota fiscal e o comprovante, por favor.",
+          "explanation": "A vírgula marca o chamamento e separa itens coordenados; a expressão final também fica isolada."
         }
       ],
       "flashcards": [
@@ -135,6 +195,18 @@
           "lessonId": "m02-l01-virgula",
           "front": "Como pontuar uma enumeração simples?",
           "back": "Separe itens com vírgulas e use a conjunção antes do último: “prazo, custo e qualidade”."
+        },
+        {
+          "id": "m02-l01-virgula-f05",
+          "lessonId": "m02-l01-virgula",
+          "front": "O que nunca separar com vírgula na ordem direta?",
+          "back": "Sujeito e verbo, ou verbo e seu complemento."
+        },
+        {
+          "id": "m02-l01-virgula-f06",
+          "lessonId": "m02-l01-virgula",
+          "front": "Como pontuar um aposto explicativo no meio da frase?",
+          "back": "Isolá-lo por duas vírgulas: “A gerente, responsável pela área, aprovou o plano.”"
         }
       ]
     },
@@ -162,6 +234,18 @@
           "wrong": "A equipe tinha pouco tempo, o jurídico analisou o contrato com cuidado.",
           "correct": "A equipe tinha pouco tempo; o jurídico analisou o contrato com cuidado.",
           "explanation": "O ponto e vírgula separa duas orações coordenadas completas; a vírgula sozinha criaria uma junção indevida neste exemplo."
+        },
+        {
+          "type": "example",
+          "wrong": "A reunião contou com três pessoas: Ana, do financeiro, Bruno, do jurídico e Carla, da operação.",
+          "correct": "A reunião contou com três pessoas: Ana, do financeiro; Bruno, do jurídico; e Carla, da operação.",
+          "explanation": "Em itens longos que já contêm vírgulas, o ponto e vírgula ajuda a delimitar cada participante; os dois-pontos podem anunciar a lista."
+        },
+        {
+          "type": "example",
+          "wrong": "A equipe propôs uma medida: revisar os dados; aprovou o orçamento.",
+          "correct": "A equipe propôs uma medida: revisar os dados; depois, aprovou o orçamento.",
+          "explanation": "Os dois-pontos introduzem a explicação da medida; “depois” liga a ação seguinte e evita que o ponto e vírgula pareça separar itens da lista."
         },
         {
           "type": "pitfall",
@@ -242,6 +326,53 @@
           ],
           "modelAnswer": "A diretora confirmou: “A entrega ocorrerá na sexta-feira.”",
           "explanation": "Os dois-pontos anunciam a fala; as aspas delimitam as palavras citadas."
+        },
+        {
+          "id": "m02-l02-ponto-virgula-dois-pontos-e05",
+          "lessonId": "m02-l02-ponto-virgula-dois-pontos",
+          "type": "multiple_choice",
+          "prompt": "Qual pontuação deixa mais claras as fronteiras entre itens que já contêm vírgulas?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A reunião contou com três pessoas: Ana, do financeiro, Beto, do jurídico e Lia, da operação."
+            },
+            {
+              "id": "b",
+              "text": "A reunião contou com três pessoas: Ana, do financeiro; Beto, do jurídico, e Lia, da operação."
+            },
+            {
+              "id": "c",
+              "text": "A reunião contou com três pessoas: Ana, do financeiro; Beto, do jurídico; e Lia, da operação."
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "O ponto e vírgula delimita itens complexos que já têm vírgulas internas; os dois-pontos podem anunciar a lista depois do verbo."
+        },
+        {
+          "id": "m02-l02-ponto-virgula-dois-pontos-e06",
+          "lessonId": "m02-l02-ponto-virgula-dois-pontos",
+          "type": "fill_blank",
+          "prompt": "Complete com dois-pontos: “A conclusão foi esta _____ o prazo precisa ser revisto.”",
+          "acceptedAnswers": [":"],
+          "caseSensitive": false,
+          "accentSensitive": false,
+          "explanation": "Os dois-pontos anunciam uma explicação ou conteúdo que explicita a conclusão."
+        },
+        {
+          "id": "m02-l02-ponto-virgula-dois-pontos-e07",
+          "lessonId": "m02-l02-ponto-virgula-dois-pontos",
+          "type": "rewrite",
+          "prompt": "Pontue a enumeração complexa: “O relatório compara três unidades Norte com 12 equipes Centro com 8 equipes e Sul com 10 equipes”",
+          "acceptedVariants": [
+            "O relatório compara três unidades: Norte, com 12 equipes; Centro, com 8 equipes; e Sul, com 10 equipes."
+          ],
+          "rubric": [
+            "usar dois-pontos para anunciar a enumeração",
+            "separar itens que contêm vírgula com ponto e vírgula"
+          ],
+          "modelAnswer": "O relatório compara três unidades: Norte, com 12 equipes; Centro, com 8 equipes; e Sul, com 10 equipes.",
+          "explanation": "Os dois-pontos anunciam os itens; o ponto e vírgula deixa claras as fronteiras da lista complexa."
         }
       ],
       "flashcards": [
@@ -268,6 +399,18 @@
           "lessonId": "m02-l02-ponto-virgula-dois-pontos",
           "front": "Por que uma lista longa pode usar ponto e vírgula?",
           "back": "Para distinguir itens que já contêm vírgulas internas."
+        },
+        {
+          "id": "m02-l02-ponto-virgula-dois-pontos-f05",
+          "lessonId": "m02-l02-ponto-virgula-dois-pontos",
+          "front": "Quando o ponto e vírgula ajuda numa enumeração?",
+          "back": "Quando os itens são longos ou já contêm vírgulas internas."
+        },
+        {
+          "id": "m02-l02-ponto-virgula-dois-pontos-f06",
+          "lessonId": "m02-l02-ponto-virgula-dois-pontos",
+          "front": "O que os dois-pontos podem anunciar?",
+          "back": "Explicação, consequência, citação ou enumeração."
         }
       ]
     },
@@ -295,6 +438,18 @@
           "wrong": "A coordenadora disse, “O prazo foi mantido”.",
           "correct": "A coordenadora disse: “O prazo foi mantido.”",
           "explanation": "Os dois-pontos introduzem a citação e as aspas delimitam a fala."
+        },
+        {
+          "type": "example",
+          "wrong": "O relatório — já revisado, foi enviado ao setor.",
+          "correct": "O relatório — já revisado — foi enviado ao setor.",
+          "explanation": "A intercalação precisa ser fechada com o segundo travessão antes de a frase principal continuar."
+        },
+        {
+          "type": "example",
+          "wrong": "A equipe informou: “O prazo mudou”.",
+          "correct": "A equipe informou: “O prazo mudou.”",
+          "explanation": "Quando o ponto encerra a citação que também encerra a frase, ele fica dentro das aspas."
         },
         {
           "type": "pitfall",
@@ -375,6 +530,54 @@
           ],
           "modelAnswer": "A reunião — segundo o convite — começa às dez.",
           "explanation": "Os travessões destacam a observação e mantêm clara a estrutura principal."
+        },
+        {
+          "id": "m02-l03-travessao-parenteses-aspas-e05",
+          "lessonId": "m02-l03-travessao-parenteses-aspas",
+          "type": "multiple_choice",
+          "prompt": "Qual versão fecha corretamente a informação entre parênteses?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A proposta (aprovada ontem será publicada hoje."
+            },
+            {
+              "id": "b",
+              "text": "A proposta (aprovada ontem) será publicada hoje."
+            },
+            {
+              "id": "c",
+              "text": "A proposta aprovada ontem) será publicada hoje."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "A observação entre parênteses precisa dos sinais de abertura e fechamento."
+        },
+        {
+          "id": "m02-l03-travessao-parenteses-aspas-e06",
+          "lessonId": "m02-l03-travessao-parenteses-aspas",
+          "type": "fill_blank",
+          "prompt": "Complete os sinais: “A equipe _____ prazo confirmado _____ enviará o aviso.” Use travessões.",
+          "acceptedAnswers": ["— prazo confirmado —"],
+          "caseSensitive": false,
+          "accentSensitive": false,
+          "explanation": "Os dois travessões delimitam a informação intercalada e deixam a oração principal completa."
+        },
+        {
+          "id": "m02-l03-travessao-parenteses-aspas-e07",
+          "lessonId": "m02-l03-travessao-parenteses-aspas",
+          "type": "rewrite",
+          "prompt": "Revise a fala e o comentário: “A diretora disse O prazo — já aprovado será mantido.”",
+          "acceptedVariants": [
+            "A diretora disse: “O prazo — já aprovado — será mantido.”"
+          ],
+          "rubric": [
+            "usar dois-pontos para introduzir a fala direta",
+            "fechar a intercalação com travessão",
+            "manter o ponto final dentro das aspas porque a fala encerra a frase"
+          ],
+          "modelAnswer": "A diretora disse: “O prazo — já aprovado — será mantido.”",
+          "explanation": "Os dois-pontos introduzem a fala; os travessões fecham o comentário intercalado; a citação completa termina com ponto dentro das aspas."
         }
       ],
       "flashcards": [
@@ -401,6 +604,18 @@
           "lessonId": "m02-l03-travessao-parenteses-aspas",
           "front": "O que revisar depois de abrir um sinal duplo?",
           "back": "Confirmar que o sinal correspondente foi fechado: travessão, parêntese ou aspas."
+        },
+        {
+          "id": "m02-l03-travessao-parenteses-aspas-f05",
+          "lessonId": "m02-l03-travessao-parenteses-aspas",
+          "front": "Quando o ponto final fica dentro das aspas?",
+          "back": "Quando a citação entre aspas encerra a frase toda."
+        },
+        {
+          "id": "m02-l03-travessao-parenteses-aspas-f06",
+          "lessonId": "m02-l03-travessao-parenteses-aspas",
+          "front": "Qual diferença prática entre parênteses e travessões?",
+          "back": "Ambos intercalam informação; travessões tendem a destacá-la mais, enquanto parênteses a apresentam como acessória."
         }
       ]
     },
@@ -428,6 +643,18 @@
           "wrong": "Os arquivos, que estavam assinados, foram enviados.",
           "correct": "Os arquivos que estavam assinados foram enviados.",
           "explanation": "Sem vírgulas, a oração restringe quais arquivos foram enviados; com vírgulas, seria uma explicação sobre todos os arquivos já identificados."
+        },
+        {
+          "type": "example",
+          "wrong": "Não espere, equipe.",
+          "correct": "Não, espere, equipe.",
+          "explanation": "Sem a primeira vírgula, “não espere” é uma ordem negativa; com “não,” há uma resposta negativa seguida do pedido “espere”."
+        },
+        {
+          "type": "example",
+          "wrong": "Os relatórios, que foram assinados, serão arquivados.",
+          "correct": "Os relatórios que foram assinados serão arquivados.",
+          "explanation": "Sem vírgulas, a oração restringe o grupo aos relatórios assinados; com vírgulas, a informação é explicativa sobre todos os relatórios mencionados."
         },
         {
           "type": "pitfall",
@@ -506,6 +733,48 @@
           ],
           "modelAnswer": "Não, envie a ata.",
           "explanation": "A vírgula transforma “Não” em resposta separada; o verbo “envie” continua sendo uma ordem afirmativa."
+        },
+        {
+          "id": "m02-l04-pontuacao-e-sentido-e05",
+          "lessonId": "m02-l04-pontuacao-e-sentido",
+          "type": "multiple_choice",
+          "prompt": "Qual frase manda aguardar depois de uma resposta negativa?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Não espere, equipe."
+            },
+            {
+              "id": "b",
+              "text": "Não, espere, equipe."
+            },
+            {
+              "id": "c",
+              "text": "Não espere equipe."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "A vírgula depois de não separa a resposta negativa da ordem “espere, equipe”."
+        },
+        {
+          "id": "m02-l04-pontuacao-e-sentido-e06",
+          "lessonId": "m02-l04-pontuacao-e-sentido",
+          "type": "fill_blank",
+          "prompt": "Complete para indicar que só os avisos urgentes serão enviados: “Os avisos _____ serão enviados hoje.”",
+          "acceptedAnswers": ["urgentes"],
+          "caseSensitive": false,
+          "accentSensitive": false,
+          "explanation": "Sem vírgulas, “urgentes” restringe quais avisos serão enviados; o sentido solicitado depende do termo restritivo."
+        },
+        {
+          "id": "m02-l04-pontuacao-e-sentido-e07",
+          "lessonId": "m02-l04-pontuacao-e-sentido",
+          "type": "rewrite",
+          "prompt": "Reescreva sem ambiguidade: “Vamos revisar equipe?” O grupo é chamado de equipe.",
+          "acceptedVariants": ["Vamos revisar, equipe?"],
+          "rubric": ["separar equipe como vocativo", "preservar a pergunta"],
+          "modelAnswer": "Vamos revisar, equipe?",
+          "explanation": "A vírgula distingue o chamamento “equipe” do sujeito ou objeto da ação."
         }
       ],
       "flashcards": [
@@ -532,6 +801,18 @@
           "lessonId": "m02-l04-pontuacao-e-sentido",
           "front": "Como resolver uma pontuação ambígua?",
           "back": "Identifique as leituras possíveis e reformule para explicitar a intenção."
+        },
+        {
+          "id": "m02-l04-pontuacao-e-sentido-f05",
+          "lessonId": "m02-l04-pontuacao-e-sentido",
+          "front": "Que sentido tem “Não, espere” em contraste com “Não espere”?",
+          "back": "“Não, espere” rejeita algo e pede que a pessoa aguarde; “não espere” proíbe ou desaconselha esperar."
+        },
+        {
+          "id": "m02-l04-pontuacao-e-sentido-f06",
+          "lessonId": "m02-l04-pontuacao-e-sentido",
+          "front": "Como a vírgula muda uma oração adjetiva?",
+          "back": "Sem vírgulas, ela restringe o referente; entre vírgulas, acrescenta uma explicação sobre ele."
         }
       ]
     }
