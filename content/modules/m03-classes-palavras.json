@@ -31,6 +31,18 @@
           "explanation": "Aqui “meio” modifica o adjetivo “cansadas” e significa “um pouco”, por isso é advérbio invariável."
         },
         {
+          "type": "example",
+          "wrong": "O grupo preparou um grande homem para a campanha.",
+          "correct": "O grupo preparou um homem grande para a campanha.",
+          "explanation": "A posição do adjetivo pode mudar o sentido: “grande homem” costuma elogiar a importância; “homem grande” descreve tamanho."
+        },
+        {
+          "type": "example",
+          "wrong": "A equipe resolveu bastante questões e anotou meia observações.",
+          "correct": "A equipe resolveu bastantes questões e anotou meia dúzia de observações.",
+          "explanation": "Bastantes varia quando significa “muitas” e determina um substantivo; meia concorda com dúzia, substantivo feminino singular."
+        },
+        {
           "type": "pitfall",
           "text": "Não aplique uma regra pela aparência da palavra: “meia” varia em “meia hora”, mas “meio” fica invariável em “meio cansada”."
         },
@@ -106,6 +118,52 @@
           ],
           "modelAnswer": "Foram encaminhados os documentos anexos.",
           "explanation": "Verbo no plural e adjetivo no masculino plural acompanham “documentos”."
+        },
+        {
+          "id": "m03-l01-substantivos-adjetivos-e05",
+          "lessonId": "m03-l01-substantivos-adjetivos",
+          "type": "multiple_choice",
+          "prompt": "Qual frase usa “bastante” como determinante variável?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A equipe trabalhou bastante ontem."
+            },
+            {
+              "id": "b",
+              "text": "A equipe registrou bastantes dúvidas no relatório."
+            },
+            {
+              "id": "c",
+              "text": "Os revisores ficaram bastante atentos."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Em “bastantes dúvidas”, bastante equivale a “muitas” e concorda com o substantivo plural; nos outros casos modifica verbo ou adjetivo."
+        },
+        {
+          "id": "m03-l01-substantivos-adjetivos-e06",
+          "lessonId": "m03-l01-substantivos-adjetivos",
+          "type": "fill_blank",
+          "prompt": "Complete: “O parecer traz _____ (bastante/bastantes) recomendações.”",
+          "acceptedAnswers": ["bastantes"],
+          "caseSensitive": false,
+          "accentSensitive": false,
+          "explanation": "A palavra determina “recomendações” e tem sentido de “muitas”; por isso, varia no plural."
+        },
+        {
+          "id": "m03-l01-substantivos-adjetivos-e07",
+          "lessonId": "m03-l01-substantivos-adjetivos",
+          "type": "rewrite",
+          "prompt": "Corrija a concordância: “A alface estavam frescos e o relatório anexas.”",
+          "acceptedVariants": ["A alface estava fresca e o relatório anexo."],
+          "rubric": [
+            "concordar o verbo com “a alface” no singular feminino",
+            "usar “fresca” para concordar com alface",
+            "usar “anexo” para concordar com relatório"
+          ],
+          "modelAnswer": "A alface estava fresca e o relatório anexo.",
+          "explanation": "Alface é substantivo feminino singular; relatório é masculino singular. O adjetivo acompanha o gênero e o número do substantivo."
         }
       ],
       "flashcards": [
@@ -132,6 +190,18 @@
           "lessonId": "m03-l01-substantivos-adjetivos",
           "front": "O que conferir em “anexo”?",
           "back": "Se usado como adjetivo, concorda com o substantivo: “anexa a planilha”, “anexos os arquivos”."
+        },
+        {
+          "id": "m03-l01-substantivos-adjetivos-f05",
+          "lessonId": "m03-l01-substantivos-adjetivos",
+          "front": "Quando bastante varia?",
+          "back": "Quando determina substantivo com sentido de “muito/muitos”: bastantes dúvidas. Como advérbio, fica invariável: trabalharam bastante."
+        },
+        {
+          "id": "m03-l01-substantivos-adjetivos-f06",
+          "lessonId": "m03-l01-substantivos-adjetivos",
+          "front": "O que pode mudar quando um adjetivo vem antes ou depois do substantivo?",
+          "back": "A posição pode mudar o sentido: grande homem (importante) / homem grande (de tamanho elevado)."
         }
       ]
     },
@@ -159,6 +229,18 @@
           "wrong": "Se a empresa reaver os documentos, fará uma cópia.",
           "correct": "Se a empresa reouver os documentos, fará uma cópia.",
           "explanation": "No futuro do subjuntivo, a forma é “reouver”; “reaver” acompanha as formas de “haver” que contêm v."
+        },
+        {
+          "type": "example",
+          "wrong": "Se você ver a divergência, avise a equipe.",
+          "correct": "Se você vir a divergência, avise a equipe.",
+          "explanation": "No futuro do subjuntivo, ver tem a forma vir: se você vir. Não confunda com vier, futuro de vir."
+        },
+        {
+          "type": "example",
+          "wrong": "Quando a gerente deter os documentos, fará o inventário.",
+          "correct": "Quando a gerente detiver os documentos, fará o inventário.",
+          "explanation": "Deter segue ter; no futuro do subjuntivo, usa-se detiver, assim como tiver."
         },
         {
           "type": "pitfall",
@@ -236,6 +318,53 @@
           ],
           "modelAnswer": "Eu recupero o valor amanhã.",
           "explanation": "“Recuperar” preserva o sentido e evita uma forma inexistente do defectivo “reaver”."
+        },
+        {
+          "id": "m03-l02-verbos-tempos-modos-e05",
+          "lessonId": "m03-l02-verbos-tempos-modos",
+          "type": "multiple_choice",
+          "prompt": "Complete: “Quando eu _____ (ver/vir) o contrato, confirmarei o prazo.”",
+          "options": [
+            {
+              "id": "a",
+              "text": "ver"
+            },
+            {
+              "id": "b",
+              "text": "vir"
+            },
+            {
+              "id": "c",
+              "text": "vier"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "O verbo é ver e a oração expressa hipótese futura; seu futuro do subjuntivo é vir. Vier é forma do verbo vir."
+        },
+        {
+          "id": "m03-l02-verbos-tempos-modos-e06",
+          "lessonId": "m03-l02-verbos-tempos-modos",
+          "type": "fill_blank",
+          "prompt": "Complete: “Se o banco _____ (manter) o prazo, avisaremos os clientes.”",
+          "acceptedAnswers": ["mantiver"],
+          "caseSensitive": false,
+          "accentSensitive": false,
+          "explanation": "Manter segue ter; no futuro do subjuntivo, a forma é mantiver."
+        },
+        {
+          "id": "m03-l02-verbos-tempos-modos-e07",
+          "lessonId": "m03-l02-verbos-tempos-modos",
+          "type": "rewrite",
+          "prompt": "Corrija as formas verbais: “Ontem a gerente interviu e os técnicos manteu o cronograma.”",
+          "acceptedVariants": [
+            "Ontem a gerente interveio e os técnicos mantiveram o cronograma."
+          ],
+          "rubric": [
+            "usar interveio, forma de intervir no pretérito perfeito",
+            "usar mantiveram, forma de manter no pretérito perfeito plural"
+          ],
+          "modelAnswer": "Ontem a gerente interveio e os técnicos mantiveram o cronograma.",
+          "explanation": "Intervir segue vir (veio/interveio); manter segue ter (teve/manteve/mantiveram)."
         }
       ],
       "flashcards": [
@@ -262,6 +391,18 @@
           "lessonId": "m03-l02-verbos-tempos-modos",
           "front": "Como evitar uma forma incerta de “reaver”?",
           "back": "Use um sinônimo adequado, como “recuperar”, ou consulte uma fonte de conjugação confiável."
+        },
+        {
+          "id": "m03-l02-verbos-tempos-modos-f05",
+          "lessonId": "m03-l02-verbos-tempos-modos",
+          "front": "Qual é o futuro do subjuntivo de ver na 1ª pessoa?",
+          "back": "Quando eu vir. “Vier” é futuro do subjuntivo de vir."
+        },
+        {
+          "id": "m03-l02-verbos-tempos-modos-f06",
+          "lessonId": "m03-l02-verbos-tempos-modos",
+          "front": "Como se conjuga manter no futuro do subjuntivo?",
+          "back": "Quando eu mantiver; quando eles mantiverem. O verbo segue o modelo de ter."
         }
       ]
     },
@@ -289,6 +430,18 @@
           "wrong": "A empresa cujo o contrato venceu pediu prazo.",
           "correct": "A empresa cujo contrato venceu pediu prazo.",
           "explanation": "“Cujo” já relaciona o possuidor e o nome seguinte; não se usa artigo depois dele."
+        },
+        {
+          "type": "example",
+          "wrong": "As duas providências são essas: revisar os dados e atualizar o cadastro.",
+          "correct": "As duas providências são estas: revisar os dados e atualizar o cadastro.",
+          "explanation": "“Estas” pode anunciar os itens que vêm em seguida. O demonstrativo concorda com “providências” e introduz a enumeração."
+        },
+        {
+          "type": "example",
+          "wrong": "Visitamos a cidade em que nasceu a autora e o museu onde lemos sobre sua obra.",
+          "correct": "Visitamos a cidade onde nasceu a autora e o museu em que lemos sobre sua obra.",
+          "explanation": "Onde retoma lugar em sentido espacial; em que retoma a situação da leitura no museu. A frase explicita a relação pretendida."
         },
         {
           "type": "pitfall",
@@ -368,6 +521,53 @@
           ],
           "modelAnswer": "O relatório em que constam os custos foi atualizado.",
           "explanation": "“Relatório” não é lugar físico; “em que” faz a ligação adequada."
+        },
+        {
+          "id": "m03-l03-pronomes-demonstrativos-relativos-e05",
+          "lessonId": "m03-l03-pronomes-demonstrativos-relativos",
+          "type": "multiple_choice",
+          "prompt": "Qual alternativa usa “cujo” sem artigo depois dele?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A empresa cujo o contrato venceu pediu prazo."
+            },
+            {
+              "id": "b",
+              "text": "A empresa cujo contrato venceu pediu prazo."
+            },
+            {
+              "id": "c",
+              "text": "A empresa que cujo contrato venceu pediu prazo."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Cujo já expressa relação de posse e concorda com o nome seguinte; não recebe artigo depois dele."
+        },
+        {
+          "id": "m03-l03-pronomes-demonstrativos-relativos-e06",
+          "lessonId": "m03-l03-pronomes-demonstrativos-relativos",
+          "type": "fill_blank",
+          "prompt": "Complete: “A cidade _____ a equipe trabalha fica no interior.”",
+          "acceptedAnswers": ["onde", "em que", "na qual"],
+          "caseSensitive": false,
+          "accentSensitive": false,
+          "explanation": "Cidade é lugar; onde, em que e na qual podem introduzir a relação espacial nesse contexto."
+        },
+        {
+          "id": "m03-l03-pronomes-demonstrativos-relativos-e07",
+          "lessonId": "m03-l03-pronomes-demonstrativos-relativos",
+          "type": "rewrite",
+          "prompt": "Evite “onde” para uma situação abstrata: “A reunião onde aprovamos a proposta terminou tarde.”",
+          "acceptedVariants": [
+            "A reunião em que aprovamos a proposta terminou tarde."
+          ],
+          "rubric": [
+            "substituir onde por em que para retomar uma situação, não um lugar físico",
+            "preservar o sentido da oração"
+          ],
+          "modelAnswer": "A reunião em que aprovamos a proposta terminou tarde.",
+          "explanation": "Reunião designa um evento; “em que” retoma corretamente essa situação abstrata."
         }
       ],
       "flashcards": [
@@ -394,6 +594,18 @@
           "lessonId": "m03-l03-pronomes-demonstrativos-relativos",
           "front": "Que opção serve para situação abstrata?",
           "back": "“Em que”: “o contexto em que ocorreu”, “a proposta em que concordamos”."
+        },
+        {
+          "id": "m03-l03-pronomes-demonstrativos-relativos-f05",
+          "lessonId": "m03-l03-pronomes-demonstrativos-relativos",
+          "front": "Como “cujo” concorda?",
+          "back": "Com o substantivo possuído que vem depois: a empresa cujo contrato venceu; as empresas cujos contratos venceram."
+        },
+        {
+          "id": "m03-l03-pronomes-demonstrativos-relativos-f06",
+          "lessonId": "m03-l03-pronomes-demonstrativos-relativos",
+          "front": "Quando “este” pode ser usado numa organização textual?",
+          "back": "Para anunciar o que será apresentado a seguir: “As opções são estas: adiar ou cancelar.”"
         }
       ]
     },
@@ -421,6 +633,18 @@
           "wrong": "Embora a equipe revisou o texto, restou um erro.",
           "correct": "Embora a equipe tenha revisado o texto, restou um erro.",
           "explanation": "“Embora” apresenta concessão e pede subjuntivo: “tenha revisado”."
+        },
+        {
+          "type": "example",
+          "wrong": "Conquanto a equipe revisou o texto, ainda restou uma falha.",
+          "correct": "Conquanto a equipe tenha revisado o texto, ainda restou uma falha.",
+          "explanation": "Conquanto introduz concessão e, na norma-padrão, vem com verbo no subjuntivo: tenha revisado."
+        },
+        {
+          "type": "example",
+          "wrong": "Apesar de o prazo era curto, a equipe concluiu a revisão.",
+          "correct": "Apesar de o prazo ser curto, a equipe concluiu a revisão.",
+          "explanation": "Depois da preposição “de”, use o infinitivo: “ser”. “Embora” e “conquanto” introduzem oração finita com subjuntivo."
         },
         {
           "type": "pitfall",
@@ -500,6 +724,53 @@
           ],
           "modelAnswer": "Os dados foram conferidos; portanto, o relatório pode ser publicado.",
           "explanation": "“Portanto” apresenta a publicação como conclusão da conferência dos dados."
+        },
+        {
+          "id": "m03-l04-conjuncoes-sentido-logico-e05",
+          "lessonId": "m03-l04-conjuncoes-sentido-logico",
+          "type": "multiple_choice",
+          "prompt": "Qual frase expressa causa com “já que”?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Já que o sistema ficou indisponível, a reunião foi adiada."
+            },
+            {
+              "id": "b",
+              "text": "Já que o sistema ficou indisponível, mesmo assim a reunião foi adiada."
+            },
+            {
+              "id": "c",
+              "text": "Já que o sistema ficou indisponível, embora a reunião fosse adiada."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Já que introduz a razão do adiamento. Mesmo que/embora apresentam concessão, não causa."
+        },
+        {
+          "id": "m03-l04-conjuncoes-sentido-logico-e06",
+          "lessonId": "m03-l04-conjuncoes-sentido-logico",
+          "type": "fill_blank",
+          "prompt": "Complete a concessão: “_____ o relatório esteja completo, faremos uma última conferência.”",
+          "acceptedAnswers": ["Embora", "Conquanto"],
+          "caseSensitive": false,
+          "accentSensitive": false,
+          "explanation": "Embora introduz concessão e pede o subjuntivo esteja."
+        },
+        {
+          "id": "m03-l04-conjuncoes-sentido-logico-e07",
+          "lessonId": "m03-l04-conjuncoes-sentido-logico",
+          "type": "rewrite",
+          "prompt": "Una com “apesar de” sem alterar o sentido: “A equipe estava cansada. A equipe terminou o relatório.”",
+          "acceptedVariants": [
+            "Apesar de estar cansada, a equipe terminou o relatório."
+          ],
+          "rubric": [
+            "usar apesar de com infinitivo",
+            "preservar a concessão e a conclusão"
+          ],
+          "modelAnswer": "Apesar de estar cansada, a equipe terminou o relatório.",
+          "explanation": "Apesar de + infinitivo apresenta uma circunstância concessiva; embora, em oração finita, pede subjuntivo."
         }
       ],
       "flashcards": [
@@ -526,6 +797,18 @@
           "lessonId": "m03-l04-conjuncoes-sentido-logico",
           "front": "Que relação “se” pode introduzir?",
           "back": "Condição: “Se aprovarmos hoje, publicaremos amanhã”."
+        },
+        {
+          "id": "m03-l04-conjuncoes-sentido-logico-f05",
+          "lessonId": "m03-l04-conjuncoes-sentido-logico",
+          "front": "Qual modo verbal acompanha embora e conquanto?",
+          "back": "O subjuntivo: embora/conquanto a equipe tenha revisado."
+        },
+        {
+          "id": "m03-l04-conjuncoes-sentido-logico-f06",
+          "lessonId": "m03-l04-conjuncoes-sentido-logico",
+          "front": "Que relação costuma introduzir “porquanto”?",
+          "back": "Causa ou explicação, em registro formal, próximo de “porque”."
         }
       ]
     },
@@ -540,7 +823,7 @@
         },
         {
           "type": "theory",
-          "text": "Advérbios modificam verbo, adjetivo ou outro advérbio, acrescentando circunstância ou intensidade: chegou cedo, muito claro, bastante longe. Em geral não variam para concordar com o substantivo. Preposições como “de”, “em”, “com”, “por” e “para” ligam termos e indicam relações de origem, lugar, instrumento, causa ou finalidade. O contexto define qual relação se quer expressar."
+          "text": "Advérbios modificam verbo, adjetivo ou outro advérbio, acrescentando circunstância ou intensidade: chegou cedo, muito claro, bastante longe. Em geral não variam para concordar com o substantivo. Preposições como “de”, “em”, “com”, “por” e “para” ligam termos e indicam relações de origem, lugar, instrumento, causa ou finalidade. O contexto define qual relação se quer expressar. Para tempo passado, “há” indica o intervalo decorrido; “a” marca distância temporal futura: há duas semanas / daqui a duas semanas. Locuções como “de acordo com”, “em razão de” e “apesar de” funcionam como unidades prepositivas."
         },
         {
           "type": "example",
@@ -553,6 +836,18 @@
           "wrong": "A proposta foi enviada por revisão final.",
           "correct": "A proposta foi enviada para revisão final.",
           "explanation": "“Para” expressa finalidade; “por” indicaria outra relação e mudaria o sentido."
+        },
+        {
+          "type": "example",
+          "wrong": "As analistas estavam meias cansadas e trabalharam bastantes.",
+          "correct": "As analistas estavam meio cansadas e trabalharam bastante.",
+          "explanation": "Meio e bastante ficam invariáveis quando modificam adjetivo ou verbo como advérbios: “um pouco cansadas” e “trabalharam muito”."
+        },
+        {
+          "type": "example",
+          "wrong": "A equipe apresentará os resultados há duas semanas.",
+          "correct": "A equipe apresentará os resultados daqui a duas semanas.",
+          "explanation": "Daqui a indica tempo futuro; há marca tempo decorrido: apresentou os resultados há duas semanas."
         },
         {
           "type": "pitfall",
@@ -630,6 +925,54 @@
           ],
           "modelAnswer": "As respostas estavam bastante claras.",
           "explanation": "“Bastante” modifica o adjetivo “claras” e, nesse uso, fica invariável."
+        },
+        {
+          "id": "m03-l05-adverbios-preposicoes-e05",
+          "lessonId": "m03-l05-adverbios-preposicoes",
+          "type": "multiple_choice",
+          "prompt": "Qual frase usa “bastante” como determinante variável?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Os técnicos revisaram bastante."
+            },
+            {
+              "id": "b",
+              "text": "A equipe registrou bastantes ocorrências."
+            },
+            {
+              "id": "c",
+              "text": "As analistas estavam bastante cansadas."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Em “bastantes ocorrências”, a palavra determina um substantivo plural e equivale a “muitas”."
+        },
+        {
+          "id": "m03-l05-adverbios-preposicoes-e06",
+          "lessonId": "m03-l05-adverbios-preposicoes",
+          "type": "fill_blank",
+          "prompt": "Complete: “O novo cronograma começa _____ três dias.”",
+          "acceptedAnswers": ["daqui a"],
+          "caseSensitive": false,
+          "accentSensitive": false,
+          "explanation": "A locução daqui a marca um prazo futuro; “há três dias” indicaria tempo já decorrido."
+        },
+        {
+          "id": "m03-l05-adverbios-preposicoes-e07",
+          "lessonId": "m03-l05-adverbios-preposicoes",
+          "type": "rewrite",
+          "prompt": "Corrija: “As equipes ficaram meias preocupadas e apresentaram o plano há uma semana, para a próxima reunião que ocorrerá há três dias.”",
+          "acceptedVariants": [
+            "As equipes ficaram meio preocupadas e apresentaram o plano há uma semana, para a próxima reunião que ocorrerá daqui a três dias."
+          ],
+          "rubric": [
+            "manter meio invariável como advérbio",
+            "usar há para o tempo passado",
+            "usar daqui a para o prazo futuro"
+          ],
+          "modelAnswer": "As equipes ficaram meio preocupadas e apresentaram o plano há uma semana, para a próxima reunião que ocorrerá daqui a três dias.",
+          "explanation": "Meio modifica preocupadas e fica invariável; há marca o tempo decorrido; daqui a marca o tempo futuro."
         }
       ],
       "flashcards": [
@@ -656,6 +999,18 @@
           "lessonId": "m03-l05-adverbios-preposicoes",
           "front": "O que muda entre “por revisão” e “para revisão”?",
           "back": "“Para revisão” indica finalidade; “por” introduz outras relações, como agente ou causa, conforme o contexto."
+        },
+        {
+          "id": "m03-l05-adverbios-preposicoes-f05",
+          "lessonId": "m03-l05-adverbios-preposicoes",
+          "front": "Qual diferença entre há e a na expressão de tempo?",
+          "back": "Há indica tempo decorrido; daqui a indica tempo futuro."
+        },
+        {
+          "id": "m03-l05-adverbios-preposicoes-f06",
+          "lessonId": "m03-l05-adverbios-preposicoes",
+          "front": "Quando “meio” varia e quando fica invariável?",
+          "back": "Como adjetivo varia (meia hora); como advérbio com sentido de “um pouco”, não varia (meio cansada)."
         }
       ]
     }
