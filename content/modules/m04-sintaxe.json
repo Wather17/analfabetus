@@ -545,19 +545,19 @@
           "id": "m04-l03-coordenacao-e05",
           "lessonId": "m04-l03-coordenacao",
           "type": "multiple_choice",
-          "prompt": "Qual frase usa “pois” como conjunção conclusiva, depois do verbo?",
+          "prompt": "Qual frase apresenta “pois” com valor conclusivo após o verbo e separa orações completas?",
           "options": [
             {
               "id": "a",
-              "text": "A equipe, pois, revisou o arquivo antes do envio."
+              "text": "A equipe, pois, precisava corrigir os dados."
             },
             {
               "id": "b",
-              "text": "A equipe revisou, pois, o arquivo antes do envio."
+              "text": "A equipe publicou o relatório, pois o prazo terminou."
             },
             {
               "id": "c",
-              "text": "A equipe revisou o arquivo; enviou, pois, a versão final."
+              "text": "A equipe concluiu a revisão; enviou, pois, a versão final."
             }
           ],
           "correctOptionId": "c",
